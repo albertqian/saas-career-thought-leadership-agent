@@ -1,139 +1,127 @@
 {
   "queue": [
     {
-      "id": "270b612305ff",
-      "title": "20VC x SaaStr: Anthropic\u2019s $1.5 Trillion IPO, Jensen Huang\u2019s Return, and Mailchimp Sells for Under a Third of What Intuit Paid",
-      "url": "https://www.saastr.com/20vc-x-saastr-anthropics-1-5-trillion-ipo-jensen-huangs-return-and-mailchimp-sells-for-under-a-third-of-what-intuit-paid/",
-      "summary": "Plus Cognition at $75B, a Sierra vs. Databricks vs. Ramp investment committee, CrowdStrike&#8217;s $43.9B Zscaler deal, and why marketing automation may be a dead category Rory O&#8217;Driscoll was on holiday this week, and Matt Murphy of Menlo Ventures took his seat. Matt was one of Anthropic&#8217;s earliest investors and joined the same week Anthropic went... Continue Reading",
+      "id": "0f7436f164bc",
+      "title": "JPMorgan Chase, Nebius and the Changing Economics of Enterprise AI",
+      "url": "https://www.forbes.com/sites/tiriasresearch/2026/11/30/jpmorgan-chase-nebius-and-the-changing-economics-of-enterprise-ai/",
+      "summary": "JPMorgan Chase illustrates how enterprise AI is reshaping cloud economics, creating opportunities for specialized AI infrastructure providers like Nebius and CoreWeave.",
+      "source": "Forbes Innovation",
+      "score": 8.0,
+      "published": "2026-11-30T21:16:24+00:00",
+      "fetched_at": "2026-12-01T06:31:58.970105+00:00"
+    },
+    {
+      "id": "7a77dbbcbdbe",
+      "title": "Raising API Prices for 2027? Your Customers\u2019 AI Agents Will Find Ways to Pay Less. Ours Already Do.",
+      "url": "https://www.saastr.com/raising-api-prices-for-2027-your-customers-ai-agents-will-find-ways-to-pay-less-ours-already-do/",
+      "summary": "If you&#8217;re planning price increases for 2027, especially on your API, plan for your customers&#8217; AI agents to start working around them the day they take effect. Ours already do. During the 2026 round of price increases, most B2B customers couldn&#8217;t do much about it. They complained, asked for a discount, and paid. Leaving meant... Continue Reading",
       "source": "SaaStr",
       "score": 5.5,
-      "published": "2026-11-26T17:09:01+00:00",
-      "fetched_at": "2026-11-27T00:22:18.378666+00:00"
+      "published": "2026-11-30T15:00:21+00:00",
+      "fetched_at": "2026-12-01T06:31:58.219001+00:00"
     },
     {
-      "id": "2083a751626f",
-      "title": "Microsoft sets one-hour recovery goal after worst-ever M365 outage",
-      "url": "https://www.computerworld.com/article/4253555/microsoft-sets-one-hour-recovery-goal-after-worst-ever-m365-outage.html",
-      "summary": "Microsoft has ordered an overhaul of its Microsoft 365 engineering and incident response practices after a 24-hour outage disrupted businesses and governments worldwide, setting a target of resolving future service disruptions globally within an hour, Reuters reported.\n\n\n\nMicrosoft attributed the November 12-13 disruption to a scalability flaw in Windows that went undetected for months after its introduction in July, the report said. The outage affected Exchange Online and other Microsoft 365 services, including Teams. Microsoft said neither cyber activity nor AI agents were responsible.\n\n\n\nJa",
-      "source": "Computerworld",
-      "score": 3.0,
-      "published": "2026-11-26T10:20:34+00:00",
-      "fetched_at": "2026-11-27T00:22:20.430417+00:00"
+      "id": "73ffbd7264b7",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "source": "Ars Technica",
+      "score": 5.0,
+      "published": "2026-11-30T20:13:36+00:00",
+      "fetched_at": "2026-12-01T06:31:59.395459+00:00"
     },
     {
-      "id": "2045379674ad",
-      "title": "AI Agents Will Take The Middleman's Chores, Not Its Risks",
-      "url": "https://www.forbes.com/sites/stephenwunker/2026/11/27/ai-agents-will-take-the-middlemans-chores-not-its-risks/",
-      "summary": "Agentic commerce is transformative for \"middleman\" businesses, and it's not all bad news. Leaders from Expedia and Northern Trust say what becomes more critical now.",
-      "source": "Forbes Innovation",
-      "score": 6.0,
-      "published": "2026-11-27T14:00:00+00:00",
-      "fetched_at": "2026-11-27T23:56:14.506300+00:00"
-    },
-    {
-      "id": "7f79b9fd3196",
-      "title": "Mark Zuckerberg's Thanksgiving menu: 'GTA 6,' smoked meat, and Meta's AI gadget",
-      "url": "https://www.businessinsider.com/mark-zuckerberg-plays-gta-6-muse-charm-tracks-thanksgiving-turkey-2026-11",
-      "summary": "Mark Zuckerberg shared a Thanksgiving video showing him playing \"GTA 6\" while Meta's Muse AI agent kept track of his turkey.",
-      "source": "Business Insider",
-      "score": 3.0,
-      "published": "2026-11-27T12:02:44+00:00",
-      "fetched_at": "2026-11-27T23:56:16.559171+00:00"
-    },
-    {
-      "id": "93b4ce7a06f7",
-      "title": "Who wants a lamp that wants to be wanted?",
-      "url": "https://www.computerworld.com/article/4251660/who-wants-a-lamp-that-wants-to-be-wanted.html",
-      "summary": "In the 2004 comedy Anchorman: The Legend of Ron Burgundy, the dim-witted Brick Tamland (played by Steve Carell) blurts, \u201cI love lamp!\u201d\n\n\n\nIn 2004, it was a joke. Now it\u2019s a business plan.\n\n\n\nA burgeoning industry is working hard to make us all \u201clove lamp.\u201d But how do you make a lamp lovable?\n\n\n\nThe Apple research\n\n\n\nIn February of last year, I told you about an Apple research project, and the paper it produced, aimed at giving a lamp a personality. Created by Apple\u2019s Machine Learning Research division, the ELEGNT project used AI to give a non-humanoid desktop robot the expressiveness of a pers",
-      "source": "Computerworld",
-      "score": 3.0,
-      "published": "2026-11-27T11:00:00+00:00",
-      "fetched_at": "2026-11-27T23:56:15.910446+00:00"
-    },
-    {
-      "id": "b0ff44b9821f",
-      "title": "Former xAI Founders Built A Time Machine For AI Agents. Will It Help Them Predict The Future?",
-      "url": "https://www.forbes.com/sites/anishasircar/2026/11/27/former-xai-founders-built-a-time-machine-for-ai-agents-will-it-help-them-predict-the-future/",
-      "summary": "Epochal's Time Portal lets AI agents browse the internet as it looked on a past date. The company's first test is encouraging, but does not yet show better forecasts.",
-      "source": "Forbes Innovation",
-      "score": 3.0,
-      "published": "2026-11-27T09:21:31+00:00",
-      "fetched_at": "2026-11-27T23:56:14.506389+00:00"
-    },
-    {
-      "id": "17ca3eecd509",
-      "title": "Why SAP\u2019s second 10,000-job overhaul in two years matters to CIOs",
-      "url": "https://www.computerworld.com/article/4253982/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios-2.html",
-      "summary": "When SAP restructured roughly 10,000 roles in 2024, executives framed the move as a workforce transformation designed to prepare the company for cloud computing and AI. Two years later, SAP is reportedly considering eliminating another 10,000 positions, but this time the rationale appears different. \n\n\n\nRather than reshaping skills while maintaining headcount, analysts say the latest overhaul reflects a growing belief among technology companies that AI can permanently reduce labor needs, raising new questions for CIOs about vendor stability, support quality, and the economics of the AI era.\n\n\n",
-      "source": "Computerworld",
-      "score": 2.0,
-      "published": "2026-11-27T12:38:03+00:00",
-      "fetched_at": "2026-11-27T23:56:15.910374+00:00"
-    },
-    {
-      "id": "b820185249e0",
-      "title": "Trump, NATO chief caution Russia as attacks on Ukraine\u2019s energy infrastructure intensify",
-      "url": "https://www.cnbc.com/2026/11/26/trump-nato-rutte-russia-ukraine-war.html",
-      "summary": "Trump and NATO chief Mark Rutte urged Russia to avoid actions that could expand the war and called for a rapid peaceful resolution.",
-      "source": "CNBC Economy",
-      "score": 2.0,
-      "published": "2026-11-26T16:12:47+00:00",
-      "fetched_at": "2026-11-27T23:56:12.777978+00:00"
-    },
-    {
-      "id": "fdc03894c819",
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-      "summary": "Over the last few weeks, I\u2019ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He\u2019s also taking&#8230;",
-      "source": "MIT Technology Review",
-      "score": 1.2,
-      "published": "2026-11-27T10:00:00+00:00",
-      "fetched_at": "2026-11-27T23:56:13.074471+00:00"
-    },
-    {
-      "id": "4d9e317009fb",
-      "title": "\u2018It was the talk of the playground\u2019: Google\u2019s AI features blocked by L.A. school officials",
-      "url": "https://www.fastcompany.com/91649464/it-was-talk-playground-googles-ai-features-blocked-la-school-officials?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "summary": "School districts are taking steps to block Google&#8217;s artificial intelligence features and are considering dropping Google products entirely unless the company gives them a permanent AI workaround, pitting them against the tech giant whose Chromebook computers and learning tools are deeply embedded in America&#8217;s classrooms.In a major step, Los Angeles school officials have quietly disabled AI-generated summaries, known as AI Overview, in Google searches on school-issued devices. The move makes the Los Angeles Unified School District (LAUSD) the largest district to sideline the company",
+      "id": "828d0853fcec",
+      "title": "How Abu Dhabi is turning itself into a \u2018live sandbox\u2019 for the future of autonomous AI",
+      "url": "https://www.fastcompany.com/91643095/how-abu-dhabi-is-turning-itself-into-a-live-sandbox-for-the-future-of-autonomous-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "summary": "&#8220;We have Toulouse for Airbus and Seattle for Boeing, but what\u2019s the capital for autonomous mobility? That doesn&#8217;t exist today, and we have a unique advantage to actually create it.&#8221;\n\n\n\nI\u2019m speaking to Badr Al-Olama, director general of the Abu Dhabi Investment Office, who once ran a factory that supplied aircraft parts to Boeing and Airbus. Al-Olama has been describing the emirate\u2019s plan to build on the region\u2019s robust foundation of robotaxis\u2014a projected 10,000 autonomous vehicles on the road by the end of 2027\u2014to create a much broader global hub for autonomous innovation.\n\n\n",
       "source": "Fast Company Tech",
-      "score": 1.1,
-      "published": "2026-11-27T15:31:06+00:00",
-      "fetched_at": "2026-11-27T23:56:16.907963+00:00"
+      "score": 4.4,
+      "published": "2026-11-30T12:11:21+00:00",
+      "fetched_at": "2026-12-01T06:32:01.088615+00:00"
     },
     {
-      "id": "30e4e091b1d8",
-      "title": "What\u2019s Hot in B2B? Adtech. Yes, Adtech.",
-      "url": "https://www.saastr.com/whats-hot-in-b2b-adtech-yes-adtech/",
-      "summary": "AppLovin at 55% Growth and 66% Net Margins, Zeta Accelerating to 46%, and The Trade Desk Shrinking in the Same Quarter For most of the last decade, adtech was the part of B2B that investors avoided. It had low multiples, was exposed to whatever Apple and Google did to privacy, and seemed to be one... Continue Reading",
-      "source": "SaaStr",
-      "score": 1.1,
-      "published": "2026-11-27T15:00:04+00:00",
-      "fetched_at": "2026-11-27T23:56:13.763748+00:00"
-    },
-    {
-      "id": "4096bff4d9ab",
-      "title": "Tech rally lifts stock futures to wrap up a volatile week of trading",
-      "url": "https://www.cnbc.com/2026/11/27/tech-rally-lifts-stock-futures-to-wrap-up-a-volatile-week-of-trading.html",
-      "summary": "President Trump demands a probe into the GDP revision data.",
+      "id": "f8f96f76cccf",
+      "title": "Nvidia-backed Sakana AI CEO says foundation models are among history\u2019s fastest-depreciating assets",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+      "summary": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
       "source": "CNBC Tech",
-      "score": 1.1,
-      "published": "2026-11-27T11:55:41+00:00",
-      "fetched_at": "2026-11-27T23:56:12.975677+00:00"
+      "score": 4.4,
+      "published": "2026-11-30T07:20:26+00:00",
+      "fetched_at": "2026-12-01T06:31:57.519275+00:00"
+    },
+    {
+      "id": "d46ec20685e2",
+      "title": "Stop Asking What Model To Use; Ask What Decision You Need To Accelerate",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/stop-asking-what-model-to-use-ask-what-decision-you-need-to-accelerate/",
+      "summary": "Identify the data and context the decision requires, then determine how people and AI agents can access and trust it.",
+      "source": "Forbes Innovation",
+      "score": 4.0,
+      "published": "2026-11-30T19:15:00+00:00",
+      "fetched_at": "2026-12-01T06:31:58.970269+00:00"
+    },
+    {
+      "id": "f38e6dfcc0a5",
+      "title": "How Abu Dhabi is turning itself into a \u2018live sandbox\u2019 for the future of autonomous AI",
+      "url": "https://www.fastcompany.com/91643095/how-abu-dhabi-is-turning-itself-into-a-live-sandbox-for-the-future-of-autonomous-ai",
+      "summary": "In a multifaceted partnership spanning journalism, sponsored content, and live events, Fast Company is taking a yearlong look at the innovation ecosystem in Abu Dhabi\u2014starting with the emirate\u2019s vision to become a global hub of autonomy.\n\n&#8220;We have Toulouse for Airbus and Seattle for Boeing, but what\u2019s the capital for autonomous mobility? That doesn&#8217;t exist today, and we have a unique advantage to actually create it.&#8221;",
+      "source": "Fast Company",
+      "score": 4.0,
+      "published": "2026-11-30T12:11:21+00:00",
+      "fetched_at": "2026-12-01T06:32:01.218721+00:00"
+    },
+    {
+      "id": "a675949ed0ac",
+      "title": "IT leaders need a plan for the data center backlash",
+      "url": "https://www.computerworld.com/article/4251677/it-leaders-need-a-plan-for-the-data-center-backlash.html",
+      "summary": "US voters have spoken: they don\u2019t like the data center boom. For IT leaders, that could mean a strain on AI compute capacity as new construction hits a speed bump.\n\n\n\nCandidates who won in the midterm elections promised a halt to the surge in data centers. That could make AI computing pricier for enterprises looking to expand deployments, analysts said.\n\n\n\n\u201cReassess AI business cases under increased compute-cost and reduced infrastructure-availability scenarios,\u201d Gartner analysts wrote in a research note sent to customers on November 4.\n\n\n\nConcerns about issues including electricity prices, wa",
+      "source": "Computerworld",
+      "score": 4.0,
+      "published": "2026-11-30T11:00:00+00:00",
+      "fetched_at": "2026-12-01T06:32:00.053561+00:00"
+    },
+    {
+      "id": "60279c4a7523",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "source": "TechCrunch AI",
+      "score": 3.6,
+      "published": "2026-11-30T13:47:50+00:00",
+      "fetched_at": "2026-12-01T06:31:56.594043+00:00"
+    },
+    {
+      "id": "85ea25a6fa65",
+      "title": "AI agents want to cut out the middleman, but they still need one",
+      "url": "https://www.fastcompany.com/91647480/ai-agents-cut-out-the-middleman-but-they-still-need-one?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "summary": "As more people use personal AI agents, many are experiencing the joy of saving money that was previously thrown away. If you give an agent like Meta&#8217;s Muse or Anthropic\u2019s Claude Duet access to your financial records, it can spot pretty quickly which subscriptions you don&#8217;t need or aren&#8217;t using, then help you toss them and demand refunds.\n\n\n\nEven people in government are doing this. Abdulaziz Al Jaziri, the deputy CEO of the Dubai Future Foundation, told me he asked his AI agent, SpaceXSI&#8217;s Grok Bot, to review his bills, and it found he was still being charged for a tele",
+      "source": "Fast Company Tech",
+      "score": 3.3,
+      "published": "2026-11-30T18:40:50+00:00",
+      "fetched_at": "2026-12-01T06:32:01.088372+00:00"
+    },
+    {
+      "id": "edc4d282f32e",
+      "title": "Xpeng says its own chip now powers every car it sells \u2014 and eyes sales to rival robot, EV makers",
+      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "summary": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies.",
+      "source": "CNBC Economy",
+      "score": 3.0,
+      "published": "2026-12-01T06:00:01+00:00",
+      "fetched_at": "2026-12-01T06:31:57.437406+00:00"
+    },
+    {
+      "id": "50b5fee4d577",
+      "title": "The Sorcerer\u2019s Apprentice Problem: Who Stops The AI Agents?",
+      "url": "https://www.forbes.com/sites/jasonsnyder/2026/11/30/the-sorcerers-apprentice-problem-who-stops-the-ai-agents/",
+      "summary": "An AI agent can be Mickey's broom in \"Fantasia,\" still working after you've said stop. Here's how to score whether anyone can actually stop yours.",
+      "source": "Forbes Innovation",
+      "score": 3.0,
+      "published": "2026-12-01T04:44:27+00:00",
+      "fetched_at": "2026-12-01T06:31:58.969815+00:00"
     }
   ],
   "history": [
-    "https://techcrunch.com/video/amazon-and-others-are-done-keeping-data-center-deals-secret-is-it-enough-to-build-trust/",
-    "https://techcrunch.com/podcast/amazon-drops-data-center-ndas-and-ai-agents-want-your-credit-card/",
-    "https://www.saastr.com/the-latest-saastr-ai-agent-playbook-for-gtm-is-out-everything-weve-learned-running-saastr-on-3-humans-and-21-ai-agents-in-one-handy-guide/",
-    "https://www.fastcompany.com/91622221/silicon-valley-responds-trumps-hands-off-approach-ai-regulation-tech-week?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://www.saastr.com/our-ai-agent-picked-render-over-railway-and-vercel-id-never-heard-of-it-thats-how-you-get-leads-in-the-agent-age/",
-    "https://www.oreilly.com/radar/designing-websites-for-people-and-ai-agents-with-webmcp/",
-    "https://www.forbes.com/sites/ariredbord/2026/10/12/rogue-ai-agents-just-filed-a-murder-tip/",
-    "https://www.fastcompany.com/91622221/silicon-valley-responds-trumps-hands-off-approach-ai-regulation-tech-week",
-    "https://www.therundown.ai/articles/microsoft-s-jacob-andreou-on-ai-s-product-gap",
-    "https://www.fastcompany.com/91621557/data-centers-heat-how-to-save-it-for-winter?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://www.cnbc.com/2026/10/12/tiktok-ceo-bytedance-ai-scientific-breakthroughs.html",
-    "https://www.businessinsider.com/anthropic-invests-100-m-train-deployed-ai-engineers-fde-2026-10",
     "https://www.wired.com/story/i-got-my-muse-ai-agent-to-sext-me-and-meta-says-thats-totally-fine/",
     "https://www.businessinsider.com/dad-built-150-personal-ai-agents-to-run-his-life-2026-10",
     "https://www.fastcompany.com/91622556/metas-muse-ai-agent-clever-little-bastard?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
@@ -371,7 +359,19 @@
     "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
     "https://www.fastcompany.com/91649464/it-was-talk-playground-googles-ai-features-blocked-la-school-officials?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
     "https://www.saastr.com/whats-hot-in-b2b-adtech-yes-adtech/",
-    "https://www.cnbc.com/2026/11/27/tech-rally-lifts-stock-futures-to-wrap-up-a-volatile-week-of-trading.html"
+    "https://www.cnbc.com/2026/11/27/tech-rally-lifts-stock-futures-to-wrap-up-a-volatile-week-of-trading.html",
+    "https://www.forbes.com/sites/tiriasresearch/2026/11/30/jpmorgan-chase-nebius-and-the-changing-economics-of-enterprise-ai/",
+    "https://www.saastr.com/raising-api-prices-for-2027-your-customers-ai-agents-will-find-ways-to-pay-less-ours-already-do/",
+    "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+    "https://www.fastcompany.com/91643095/how-abu-dhabi-is-turning-itself-into-a-live-sandbox-for-the-future-of-autonomous-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+    "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/stop-asking-what-model-to-use-ask-what-decision-you-need-to-accelerate/",
+    "https://www.fastcompany.com/91643095/how-abu-dhabi-is-turning-itself-into-a-live-sandbox-for-the-future-of-autonomous-ai",
+    "https://www.computerworld.com/article/4251677/it-leaders-need-a-plan-for-the-data-center-backlash.html",
+    "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "https://www.fastcompany.com/91647480/ai-agents-cut-out-the-middleman-but-they-still-need-one?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+    "https://www.forbes.com/sites/jasonsnyder/2026/11/30/the-sorcerers-apprentice-problem-who-stops-the-ai-agents/"
   ],
-  "generated_at": "2026-11-27T23:56:17.039841+00:00"
+  "generated_at": "2026-12-01T06:32:01.218848+00:00"
 }

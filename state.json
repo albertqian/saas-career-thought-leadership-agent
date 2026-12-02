@@ -31,26 +31,6 @@
       "fetched_at": "2026-12-01T06:31:59.395459+00:00"
     },
     {
-      "id": "828d0853fcec",
-      "title": "How Abu Dhabi is turning itself into a \u2018live sandbox\u2019 for the future of autonomous AI",
-      "url": "https://www.fastcompany.com/91643095/how-abu-dhabi-is-turning-itself-into-a-live-sandbox-for-the-future-of-autonomous-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "summary": "&#8220;We have Toulouse for Airbus and Seattle for Boeing, but what\u2019s the capital for autonomous mobility? That doesn&#8217;t exist today, and we have a unique advantage to actually create it.&#8221;\n\n\n\nI\u2019m speaking to Badr Al-Olama, director general of the Abu Dhabi Investment Office, who once ran a factory that supplied aircraft parts to Boeing and Airbus. Al-Olama has been describing the emirate\u2019s plan to build on the region\u2019s robust foundation of robotaxis\u2014a projected 10,000 autonomous vehicles on the road by the end of 2027\u2014to create a much broader global hub for autonomous innovation.\n\n\n",
-      "source": "Fast Company Tech",
-      "score": 4.4,
-      "published": "2026-11-30T12:11:21+00:00",
-      "fetched_at": "2026-12-01T06:32:01.088615+00:00"
-    },
-    {
-      "id": "f8f96f76cccf",
-      "title": "Nvidia-backed Sakana AI CEO says foundation models are among history\u2019s fastest-depreciating assets",
-      "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-      "summary": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
-      "source": "CNBC Tech",
-      "score": 4.4,
-      "published": "2026-11-30T07:20:26+00:00",
-      "fetched_at": "2026-12-01T06:31:57.519275+00:00"
-    },
-    {
       "id": "d46ec20685e2",
       "title": "Stop Asking What Model To Use; Ask What Decision You Need To Accelerate",
       "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/stop-asking-what-model-to-use-ask-what-decision-you-need-to-accelerate/",
@@ -59,26 +39,6 @@
       "score": 4.0,
       "published": "2026-11-30T19:15:00+00:00",
       "fetched_at": "2026-12-01T06:31:58.970269+00:00"
-    },
-    {
-      "id": "f38e6dfcc0a5",
-      "title": "How Abu Dhabi is turning itself into a \u2018live sandbox\u2019 for the future of autonomous AI",
-      "url": "https://www.fastcompany.com/91643095/how-abu-dhabi-is-turning-itself-into-a-live-sandbox-for-the-future-of-autonomous-ai",
-      "summary": "In a multifaceted partnership spanning journalism, sponsored content, and live events, Fast Company is taking a yearlong look at the innovation ecosystem in Abu Dhabi\u2014starting with the emirate\u2019s vision to become a global hub of autonomy.\n\n&#8220;We have Toulouse for Airbus and Seattle for Boeing, but what\u2019s the capital for autonomous mobility? That doesn&#8217;t exist today, and we have a unique advantage to actually create it.&#8221;",
-      "source": "Fast Company",
-      "score": 4.0,
-      "published": "2026-11-30T12:11:21+00:00",
-      "fetched_at": "2026-12-01T06:32:01.218721+00:00"
-    },
-    {
-      "id": "a675949ed0ac",
-      "title": "IT leaders need a plan for the data center backlash",
-      "url": "https://www.computerworld.com/article/4251677/it-leaders-need-a-plan-for-the-data-center-backlash.html",
-      "summary": "US voters have spoken: they don\u2019t like the data center boom. For IT leaders, that could mean a strain on AI compute capacity as new construction hits a speed bump.\n\n\n\nCandidates who won in the midterm elections promised a halt to the surge in data centers. That could make AI computing pricier for enterprises looking to expand deployments, analysts said.\n\n\n\n\u201cReassess AI business cases under increased compute-cost and reduced infrastructure-availability scenarios,\u201d Gartner analysts wrote in a research note sent to customers on November 4.\n\n\n\nConcerns about issues including electricity prices, wa",
-      "source": "Computerworld",
-      "score": 4.0,
-      "published": "2026-11-30T11:00:00+00:00",
-      "fetched_at": "2026-12-01T06:32:00.053561+00:00"
     },
     {
       "id": "60279c4a7523",
@@ -119,13 +79,49 @@
       "score": 3.0,
       "published": "2026-12-01T04:44:27+00:00",
       "fetched_at": "2026-12-01T06:31:58.969815+00:00"
+    },
+    {
+      "id": "b15badd9c846",
+      "title": "Amazon thinks math can solve AI agents\u2019 biggest problem",
+      "url": "https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "summary": "Large language models are probability engines, predicting the most likely next word in a sentence or number in a sequence. But much of the most important work we want AI to do leaves little room for probability. There needs to be a deterministic mechanism that roots the AI\u2019s output firmly in reality. AI coding agents have been so productive in part because software development lends itself to objectively verifiable results.Now, some in the AI industry are trying to replicate the success of AI coding agents in other kinds of agentic work by making their behavior mathematically verifiable. Amazo",
+      "source": "Fast Company Tech",
+      "score": 11.0,
+      "published": "2026-12-01T16:30:00+00:00",
+      "fetched_at": "2026-12-02T13:38:28.780811+00:00"
+    },
+    {
+      "id": "1dc831bda624",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
+      "source": "MIT Technology Review",
+      "score": 10.8,
+      "published": "2026-12-01T12:00:00+00:00",
+      "fetched_at": "2026-12-02T13:38:22.147127+00:00"
+    },
+    {
+      "id": "a2ed34448d00",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+      "source": "MIT Technology Review",
+      "score": 8.4,
+      "published": "2026-12-01T13:00:00+00:00",
+      "fetched_at": "2026-12-02T13:38:22.147098+00:00"
+    },
+    {
+      "id": "756cb3c09786",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic\u2019s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "source": "TechCrunch AI",
+      "score": 7.2,
+      "published": "2026-12-01T18:59:25+00:00",
+      "fetched_at": "2026-12-02T13:38:20.957327+00:00"
     }
   ],
   "history": [
-    "https://www.wired.com/story/i-got-my-muse-ai-agent-to-sext-me-and-meta-says-thats-totally-fine/",
-    "https://www.businessinsider.com/dad-built-150-personal-ai-agents-to-run-his-life-2026-10",
-    "https://www.fastcompany.com/91622556/metas-muse-ai-agent-clever-little-bastard?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://www.computerworld.com/article/4234294/microsoft-separates-decision-making-from-generative-ai-with-a-new-model-2.html",
     "https://www.fastcompany.com/91622660/the-ai-race-is-turning-rogue-agents-into-a-cost-of-doing-business?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
     "https://www.fastcompany.com/91615987/founder-selling-doesnt-scale-founders-technology-sales-marketing-scaling?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
     "https://www.computerworld.com/article/4235408/the-eu-is-investigating-openai-and-anthropic-following-incidents-involving-ai-agents.html",
@@ -371,7 +367,11 @@
     "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
     "https://www.fastcompany.com/91647480/ai-agents-cut-out-the-middleman-but-they-still-need-one?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
     "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
-    "https://www.forbes.com/sites/jasonsnyder/2026/11/30/the-sorcerers-apprentice-problem-who-stops-the-ai-agents/"
+    "https://www.forbes.com/sites/jasonsnyder/2026/11/30/the-sorcerers-apprentice-problem-who-stops-the-ai-agents/",
+    "https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
   ],
-  "generated_at": "2026-12-01T06:32:01.218848+00:00"
+  "generated_at": "2026-12-02T13:38:28.924857+00:00"
 }

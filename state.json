@@ -1,116 +1,6 @@
 {
   "queue": [
     {
-      "id": "0f7436f164bc",
-      "title": "JPMorgan Chase, Nebius and the Changing Economics of Enterprise AI",
-      "url": "https://www.forbes.com/sites/tiriasresearch/2026/11/30/jpmorgan-chase-nebius-and-the-changing-economics-of-enterprise-ai/",
-      "summary": "JPMorgan Chase illustrates how enterprise AI is reshaping cloud economics, creating opportunities for specialized AI infrastructure providers like Nebius and CoreWeave.",
-      "source": "Forbes Innovation",
-      "score": 8.0,
-      "published": "2026-11-30T21:16:24+00:00",
-      "fetched_at": "2026-12-01T06:31:58.970105+00:00"
-    },
-    {
-      "id": "7a77dbbcbdbe",
-      "title": "Raising API Prices for 2027? Your Customers\u2019 AI Agents Will Find Ways to Pay Less. Ours Already Do.",
-      "url": "https://www.saastr.com/raising-api-prices-for-2027-your-customers-ai-agents-will-find-ways-to-pay-less-ours-already-do/",
-      "summary": "If you&#8217;re planning price increases for 2027, especially on your API, plan for your customers&#8217; AI agents to start working around them the day they take effect. Ours already do. During the 2026 round of price increases, most B2B customers couldn&#8217;t do much about it. They complained, asked for a discount, and paid. Leaving meant... Continue Reading",
-      "source": "SaaStr",
-      "score": 5.5,
-      "published": "2026-11-30T15:00:21+00:00",
-      "fetched_at": "2026-12-01T06:31:58.219001+00:00"
-    },
-    {
-      "id": "73ffbd7264b7",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "source": "Ars Technica",
-      "score": 5.0,
-      "published": "2026-11-30T20:13:36+00:00",
-      "fetched_at": "2026-12-01T06:31:59.395459+00:00"
-    },
-    {
-      "id": "d46ec20685e2",
-      "title": "Stop Asking What Model To Use; Ask What Decision You Need To Accelerate",
-      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/stop-asking-what-model-to-use-ask-what-decision-you-need-to-accelerate/",
-      "summary": "Identify the data and context the decision requires, then determine how people and AI agents can access and trust it.",
-      "source": "Forbes Innovation",
-      "score": 4.0,
-      "published": "2026-11-30T19:15:00+00:00",
-      "fetched_at": "2026-12-01T06:31:58.970269+00:00"
-    },
-    {
-      "id": "60279c4a7523",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "source": "TechCrunch AI",
-      "score": 3.6,
-      "published": "2026-11-30T13:47:50+00:00",
-      "fetched_at": "2026-12-01T06:31:56.594043+00:00"
-    },
-    {
-      "id": "85ea25a6fa65",
-      "title": "AI agents want to cut out the middleman, but they still need one",
-      "url": "https://www.fastcompany.com/91647480/ai-agents-cut-out-the-middleman-but-they-still-need-one?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "summary": "As more people use personal AI agents, many are experiencing the joy of saving money that was previously thrown away. If you give an agent like Meta&#8217;s Muse or Anthropic\u2019s Claude Duet access to your financial records, it can spot pretty quickly which subscriptions you don&#8217;t need or aren&#8217;t using, then help you toss them and demand refunds.\n\n\n\nEven people in government are doing this. Abdulaziz Al Jaziri, the deputy CEO of the Dubai Future Foundation, told me he asked his AI agent, SpaceXSI&#8217;s Grok Bot, to review his bills, and it found he was still being charged for a tele",
-      "source": "Fast Company Tech",
-      "score": 3.3,
-      "published": "2026-11-30T18:40:50+00:00",
-      "fetched_at": "2026-12-01T06:32:01.088372+00:00"
-    },
-    {
-      "id": "edc4d282f32e",
-      "title": "Xpeng says its own chip now powers every car it sells \u2014 and eyes sales to rival robot, EV makers",
-      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
-      "summary": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies.",
-      "source": "CNBC Economy",
-      "score": 3.0,
-      "published": "2026-12-01T06:00:01+00:00",
-      "fetched_at": "2026-12-01T06:31:57.437406+00:00"
-    },
-    {
-      "id": "50b5fee4d577",
-      "title": "The Sorcerer\u2019s Apprentice Problem: Who Stops The AI Agents?",
-      "url": "https://www.forbes.com/sites/jasonsnyder/2026/11/30/the-sorcerers-apprentice-problem-who-stops-the-ai-agents/",
-      "summary": "An AI agent can be Mickey's broom in \"Fantasia,\" still working after you've said stop. Here's how to score whether anyone can actually stop yours.",
-      "source": "Forbes Innovation",
-      "score": 3.0,
-      "published": "2026-12-01T04:44:27+00:00",
-      "fetched_at": "2026-12-01T06:31:58.969815+00:00"
-    },
-    {
-      "id": "b15badd9c846",
-      "title": "Amazon thinks math can solve AI agents\u2019 biggest problem",
-      "url": "https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "summary": "Large language models are probability engines, predicting the most likely next word in a sentence or number in a sequence. But much of the most important work we want AI to do leaves little room for probability. There needs to be a deterministic mechanism that roots the AI\u2019s output firmly in reality. AI coding agents have been so productive in part because software development lends itself to objectively verifiable results.Now, some in the AI industry are trying to replicate the success of AI coding agents in other kinds of agentic work by making their behavior mathematically verifiable. Amazo",
-      "source": "Fast Company Tech",
-      "score": 11.0,
-      "published": "2026-12-01T16:30:00+00:00",
-      "fetched_at": "2026-12-02T13:38:28.780811+00:00"
-    },
-    {
-      "id": "1dc831bda624",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
-      "source": "MIT Technology Review",
-      "score": 10.8,
-      "published": "2026-12-01T12:00:00+00:00",
-      "fetched_at": "2026-12-02T13:38:22.147127+00:00"
-    },
-    {
-      "id": "a2ed34448d00",
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
-      "source": "MIT Technology Review",
-      "score": 8.4,
-      "published": "2026-12-01T13:00:00+00:00",
-      "fetched_at": "2026-12-02T13:38:22.147098+00:00"
-    },
-    {
       "id": "756cb3c09786",
       "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
       "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
@@ -119,20 +9,119 @@
       "score": 7.2,
       "published": "2026-12-01T18:59:25+00:00",
       "fetched_at": "2026-12-02T13:38:20.957327+00:00"
+    },
+    {
+      "id": "a047d376cd05",
+      "title": "Mac security, agentic AI, and why governance has to come first",
+      "url": "https://www.computerworld.com/article/4253301/mac-security-agentic-ai-and-why-governance-has-to-come-first.html",
+      "summary": "AI is reshaping the Apple and wider security landscape for attackers and defenders alike, but\u00a0Hexnode CEO Apu Pavithran\u00a0doesn\u2019t think we\u2019re in a stalemate. He believes the advantage goes to whoever has the best grip on context. As AI agents proliferate across the enterprise, he warns that many teams may be moving faster than they should.\n\n\n\n\u201cIf defenders don\u2019t meet the moment, they give up ground to AI-armed bad actors who now do much more with less,\u201d he told me. \n\n\n\nAutomation gives each side something different, he points out. Attackers get speed and the ability to probe more deeply. Defende",
+      "source": "Computerworld",
+      "score": 10.0,
+      "published": "2026-12-03T11:00:00+00:00",
+      "fetched_at": "2026-12-03T17:55:39.902074+00:00"
+    },
+    {
+      "id": "d2454422eec2",
+      "title": "Why Autonomous AI\u2019s Next Barrier Is The Data Underneath IT",
+      "url": "https://www.forbes.com/sites/garydrenik/2026/12/03/why-autonomous-ais-next-barrier-is-the-data-underneath-it/",
+      "summary": "As autonomous AI agents shift from making recommendations to executing operational actions at scale, enterprises face a growing data trust gap.",
+      "source": "Forbes Innovation",
+      "score": 9.0,
+      "published": "2026-12-03T15:00:00+00:00",
+      "fetched_at": "2026-12-03T17:55:38.516805+00:00"
+    },
+    {
+      "id": "526c714853f4",
+      "title": "Telecom Needs An Audit Trail Before Handing Its Networks To AI Agents",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/03/telecom-needs-an-audit-trail-before-handing-its-networks-to-ai-agents/",
+      "summary": "The operators that benefit most from agentic AI will be the ones that can show, at any moment, what their agents did and why.",
+      "source": "Forbes Innovation",
+      "score": 6.0,
+      "published": "2026-12-03T15:30:00+00:00",
+      "fetched_at": "2026-12-03T17:55:38.516766+00:00"
+    },
+    {
+      "id": "7329b47d4be6",
+      "title": "How Data Agents Can Help Enterprises Scale AI",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/03/how-data-agents-can-help-enterprises-scale-ai/",
+      "summary": "A new application of agentic AI, data agents, can help enterprises scale AI by keeping the data those systems depend on ready for use.",
+      "source": "Forbes Innovation",
+      "score": 6.0,
+      "published": "2026-12-03T15:00:00+00:00",
+      "fetched_at": "2026-12-03T17:55:38.516822+00:00"
+    },
+    {
+      "id": "560b6ad52ba1",
+      "title": "Ambani\u2019s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "source": "TechCrunch AI",
+      "score": 6.0,
+      "published": "2026-12-02T13:01:50+00:00",
+      "fetched_at": "2026-12-03T17:55:35.803594+00:00"
+    },
+    {
+      "id": "c92baac54bd4",
+      "title": "20VC x SaaStr: Leopold\u2019s 167-Page Comeback, OpenAI\u2019s $1.25 Trillion Problem, ElevenLabs vs. Stripe, and Why Refounding in 2027 Is Late",
+      "url": "https://www.saastr.com/20vc-x-saastr-leopolds-167-page-comeback-openais-1-25-trillion-problem-elevenlabs-vs-stripe-and-why-refounding-in-2027-is-late/",
+      "summary": "Harry Stebbings, Jason Lemkin, and Rory O&#8217;Driscoll on the hedge fund letter everyone read, the end of infinite private capital, why agents don&#8217;t churn, and the platform funds that are winning Rory is back this week, and he arrived having read all 167 pages of Leopold Aschenbrenner&#8217;s investor letter. The episode moved from that letter... Continue Reading",
+      "source": "SaaStr",
+      "score": 5.5,
+      "published": "2026-12-03T16:18:27+00:00",
+      "fetched_at": "2026-12-03T17:55:37.893018+00:00"
+    },
+    {
+      "id": "80b262235130",
+      "title": "5 Interesting Learnings from 6sense\u2019s 2026 B2B Buyer Experience Report: 92% of Winners Were on the Day 1 Shortlist, 82% of Buyers Picked Their Pre-Contact Favorite, and LLM Use Fell to 81%",
+      "url": "https://www.saastr.com/5-interesting-learnings-from-6senses-2026-b2b-buyer-experience-report-92-of-winners-were-on-the-day-1-shortlist-82-of-buyers-picked-their-pre-contact-favorite-and-llm-use-fell-to-81/",
+      "summary": "6sense published its 2026 Global B2B Buyer Experience Report on November 2. The study covers 3,596 completed-purchase journeys and 1,011 no-decision (stalled or abandoned) journeys, all purchases of $25K or more. This is the fourth year 6sense has run it. Three things to know about the data. Respondents had to have made a qualifying purchase... Continue Reading",
+      "source": "SaaStr",
+      "score": 5.5,
+      "published": "2026-12-02T13:00:17+00:00",
+      "fetched_at": "2026-12-03T17:55:37.893155+00:00"
+    },
+    {
+      "id": "6f08fea0b832",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "source": "TechCrunch AI",
+      "score": 4.8,
+      "published": "2026-12-02T19:29:16+00:00",
+      "fetched_at": "2026-12-03T17:55:35.803481+00:00"
+    },
+    {
+      "id": "06ea621c215a",
+      "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+      "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+      "summary": "Snowflake is expanding in artificial intelligence, and it's bringing its software to the Oracle cloud next.",
+      "source": "CNBC Tech",
+      "score": 4.4,
+      "published": "2026-12-02T21:37:38+00:00",
+      "fetched_at": "2026-12-03T17:55:36.991356+00:00"
+    },
+    {
+      "id": "d84b12a9dcfb",
+      "title": "Agents Will Finally Kill Email Marketing as We Know It",
+      "url": "https://www.saastr.com/agents-will-finally-kill-email-marketing-as-we-know-it/",
+      "summary": "Every few years someone predicts the end of email marketing. Social was going to replace it, then content syndication, then chat, then community, then SMS. Email outlasted all of them. It&#8217;s still the best-performing channel for most B2B companies, and at SaaStr it has driven event ticket sales, sponsorship renewals and the newsletter for 14... Continue Reading",
+      "source": "SaaStr",
+      "score": 4.4,
+      "published": "2026-12-02T15:00:59+00:00",
+      "fetched_at": "2026-12-03T17:55:37.893119+00:00"
+    },
+    {
+      "id": "ee8feba75e5e",
+      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+      "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+      "summary": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
+      "source": "CNBC Economy",
+      "score": 4.0,
+      "published": "2026-12-03T16:33:16+00:00",
+      "fetched_at": "2026-12-03T17:55:36.831287+00:00"
     }
   ],
   "history": [
-    "https://www.fastcompany.com/91622660/the-ai-race-is-turning-rogue-agents-into-a-cost-of-doing-business?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://www.fastcompany.com/91615987/founder-selling-doesnt-scale-founders-technology-sales-marketing-scaling?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://www.computerworld.com/article/4235408/the-eu-is-investigating-openai-and-anthropic-following-incidents-involving-ai-agents.html",
-    "https://www.computerworld.com/article/4235123/google-positions-gemini-4-argon-for-long-horizon-agentic-work-2.html",
-    "https://www.computerworld.com/article/4234688/microsoft-knows-it-robbed-publishers-to-train-ai-it-just-doesnt-care.html",
-    "https://www.saastr.com/2027aievents/",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/10/14/why-ai-needs-an-orchestration-layer/",
-    "https://www.cnbc.com/2026/10/14/dell-stock-barclays-enterprise-ai.html",
-    "https://techcrunch.com/2026/10/14/cedardb-wants-one-database-to-handle-both-transactions-and-analytics-as-ai-agents-raise-the-stakes/",
-    "https://www.computerworld.com/article/4235201/microsofts-agent-push-complicates-copilot-pricing.html",
-    "https://www.saastr.com/meta-ships-muse-wonder-jev-raises-870m-24-days-after-launch-and-anthropic-cuts-haiku-90-the-top-takeaways-from-this-weeks-20vc-x-saastr/",
     "https://www.forbes.com/sites/atlassian/2026/10/15/before-your-next-ai-investment-connect-your-systems-first/",
     "https://www.forbes.com/sites/atlassian/2026/10/15/the-new-boardroom-challenge-how-to-govern-ai-spend/",
     "https://www.computerworld.com/article/4235901/apples-minions-tech-turns-idle-macs-into-an-ai-data-center.html",
@@ -371,7 +360,18 @@
     "https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
     "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
     "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-    "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+    "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "https://www.computerworld.com/article/4253301/mac-security-agentic-ai-and-why-governance-has-to-come-first.html",
+    "https://www.forbes.com/sites/garydrenik/2026/12/03/why-autonomous-ais-next-barrier-is-the-data-underneath-it/",
+    "https://www.forbes.com/councils/forbestechcouncil/2026/12/03/telecom-needs-an-audit-trail-before-handing-its-networks-to-ai-agents/",
+    "https://www.forbes.com/councils/forbestechcouncil/2026/12/03/how-data-agents-can-help-enterprises-scale-ai/",
+    "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "https://www.saastr.com/20vc-x-saastr-leopolds-167-page-comeback-openais-1-25-trillion-problem-elevenlabs-vs-stripe-and-why-refounding-in-2027-is-late/",
+    "https://www.saastr.com/5-interesting-learnings-from-6senses-2026-b2b-buyer-experience-report-92-of-winners-were-on-the-day-1-shortlist-82-of-buyers-picked-their-pre-contact-favorite-and-llm-use-fell-to-81/",
+    "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+    "https://www.saastr.com/agents-will-finally-kill-email-marketing-as-we-know-it/",
+    "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html"
   ],
-  "generated_at": "2026-12-02T13:38:28.924857+00:00"
+  "generated_at": "2026-12-03T17:55:41.362095+00:00"
 }

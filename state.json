@@ -1,139 +1,127 @@
 {
   "queue": [
     {
-      "id": "a047d376cd05",
-      "title": "Mac security, agentic AI, and why governance has to come first",
-      "url": "https://www.computerworld.com/article/4253301/mac-security-agentic-ai-and-why-governance-has-to-come-first.html",
-      "summary": "AI is reshaping the Apple and wider security landscape for attackers and defenders alike, but\u00a0Hexnode CEO Apu Pavithran\u00a0doesn\u2019t think we\u2019re in a stalemate. He believes the advantage goes to whoever has the best grip on context. As AI agents proliferate across the enterprise, he warns that many teams may be moving faster than they should.\n\n\n\n\u201cIf defenders don\u2019t meet the moment, they give up ground to AI-armed bad actors who now do much more with less,\u201d he told me. \n\n\n\nAutomation gives each side something different, he points out. Attackers get speed and the ability to probe more deeply. Defende",
-      "source": "Computerworld",
-      "score": 10.0,
-      "published": "2026-12-03T11:00:00+00:00",
-      "fetched_at": "2026-12-03T17:55:39.902074+00:00"
-    },
-    {
-      "id": "d2454422eec2",
-      "title": "Why Autonomous AI\u2019s Next Barrier Is The Data Underneath IT",
-      "url": "https://www.forbes.com/sites/garydrenik/2026/12/03/why-autonomous-ais-next-barrier-is-the-data-underneath-it/",
-      "summary": "As autonomous AI agents shift from making recommendations to executing operational actions at scale, enterprises face a growing data trust gap.",
-      "source": "Forbes Innovation",
-      "score": 9.0,
-      "published": "2026-12-03T15:00:00+00:00",
-      "fetched_at": "2026-12-03T17:55:38.516805+00:00"
-    },
-    {
-      "id": "526c714853f4",
-      "title": "Telecom Needs An Audit Trail Before Handing Its Networks To AI Agents",
-      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/03/telecom-needs-an-audit-trail-before-handing-its-networks-to-ai-agents/",
-      "summary": "The operators that benefit most from agentic AI will be the ones that can show, at any moment, what their agents did and why.",
-      "source": "Forbes Innovation",
-      "score": 6.0,
-      "published": "2026-12-03T15:30:00+00:00",
-      "fetched_at": "2026-12-03T17:55:38.516766+00:00"
-    },
-    {
-      "id": "7329b47d4be6",
-      "title": "How Data Agents Can Help Enterprises Scale AI",
-      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/03/how-data-agents-can-help-enterprises-scale-ai/",
-      "summary": "A new application of agentic AI, data agents, can help enterprises scale AI by keeping the data those systems depend on ready for use.",
-      "source": "Forbes Innovation",
-      "score": 6.0,
-      "published": "2026-12-03T15:00:00+00:00",
-      "fetched_at": "2026-12-03T17:55:38.516822+00:00"
-    },
-    {
-      "id": "c92baac54bd4",
-      "title": "20VC x SaaStr: Leopold\u2019s 167-Page Comeback, OpenAI\u2019s $1.25 Trillion Problem, ElevenLabs vs. Stripe, and Why Refounding in 2027 Is Late",
-      "url": "https://www.saastr.com/20vc-x-saastr-leopolds-167-page-comeback-openais-1-25-trillion-problem-elevenlabs-vs-stripe-and-why-refounding-in-2027-is-late/",
-      "summary": "Harry Stebbings, Jason Lemkin, and Rory O&#8217;Driscoll on the hedge fund letter everyone read, the end of infinite private capital, why agents don&#8217;t churn, and the platform funds that are winning Rory is back this week, and he arrived having read all 167 pages of Leopold Aschenbrenner&#8217;s investor letter. The episode moved from that letter... Continue Reading",
+      "id": "2c9afcf1f79b",
+      "title": "I\u2019m Done Investing in AI That Just Steals Software Budget. Show Me Deals 2x Bigger Than the Pre-AI Incumbents\u2019",
+      "url": "https://www.saastr.com/im-done-investing-in-ai-that-just-steals-software-budget-show-me-deals-2x-bigger-than-the-pre-ai-incumbents/",
+      "summary": "I&#8217;ve had a run of founder meetings over the past few weeks that all ended up in the same place, so let me summarize where I&#8217;ve landed. Personally, I won&#8217;t invest in an agentic B2B company anymore at SaaStr Fund, no matter how good the AI is and no matter how good the agent is,... Continue Reading",
       "source": "SaaStr",
-      "score": 5.5,
-      "published": "2026-12-03T16:18:27+00:00",
-      "fetched_at": "2026-12-03T17:55:37.893018+00:00"
+      "score": 8.8,
+      "published": "2026-12-07T15:00:54+00:00",
+      "fetched_at": "2026-12-08T04:51:29.207839+00:00"
     },
     {
-      "id": "ee8feba75e5e",
-      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-      "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
-      "summary": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
-      "source": "CNBC Economy",
-      "score": 4.0,
-      "published": "2026-12-03T16:33:16+00:00",
-      "fetched_at": "2026-12-03T17:55:36.831287+00:00"
+      "id": "940892e32039",
+      "title": "Accenture Song and Arm execs dissect uneven AI adoption: shoppers trust chatbots more than best friends, but agents made less than 1% of holiday buys",
+      "url": "https://fortune.com/2026/12/07/ai-shopping-agents-black-friday-accenture-song-oteh-arm-badani-brainstorm-ai/",
+      "summary": "Accenture Song CEO Ndidi Oteh says AI agents made less than 1% of U.S. Black Friday and Cyber Monday purchases\u2014and could hit 10% next year.",
+      "source": "Fortune",
+      "score": 6.0,
+      "published": "2026-12-08T00:41:07+00:00",
+      "fetched_at": "2026-12-08T04:51:30.728386+00:00"
     },
     {
-      "id": "fea2eda33c4e",
-      "title": "How Perplexity Fought Off An AI Agent Attack With A Defensive Swarm",
-      "url": "https://www.forbes.com/sites/timkeary/2026/12/04/how-perplexity-fought-off-an-ai-agent-attack-with-a-defensive-swarm/",
-      "summary": "Perplexity reported an AI agent attack that its security team managed to find off with a defensive agent swarm.",
-      "source": "Forbes Innovation",
-      "score": 4.0,
-      "published": "2026-12-04T18:05:59+00:00",
-      "fetched_at": "2026-12-04T23:01:31.931723+00:00"
-    },
-    {
-      "id": "67e9f43deace",
-      "title": "Salesforce rolls out Agent Identity and Agent Memory, promising users easier access to data enterprise-wide",
-      "url": "https://www.computerworld.com/article/4256595/salesforce-rolls-out-agent-identity-and-agent-memory-promising-users-easier-access-to-data-enterprise-wide.html",
-      "summary": "Salesforce on Thursday rolled out two new agent infrastructure capabilities, following recent similar moves from AWS, IBM and Microsoft. The stated goal is to make it easier for corporate data to be safely accessed by trusted agents which could make use of it.\n\n\n\nBut analysts and consultants raised questions about whether the access might be too easy, as its convenience might unintentionally facilitate viewing of highly-sensitive data by people without the necessary clearance.\n\n\n\nThursday\u2019s rollout, according to the Salesforce news release, delivers two distinct offerings: Agent Identity and A",
+      "id": "59fd889ecb58",
+      "title": "To run large AI models locally, look to the mini-desktop",
+      "url": "https://www.computerworld.com/article/4251669/to-run-large-ai-models-locally-look-to-the-mini-desktop.html",
+      "summary": "OpenAI CEO Sam Altman caused a stir recently by suggesting that memory is wasted in PCs because it sits idle 95% of the time. The scarce resource, he argued, is better used in the cloud where it can be shared.\n\n\n\nAfter an immediate backlash, Altman walked those comments back, saying that they were taken out of context. Later still he reiterated, \u201cI think everybody should be able to buy a lot of RAM for their own computer.\u201d\n\n\n\nAnalysts have a suggestion for enterprises: put that RAM in agentic mini-desktops, not AI laptops. A small desktop may be the better investment for running large AI model",
       "source": "Computerworld",
-      "score": 4.0,
-      "published": "2026-12-04T02:16:09+00:00",
-      "fetched_at": "2026-12-04T23:01:32.915365+00:00"
+      "score": 6.0,
+      "published": "2026-12-07T12:48:42+00:00",
+      "fetched_at": "2026-12-08T04:51:30.133688+00:00"
     },
     {
-      "id": "2b8705319b4a",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "id": "ae3ff1be886d",
+      "title": "Your AI Agent Inherits Every Shortcut in Your Data Platform",
+      "url": "https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/",
+      "summary": "Picture an AI support agent telling a customer that their card was blocked for suspicious activity. The explanation is fluent, polite, and wrong. The block was lifted two days ago, but the agent read from a profile table that refreshes weekly, with no field saying how old its data was. There was no crash to [&#8230;]",
+      "source": "O'Reilly Radar",
+      "score": 5.5,
+      "published": "2026-12-07T11:49:43+00:00",
+      "fetched_at": "2026-12-08T04:51:30.510157+00:00"
+    },
+    {
+      "id": "868f21ea210a",
+      "title": "The NSA's quiet brake on frontier AI",
+      "url": "https://www.therundown.ai/articles/the-nsa-quiet-brake-on-frontier-ai",
+      "summary": "PLUS: Find out which Copilot you have at work",
+      "source": "The Rundown AI",
+      "score": 3.9,
+      "published": "2026-12-07T11:00:00+00:00",
+      "fetched_at": "2026-12-08T04:51:29.003886+00:00"
+    },
+    {
+      "id": "c6fab0bbe29f",
+      "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
       "source": "TechCrunch AI",
       "score": 3.6,
-      "published": "2026-12-04T13:00:00+00:00",
-      "fetched_at": "2026-12-04T23:01:29.776511+00:00"
+      "published": "2026-12-07T21:23:35+00:00",
+      "fetched_at": "2026-12-08T04:51:28.397918+00:00"
     },
     {
-      "id": "7dba59d335f7",
-      "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "source": "TechCrunch AI",
-      "score": 3.6,
-      "published": "2026-12-03T15:17:42+00:00",
-      "fetched_at": "2026-12-04T23:01:29.776710+00:00"
+      "id": "e6d6f3885b57",
+      "title": "The $725 Million Tealium Exit Is $175 Million in Cash: How Big-but-Not-Huge Exits Really Get Structured",
+      "url": "https://www.saastr.com/the-725-million-tealium-exit-is-175-million-in-cash-how-big-but-not-huge-exits-really-get-structured/",
+      "summary": "Zeta Global recently announced that it&#8217;s acquiring Tealium for up to $725 million. Tealium has roughly $170M in revenue, enterprise customers, gross margins above 70%, and positive cash flow. Even so, about three-quarters of the headline is paid in Zeta stock or depends on results through 2029. $725M Headline, $175M in Cash at Close The... Continue Reading",
+      "source": "SaaStr",
+      "score": 3.3,
+      "published": "2026-12-06T13:00:15+00:00",
+      "fetched_at": "2026-12-08T04:51:29.207897+00:00"
     },
     {
-      "id": "da2ec99aa567",
-      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
-      "source": "CNBC Economy",
-      "score": 3.0,
-      "published": "2026-12-04T20:52:36+00:00",
-      "fetched_at": "2026-12-04T23:01:30.524797+00:00"
-    },
-    {
-      "id": "96b6db63a2f2",
-      "title": "Who Is Governing Your AI Agents?",
-      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/04/who-is-governing-your-ai-agents/",
-      "summary": "Knowing who holds the credentials of an AI agent doesn't tell you whether the tool, device and requested action comply with company policy.",
+      "id": "360e48dbdb90",
+      "title": "Bubble Shmubble: IDC Says We're About To Have An AI Shortage",
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/07/bubble-shmubble-idc-says-were-about-to-have-an-ai-shortage/",
+      "summary": "Rather than an AI bubble, the IDC says we may be in for an AI shortage. The problem: AI agents. And, of course, constrained supply.",
       "source": "Forbes Innovation",
       "score": 3.0,
-      "published": "2026-12-04T16:15:00+00:00",
-      "fetched_at": "2026-12-04T23:01:31.931901+00:00"
+      "published": "2026-12-08T00:28:29+00:00",
+      "fetched_at": "2026-12-08T04:51:29.549453+00:00"
+    },
+    {
+      "id": "36a99893656c",
+      "title": "Next holiday season, most Americans will be using AI agents to help with their shopping, CEOs predict",
+      "url": "https://fortune.com/2026/12/07/ai-shopping-agents-next-holiday-season-brex-twilio-capital-one-brainstorm-ai/",
+      "summary": "Twilio\u2019s CEO says \u201cfor sure\u201d most of the Brainstorm AI crowd will shop with an AI agent within a year. Brex\u2019s CEO: \u201cI hope so.\u201d",
+      "source": "Fortune",
+      "score": 3.0,
+      "published": "2026-12-08T00:27:09+00:00",
+      "fetched_at": "2026-12-08T04:51:30.728413+00:00"
+    },
+    {
+      "id": "bae9ce49d418",
+      "title": "Workday\u2019s Aneel Bhusri has seen every tech wave. This is the first one that\u2019s \u2018trying to replace the human brain\u2019",
+      "url": "https://fortune.com/2026/12/07/workday-ceo-aneel-bhusri-ai-replace-human-brain-labor-disruptor-saaspocalypse-brainstorm-ai/",
+      "summary": "Workday\u2019s cofounder says investors bracing for the \u201cSaaSpocalypse\u201d have the wrong victim: AI is \u201cmore of a labor disrupter.\u201d",
+      "source": "Fortune",
+      "score": 3.0,
+      "published": "2026-12-07T22:54:03+00:00",
+      "fetched_at": "2026-12-08T04:51:30.728512+00:00"
+    },
+    {
+      "id": "7a373999ed69",
+      "title": "Intel\u2019s New AI Strategy: Forget Training And  Focus On Inference",
+      "url": "https://www.forbes.com/sites/karlfreund/2026/12/07/intels-new-ai-strategy-forget-training-and--focus-on-inference/",
+      "summary": "Intel's AI strategy focuses on inference and agentic AI rather than competing with Nvidia on peak training performance.",
+      "source": "Forbes Innovation",
+      "score": 3.0,
+      "published": "2026-12-07T20:58:17+00:00",
+      "fetched_at": "2026-12-08T04:51:29.549652+00:00"
+    },
+    {
+      "id": "f2f987e3903f",
+      "title": "Want AI without the environmental cost? These chatbots offer an alternative",
+      "url": "https://www.fastcompany.com/91653090/want-ai-without-the-environmental-cost-these-chatbots-offer-an-alternative?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "summary": "If you need to use AI but don\u2019t like the environmental impact\u2014or the risk that your data might not be private\u2014there are a growing number of alternatives to ChatGPT and Claude.\n\n\n\nOne of them, Toyboat, grew out of the frustration that Dan Knights, a University of Minnesota computer science professor, felt with the AI tools he used in his daily work. Knights initially built the app for himself but made it publicly available after realizing others shared his concerns. The platform relies on independently hosted open models. \u201cThey\u2019re not run by the companies that make the models, which means we co",
+      "source": "Fast Company Tech",
+      "score": 2.2,
+      "published": "2026-12-07T11:07:00+00:00",
+      "fetched_at": "2026-12-08T04:51:30.819734+00:00"
     }
   ],
   "history": [
-    "https://techcrunch.com/podcast/physical-ai-is-more-than-robots-says-the-nvidia-veteran-now-investing-in-it/",
-    "https://www.computerworld.com/article/4236641/ai-datacenter-capex-will-far-exceed-forecast-revenue-through-2030-3.html",
-    "https://www.fastcompany.com/91623061/ai-model-emergency-brake-or-architectural-demotion?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://techcrunch.com/2026/10/19/nvidia-launches-new-open-models-to-run-agents-in-the-enterprise-and-on-pcs/",
-    "https://www.fastcompany.com/91623061/ai-model-emergency-brake-or-architectural-demotion",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/10/19/the-two-worst-words-in-enterprise-ai/",
-    "https://techcrunch.com/2026/10/19/laplace-intelligence-red-teams-robots-and-self-driving-cars-before-they-hit-the-real-world/",
-    "https://www.oreilly.com/radar/building-an-ai-analyst-one-football-argument-at-a-time/",
-    "https://www.fastcompany.com/91625964/user-told-metas-muse-sell-keyboard-what-happened-next-alarming?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://www.oreilly.com/radar/ai-changed-how-we-code-it-hasnt-changed-how-we-work-together/",
-    "https://www.fastcompany.com/91625964/user-told-metas-muse-sell-keyboard-what-happened-next-alarming",
-    "https://www.computerworld.com/article/4229136/best-way-to-tame-shadow-ai-is-to-combine-tactics.html",
     "https://www.technologyreview.com/2026/10/19/1147186/making-the-internet-better-for-ai-agents-might-make-it-worse-for-everyone-else/",
     "https://techcrunch.com/2026/10/19/people-are-using-ai-to-make-their-smart-tvs-dumb-again/",
     "https://www.computerworld.com/article/4238623/rogue-ai-when-agents-stop-advising-and-start-acting.html",
@@ -371,7 +359,19 @@
     "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
     "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
     "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/12/04/who-is-governing-your-ai-agents/"
+    "https://www.forbes.com/councils/forbestechcouncil/2026/12/04/who-is-governing-your-ai-agents/",
+    "https://www.saastr.com/im-done-investing-in-ai-that-just-steals-software-budget-show-me-deals-2x-bigger-than-the-pre-ai-incumbents/",
+    "https://fortune.com/2026/12/07/ai-shopping-agents-black-friday-accenture-song-oteh-arm-badani-brainstorm-ai/",
+    "https://www.computerworld.com/article/4251669/to-run-large-ai-models-locally-look-to-the-mini-desktop.html",
+    "https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/",
+    "https://www.therundown.ai/articles/the-nsa-quiet-brake-on-frontier-ai",
+    "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "https://www.saastr.com/the-725-million-tealium-exit-is-175-million-in-cash-how-big-but-not-huge-exits-really-get-structured/",
+    "https://www.forbes.com/sites/johnkoetsier/2026/12/07/bubble-shmubble-idc-says-were-about-to-have-an-ai-shortage/",
+    "https://fortune.com/2026/12/07/ai-shopping-agents-next-holiday-season-brex-twilio-capital-one-brainstorm-ai/",
+    "https://fortune.com/2026/12/07/workday-ceo-aneel-bhusri-ai-replace-human-brain-labor-disruptor-saaspocalypse-brainstorm-ai/",
+    "https://www.forbes.com/sites/karlfreund/2026/12/07/intels-new-ai-strategy-forget-training-and--focus-on-inference/",
+    "https://www.fastcompany.com/91653090/want-ai-without-the-environmental-cost-these-chatbots-offer-an-alternative?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss"
   ],
-  "generated_at": "2026-12-04T23:01:34.463539+00:00"
+  "generated_at": "2026-12-08T04:51:30.932642+00:00"
 }

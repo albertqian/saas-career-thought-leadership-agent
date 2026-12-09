@@ -61,16 +61,6 @@
       "fetched_at": "2026-12-08T04:51:28.397918+00:00"
     },
     {
-      "id": "e6d6f3885b57",
-      "title": "The $725 Million Tealium Exit Is $175 Million in Cash: How Big-but-Not-Huge Exits Really Get Structured",
-      "url": "https://www.saastr.com/the-725-million-tealium-exit-is-175-million-in-cash-how-big-but-not-huge-exits-really-get-structured/",
-      "summary": "Zeta Global recently announced that it&#8217;s acquiring Tealium for up to $725 million. Tealium has roughly $170M in revenue, enterprise customers, gross margins above 70%, and positive cash flow. Even so, about three-quarters of the headline is paid in Zeta stock or depends on results through 2029. $725M Headline, $175M in Cash at Close The... Continue Reading",
-      "source": "SaaStr",
-      "score": 3.3,
-      "published": "2026-12-06T13:00:15+00:00",
-      "fetched_at": "2026-12-08T04:51:29.207897+00:00"
-    },
-    {
       "id": "360e48dbdb90",
       "title": "Bubble Shmubble: IDC Says We're About To Have An AI Shortage",
       "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/07/bubble-shmubble-idc-says-were-about-to-have-an-ai-shortage/",
@@ -119,10 +109,19 @@
       "score": 2.2,
       "published": "2026-12-07T11:07:00+00:00",
       "fetched_at": "2026-12-08T04:51:30.819734+00:00"
+    },
+    {
+      "id": "eec8355f2ee3",
+      "title": "How control planes could reshape the balance of power in AI",
+      "url": "https://www.fastcompany.com/91653587/how-control-planes-could-reshape-the-balance-of-power-in-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "summary": "There&#8217;s been no shortage of coverage of the large language models, data centers, and chips powering the artificial intelligence boom. Less has been written about control planes, although lately a lot of tech companies seem to have taken an interest in them.\n\n\n\nControl planes aren&#8217;t new. In computer networking, they&#8217;ve long helped determine where data gets sent. But the concept has become more interesting in the context of AI agents. Think of a control plane as a digital control panel that also gets to decide which agents are allowed to push which buttons. One AI agent, for ex",
+      "source": "Fast Company Tech",
+      "score": 8.8,
+      "published": "2026-12-08T10:11:00+00:00",
+      "fetched_at": "2026-12-09T01:43:21.912744+00:00"
     }
   ],
   "history": [
-    "https://www.technologyreview.com/2026/10/19/1147186/making-the-internet-better-for-ai-agents-might-make-it-worse-for-everyone-else/",
     "https://techcrunch.com/2026/10/19/people-are-using-ai-to-make-their-smart-tvs-dumb-again/",
     "https://www.computerworld.com/article/4238623/rogue-ai-when-agents-stop-advising-and-start-acting.html",
     "https://www.forbes.com/sites/insights-acxiom/2026/10/21/3-ways-to-move-enterprise-ai-from-ambition-to-action/",
@@ -371,7 +370,8 @@
     "https://fortune.com/2026/12/07/ai-shopping-agents-next-holiday-season-brex-twilio-capital-one-brainstorm-ai/",
     "https://fortune.com/2026/12/07/workday-ceo-aneel-bhusri-ai-replace-human-brain-labor-disruptor-saaspocalypse-brainstorm-ai/",
     "https://www.forbes.com/sites/karlfreund/2026/12/07/intels-new-ai-strategy-forget-training-and--focus-on-inference/",
-    "https://www.fastcompany.com/91653090/want-ai-without-the-environmental-cost-these-chatbots-offer-an-alternative?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss"
+    "https://www.fastcompany.com/91653090/want-ai-without-the-environmental-cost-these-chatbots-offer-an-alternative?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "https://www.fastcompany.com/91653587/how-control-planes-could-reshape-the-balance-of-power-in-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss"
   ],
-  "generated_at": "2026-12-08T04:51:30.932642+00:00"
+  "generated_at": "2026-12-09T01:43:22.078352+00:00"
 }

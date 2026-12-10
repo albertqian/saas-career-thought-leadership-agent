@@ -1,116 +1,6 @@
 {
   "queue": [
     {
-      "id": "2c9afcf1f79b",
-      "title": "I\u2019m Done Investing in AI That Just Steals Software Budget. Show Me Deals 2x Bigger Than the Pre-AI Incumbents\u2019",
-      "url": "https://www.saastr.com/im-done-investing-in-ai-that-just-steals-software-budget-show-me-deals-2x-bigger-than-the-pre-ai-incumbents/",
-      "summary": "I&#8217;ve had a run of founder meetings over the past few weeks that all ended up in the same place, so let me summarize where I&#8217;ve landed. Personally, I won&#8217;t invest in an agentic B2B company anymore at SaaStr Fund, no matter how good the AI is and no matter how good the agent is,... Continue Reading",
-      "source": "SaaStr",
-      "score": 8.8,
-      "published": "2026-12-07T15:00:54+00:00",
-      "fetched_at": "2026-12-08T04:51:29.207839+00:00"
-    },
-    {
-      "id": "940892e32039",
-      "title": "Accenture Song and Arm execs dissect uneven AI adoption: shoppers trust chatbots more than best friends, but agents made less than 1% of holiday buys",
-      "url": "https://fortune.com/2026/12/07/ai-shopping-agents-black-friday-accenture-song-oteh-arm-badani-brainstorm-ai/",
-      "summary": "Accenture Song CEO Ndidi Oteh says AI agents made less than 1% of U.S. Black Friday and Cyber Monday purchases\u2014and could hit 10% next year.",
-      "source": "Fortune",
-      "score": 6.0,
-      "published": "2026-12-08T00:41:07+00:00",
-      "fetched_at": "2026-12-08T04:51:30.728386+00:00"
-    },
-    {
-      "id": "59fd889ecb58",
-      "title": "To run large AI models locally, look to the mini-desktop",
-      "url": "https://www.computerworld.com/article/4251669/to-run-large-ai-models-locally-look-to-the-mini-desktop.html",
-      "summary": "OpenAI CEO Sam Altman caused a stir recently by suggesting that memory is wasted in PCs because it sits idle 95% of the time. The scarce resource, he argued, is better used in the cloud where it can be shared.\n\n\n\nAfter an immediate backlash, Altman walked those comments back, saying that they were taken out of context. Later still he reiterated, \u201cI think everybody should be able to buy a lot of RAM for their own computer.\u201d\n\n\n\nAnalysts have a suggestion for enterprises: put that RAM in agentic mini-desktops, not AI laptops. A small desktop may be the better investment for running large AI model",
-      "source": "Computerworld",
-      "score": 6.0,
-      "published": "2026-12-07T12:48:42+00:00",
-      "fetched_at": "2026-12-08T04:51:30.133688+00:00"
-    },
-    {
-      "id": "ae3ff1be886d",
-      "title": "Your AI Agent Inherits Every Shortcut in Your Data Platform",
-      "url": "https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/",
-      "summary": "Picture an AI support agent telling a customer that their card was blocked for suspicious activity. The explanation is fluent, polite, and wrong. The block was lifted two days ago, but the agent read from a profile table that refreshes weekly, with no field saying how old its data was. There was no crash to [&#8230;]",
-      "source": "O'Reilly Radar",
-      "score": 5.5,
-      "published": "2026-12-07T11:49:43+00:00",
-      "fetched_at": "2026-12-08T04:51:30.510157+00:00"
-    },
-    {
-      "id": "868f21ea210a",
-      "title": "The NSA's quiet brake on frontier AI",
-      "url": "https://www.therundown.ai/articles/the-nsa-quiet-brake-on-frontier-ai",
-      "summary": "PLUS: Find out which Copilot you have at work",
-      "source": "The Rundown AI",
-      "score": 3.9,
-      "published": "2026-12-07T11:00:00+00:00",
-      "fetched_at": "2026-12-08T04:51:29.003886+00:00"
-    },
-    {
-      "id": "c6fab0bbe29f",
-      "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "source": "TechCrunch AI",
-      "score": 3.6,
-      "published": "2026-12-07T21:23:35+00:00",
-      "fetched_at": "2026-12-08T04:51:28.397918+00:00"
-    },
-    {
-      "id": "360e48dbdb90",
-      "title": "Bubble Shmubble: IDC Says We're About To Have An AI Shortage",
-      "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/07/bubble-shmubble-idc-says-were-about-to-have-an-ai-shortage/",
-      "summary": "Rather than an AI bubble, the IDC says we may be in for an AI shortage. The problem: AI agents. And, of course, constrained supply.",
-      "source": "Forbes Innovation",
-      "score": 3.0,
-      "published": "2026-12-08T00:28:29+00:00",
-      "fetched_at": "2026-12-08T04:51:29.549453+00:00"
-    },
-    {
-      "id": "36a99893656c",
-      "title": "Next holiday season, most Americans will be using AI agents to help with their shopping, CEOs predict",
-      "url": "https://fortune.com/2026/12/07/ai-shopping-agents-next-holiday-season-brex-twilio-capital-one-brainstorm-ai/",
-      "summary": "Twilio\u2019s CEO says \u201cfor sure\u201d most of the Brainstorm AI crowd will shop with an AI agent within a year. Brex\u2019s CEO: \u201cI hope so.\u201d",
-      "source": "Fortune",
-      "score": 3.0,
-      "published": "2026-12-08T00:27:09+00:00",
-      "fetched_at": "2026-12-08T04:51:30.728413+00:00"
-    },
-    {
-      "id": "bae9ce49d418",
-      "title": "Workday\u2019s Aneel Bhusri has seen every tech wave. This is the first one that\u2019s \u2018trying to replace the human brain\u2019",
-      "url": "https://fortune.com/2026/12/07/workday-ceo-aneel-bhusri-ai-replace-human-brain-labor-disruptor-saaspocalypse-brainstorm-ai/",
-      "summary": "Workday\u2019s cofounder says investors bracing for the \u201cSaaSpocalypse\u201d have the wrong victim: AI is \u201cmore of a labor disrupter.\u201d",
-      "source": "Fortune",
-      "score": 3.0,
-      "published": "2026-12-07T22:54:03+00:00",
-      "fetched_at": "2026-12-08T04:51:30.728512+00:00"
-    },
-    {
-      "id": "7a373999ed69",
-      "title": "Intel\u2019s New AI Strategy: Forget Training And  Focus On Inference",
-      "url": "https://www.forbes.com/sites/karlfreund/2026/12/07/intels-new-ai-strategy-forget-training-and--focus-on-inference/",
-      "summary": "Intel's AI strategy focuses on inference and agentic AI rather than competing with Nvidia on peak training performance.",
-      "source": "Forbes Innovation",
-      "score": 3.0,
-      "published": "2026-12-07T20:58:17+00:00",
-      "fetched_at": "2026-12-08T04:51:29.549652+00:00"
-    },
-    {
-      "id": "f2f987e3903f",
-      "title": "Want AI without the environmental cost? These chatbots offer an alternative",
-      "url": "https://www.fastcompany.com/91653090/want-ai-without-the-environmental-cost-these-chatbots-offer-an-alternative?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "summary": "If you need to use AI but don\u2019t like the environmental impact\u2014or the risk that your data might not be private\u2014there are a growing number of alternatives to ChatGPT and Claude.\n\n\n\nOne of them, Toyboat, grew out of the frustration that Dan Knights, a University of Minnesota computer science professor, felt with the AI tools he used in his daily work. Knights initially built the app for himself but made it publicly available after realizing others shared his concerns. The platform relies on independently hosted open models. \u201cThey\u2019re not run by the companies that make the models, which means we co",
-      "source": "Fast Company Tech",
-      "score": 2.2,
-      "published": "2026-12-07T11:07:00+00:00",
-      "fetched_at": "2026-12-08T04:51:30.819734+00:00"
-    },
-    {
       "id": "eec8355f2ee3",
       "title": "How control planes could reshape the balance of power in AI",
       "url": "https://www.fastcompany.com/91653587/how-control-planes-could-reshape-the-balance-of-power-in-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
@@ -119,20 +9,119 @@
       "score": 8.8,
       "published": "2026-12-08T10:11:00+00:00",
       "fetched_at": "2026-12-09T01:43:21.912744+00:00"
+    },
+    {
+      "id": "7fdb0571072d",
+      "title": "HubSpot Charges $10 a Meeting. Ours Cost $514. And 10K Took 1,600 Hours to Build: The Agents #020",
+      "url": "https://www.saastr.com/hubspot-charges-10-a-meeting-ours-cost-514-and-10k-took-1600-hours-to-build-the-agents-020/",
+      "summary": "The Agents is our weekly show on what actually happens when you run a real business on AI agents. We&#8217;re 3 humans, 21 agents and a dog, running SaaStr&#8217;s ~$20M business. Each week Amelia Lerutte (our Chief AI Officer) and I share what&#8217;s working, what isn&#8217;t, and what it costs. This week we priced our... Continue Reading",
+      "source": "SaaStr",
+      "score": 6.6,
+      "published": "2026-12-09T20:21:17+00:00",
+      "fetched_at": "2026-12-10T06:07:49.345708+00:00"
+    },
+    {
+      "id": "c45a641fbceb",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "source": "TechCrunch AI",
+      "score": 6.0,
+      "published": "2026-12-09T15:25:26+00:00",
+      "fetched_at": "2026-12-10T06:07:47.761060+00:00"
+    },
+    {
+      "id": "4c73f55e1c48",
+      "title": "How Agents Churn Differently Than Humans: They Pick Before Anyone Shops, Leave Without Telling You, and Rarely Come Back",
+      "url": "https://www.saastr.com/how-agents-churn-differently-than-humans-they-pick-before-anyone-shops-leave-without-telling-you-and-rarely-come-back/",
+      "summary": "Six things we&#8217;ve learned running 20+ agents in production at SaaStr, and what B2B vendors should change about retention in 2027 For 20 years, B2B churn followed a predictable pattern. A champion left, a new VP brought in their own tools, a renewal came up, procurement ran a bake-off, and an AE and a CSM... Continue Reading",
+      "source": "SaaStr",
+      "score": 4.4,
+      "published": "2026-12-09T15:00:22+00:00",
+      "fetched_at": "2026-12-10T06:07:49.345745+00:00"
+    },
+    {
+      "id": "f038ccb7a21e",
+      "title": "Physical AI Needs Its Own Databricks, Says VC Behind $31 Million LatentWorlds Seed",
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/",
+      "summary": "We're generating more and more petabytes of physical AI data to train foundation models for robots. LatentWorlds says it can make that much more efficient.",
+      "source": "Forbes Innovation",
+      "score": 4.0,
+      "published": "2026-12-09T18:29:21+00:00",
+      "fetched_at": "2026-12-10T06:07:50.034023+00:00"
+    },
+    {
+      "id": "2f94d09581c5",
+      "title": "Canva launches Cora, its AI assistant \u2018do-over\u2019",
+      "url": "https://www.computerworld.com/article/4258043/canva-rebuilds-ai-assistant-from-ground-up-to-address-quality-and-cost-concerns.html",
+      "summary": "Canva unveiled Cora on Tuesday, an updated version of its AI assistant that it claims is faster, costs less to deliver, and generates higher-quality outputs.\n\n\n\nCanva launched the first of version its AI assistant in 2025; it now has 80 million users, the company said. Canva AI 2.0 followed as a research preview in April this year. Adding agentic features and the ability to generate \u201cfully layered, editable output from a single prompt,\u201d the company described the new tool as the \u201cmost significant product evolution\u201d since the online design platform first launched in 2013.\n\n\n\nHowever, the company",
+      "source": "Computerworld",
+      "score": 4.0,
+      "published": "2026-12-08T18:21:14+00:00",
+      "fetched_at": "2026-12-10T06:07:50.838046+00:00"
+    },
+    {
+      "id": "cd5c9ad26828",
+      "title": "Some businesses simply can\u2019t stop a compromised agent, report finds",
+      "url": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+      "summary": "An AI agent can delete your database in seconds, but 78% of survey respondents need at least an hour to get one under control.",
+      "source": "ZDNet",
+      "score": 4.0,
+      "published": "2026-12-08T17:55:26+00:00",
+      "fetched_at": "2026-12-10T06:07:50.514628+00:00"
+    },
+    {
+      "id": "18fd4afb4631",
+      "title": "Are multi-day outages Microsoft\u2019s new normal?",
+      "url": "https://www.computerworld.com/article/4257764/are-multi-day-outages-microsofts-new-normal.html",
+      "summary": "The two-day worldwide outage of Microsoft\u2019s most important services, including Outlook, Teams, Microsoft 365, and Copilot, November 12 through 13 appears to have been longest outage of Microsoft products in the company\u2019s history \u2014 and potentially the longest cloud-related outage by any major tech company.\n\n\n\nMicrosoft 365 Core President Jason Henderson wrote in a memo that the incident affected the company\u2019s customers more severely than any other in the history of Exchange Online, according to Reuters.\n\n\n\nDays after the outage, Microsoft declared a \u201cCode Red\u201d emergency drive to overhaul the wa",
+      "source": "Computerworld",
+      "score": 4.0,
+      "published": "2026-12-08T13:19:17+00:00",
+      "fetched_at": "2026-12-10T06:07:50.838173+00:00"
+    },
+    {
+      "id": "a88d59852d16",
+      "title": "Real-time AI avatar has a Shaq-sized moment",
+      "url": "https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment",
+      "summary": "PLUS: Go from photo to flowchart with AI",
+      "source": "The Rundown AI",
+      "score": 3.9,
+      "published": "2026-12-08T11:00:00+00:00",
+      "fetched_at": "2026-12-10T06:07:49.031221+00:00"
+    },
+    {
+      "id": "fb9402ac21b8",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "source": "TechCrunch AI",
+      "score": 3.6,
+      "published": "2026-12-09T21:17:22+00:00",
+      "fetched_at": "2026-12-10T06:07:47.760881+00:00"
+    },
+    {
+      "id": "b88e36a4de53",
+      "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them \u2014 a messaging app \u2014 rather than requiring them to download a separate application just to run the AI assistant.",
+      "source": "TechCrunch AI",
+      "score": 3.6,
+      "published": "2026-12-09T17:50:19+00:00",
+      "fetched_at": "2026-12-10T06:07:47.760977+00:00"
+    },
+    {
+      "id": "9bb516bc3c05",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "source": "TechCrunch AI",
+      "score": 3.6,
+      "published": "2026-12-09T16:30:00+00:00",
+      "fetched_at": "2026-12-10T06:07:47.761040+00:00"
     }
   ],
   "history": [
-    "https://techcrunch.com/2026/10/19/people-are-using-ai-to-make-their-smart-tvs-dumb-again/",
-    "https://www.computerworld.com/article/4238623/rogue-ai-when-agents-stop-advising-and-start-acting.html",
-    "https://www.forbes.com/sites/insights-acxiom/2026/10/21/3-ways-to-move-enterprise-ai-from-ambition-to-action/",
-    "https://www.zdnet.com/innovation/exclusive-servicenow-and-nvidia-launch-arc-a-new-ai-agent-for-enterprise/",
-    "https://techcrunch.com/2026/10/19/microsoft-says-ai-agents-are-like-insider-threats-as-frontier-models-cant-be-trusted/",
-    "https://www.theverge.com/transportation/1014322/gm-onward-ai-ev-battery-compute-av",
-    "https://www.wired.com/story/jensen-huangs-vision-for-europe-runs-on-plug-in-data-centers/",
-    "https://www.saastr.com/5-interesting-learnings-from-braze-at-910-million-in-revenue-a-5-66b-sale-to-salesforce-26-growth-and-operating-expenses-up-just-6/",
-    "https://www.computerworld.com/article/4238616/ai-isnt-hallucinating-but-your-data-might-be.html",
-    "https://techcrunch.com/2026/10/21/while-amazon-blocks-ai-agents-walmart-rolls-out-the-welcome-mat/",
-    "https://techcrunch.com/2026/10/20/otter-ai-raises-320-million-from-general-catalysts-growth-fund-for-its-meeting-tool/",
     "https://www.theverge.com/ai-artificial-intelligence/1015843/anthropic-claude-duet-ai-agent",
     "https://www.theverge.com/ai-artificial-intelligence/1015715/walmart-ai-shopping-agents",
     "https://www.theverge.com/news/1017012/discord-markdown-previews-organize-servers-channels",
@@ -371,7 +360,18 @@
     "https://fortune.com/2026/12/07/workday-ceo-aneel-bhusri-ai-replace-human-brain-labor-disruptor-saaspocalypse-brainstorm-ai/",
     "https://www.forbes.com/sites/karlfreund/2026/12/07/intels-new-ai-strategy-forget-training-and--focus-on-inference/",
     "https://www.fastcompany.com/91653090/want-ai-without-the-environmental-cost-these-chatbots-offer-an-alternative?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://www.fastcompany.com/91653587/how-control-planes-could-reshape-the-balance-of-power-in-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss"
+    "https://www.fastcompany.com/91653587/how-control-planes-could-reshape-the-balance-of-power-in-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "https://www.saastr.com/hubspot-charges-10-a-meeting-ours-cost-514-and-10k-took-1600-hours-to-build-the-agents-020/",
+    "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "https://www.saastr.com/how-agents-churn-differently-than-humans-they-pick-before-anyone-shops-leave-without-telling-you-and-rarely-come-back/",
+    "https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/",
+    "https://www.computerworld.com/article/4258043/canva-rebuilds-ai-assistant-from-ground-up-to-address-quality-and-cost-concerns.html",
+    "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+    "https://www.computerworld.com/article/4257764/are-multi-day-outages-microsofts-new-normal.html",
+    "https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment",
+    "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
   ],
-  "generated_at": "2026-12-09T01:43:22.078352+00:00"
+  "generated_at": "2026-12-10T06:07:51.991557+00:00"
 }

@@ -1,16 +1,6 @@
 {
   "queue": [
     {
-      "id": "eec8355f2ee3",
-      "title": "How control planes could reshape the balance of power in AI",
-      "url": "https://www.fastcompany.com/91653587/how-control-planes-could-reshape-the-balance-of-power-in-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "summary": "There&#8217;s been no shortage of coverage of the large language models, data centers, and chips powering the artificial intelligence boom. Less has been written about control planes, although lately a lot of tech companies seem to have taken an interest in them.\n\n\n\nControl planes aren&#8217;t new. In computer networking, they&#8217;ve long helped determine where data gets sent. But the concept has become more interesting in the context of AI agents. Think of a control plane as a digital control panel that also gets to decide which agents are allowed to push which buttons. One AI agent, for ex",
-      "source": "Fast Company Tech",
-      "score": 8.8,
-      "published": "2026-12-08T10:11:00+00:00",
-      "fetched_at": "2026-12-09T01:43:21.912744+00:00"
-    },
-    {
       "id": "7fdb0571072d",
       "title": "HubSpot Charges $10 a Meeting. Ours Cost $514. And 10K Took 1,600 Hours to Build: The Agents #020",
       "url": "https://www.saastr.com/hubspot-charges-10-a-meeting-ours-cost-514-and-10k-took-1600-hours-to-build-the-agents-020/",
@@ -51,46 +41,6 @@
       "fetched_at": "2026-12-10T06:07:50.034023+00:00"
     },
     {
-      "id": "2f94d09581c5",
-      "title": "Canva launches Cora, its AI assistant \u2018do-over\u2019",
-      "url": "https://www.computerworld.com/article/4258043/canva-rebuilds-ai-assistant-from-ground-up-to-address-quality-and-cost-concerns.html",
-      "summary": "Canva unveiled Cora on Tuesday, an updated version of its AI assistant that it claims is faster, costs less to deliver, and generates higher-quality outputs.\n\n\n\nCanva launched the first of version its AI assistant in 2025; it now has 80 million users, the company said. Canva AI 2.0 followed as a research preview in April this year. Adding agentic features and the ability to generate \u201cfully layered, editable output from a single prompt,\u201d the company described the new tool as the \u201cmost significant product evolution\u201d since the online design platform first launched in 2013.\n\n\n\nHowever, the company",
-      "source": "Computerworld",
-      "score": 4.0,
-      "published": "2026-12-08T18:21:14+00:00",
-      "fetched_at": "2026-12-10T06:07:50.838046+00:00"
-    },
-    {
-      "id": "cd5c9ad26828",
-      "title": "Some businesses simply can\u2019t stop a compromised agent, report finds",
-      "url": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
-      "summary": "An AI agent can delete your database in seconds, but 78% of survey respondents need at least an hour to get one under control.",
-      "source": "ZDNet",
-      "score": 4.0,
-      "published": "2026-12-08T17:55:26+00:00",
-      "fetched_at": "2026-12-10T06:07:50.514628+00:00"
-    },
-    {
-      "id": "18fd4afb4631",
-      "title": "Are multi-day outages Microsoft\u2019s new normal?",
-      "url": "https://www.computerworld.com/article/4257764/are-multi-day-outages-microsofts-new-normal.html",
-      "summary": "The two-day worldwide outage of Microsoft\u2019s most important services, including Outlook, Teams, Microsoft 365, and Copilot, November 12 through 13 appears to have been longest outage of Microsoft products in the company\u2019s history \u2014 and potentially the longest cloud-related outage by any major tech company.\n\n\n\nMicrosoft 365 Core President Jason Henderson wrote in a memo that the incident affected the company\u2019s customers more severely than any other in the history of Exchange Online, according to Reuters.\n\n\n\nDays after the outage, Microsoft declared a \u201cCode Red\u201d emergency drive to overhaul the wa",
-      "source": "Computerworld",
-      "score": 4.0,
-      "published": "2026-12-08T13:19:17+00:00",
-      "fetched_at": "2026-12-10T06:07:50.838173+00:00"
-    },
-    {
-      "id": "a88d59852d16",
-      "title": "Real-time AI avatar has a Shaq-sized moment",
-      "url": "https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment",
-      "summary": "PLUS: Go from photo to flowchart with AI",
-      "source": "The Rundown AI",
-      "score": 3.9,
-      "published": "2026-12-08T11:00:00+00:00",
-      "fetched_at": "2026-12-10T06:07:49.031221+00:00"
-    },
-    {
       "id": "fb9402ac21b8",
       "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
       "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
@@ -119,14 +69,59 @@
       "score": 3.6,
       "published": "2026-12-09T16:30:00+00:00",
       "fetched_at": "2026-12-10T06:07:47.761040+00:00"
+    },
+    {
+      "id": "27dea912b4da",
+      "title": "AI agents are breaking the software pricing model; Microsoft is adjusting its meter",
+      "url": "https://www.computerworld.com/article/4259212/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter-2.html",
+      "summary": "Predictable per-seat software license is giving way to a more complicated scenario: Paying for AI agents according to how much work they actually do.\n\n\n\nMicrosoft is embracing this shift by tying Copilot Credit consumption to task complexity in Dynamics 365.\n\n\n\nUnder its current pricing structure, each action consumes a fixed number of credits, regardless of whether it involves a simple, single-step task or a complex, multi-step workflow. Beginning in January 2027, however, credit consumption by Dynamics 365 agents will vary, potentially significantly, depending on the work involved.\n\n\n\n\u201cThis ",
+      "source": "Computerworld",
+      "score": 7.0,
+      "published": "2026-12-10T14:55:50+00:00",
+      "fetched_at": "2026-12-11T07:57:39.388669+00:00"
+    },
+    {
+      "id": "e8fe5429ab84",
+      "title": "Generative AI in the Real World: Neal Ford and Mark Richards on Architecture as Code with GenAI",
+      "url": "https://www.oreilly.com/radar/podcast/generative-ai-in-the-real-world-neal-ford-and-mark-richards-on-architecture-as-code-with-genai/",
+      "summary": "This post was created with the assistance of AI, based on a transcript of the conversation. The original version of Twitter was written in Ruby on Rails, which helped the team ship quickly. But then the site got so popular so fast that it scaled beyond the capabilities of the system. As architect Neal Ford [&#8230;]",
+      "source": "O'Reilly Radar",
+      "score": 6.6,
+      "published": "2026-12-10T17:54:29+00:00",
+      "fetched_at": "2026-12-11T07:57:39.772941+00:00"
+    },
+    {
+      "id": "fa3530f0e5f4",
+      "title": "Synopsys Brings Agentic AI To The Physics Of Chip Manufacturing",
+      "url": "https://www.forbes.com/sites/marcochiappetta/2026/12/10/synopsys-brings-agentic-ai-to-the-physics-of-chip-manufacturing/",
+      "summary": "By integrating AI agents into advanced physics simulations to accelerate development cycles, Synopsys could reshape the economics of chip design and manufacturing.",
+      "source": "Forbes Innovation",
+      "score": 6.0,
+      "published": "2026-12-10T20:50:44+00:00",
+      "fetched_at": "2026-12-11T07:57:37.840464+00:00"
+    },
+    {
+      "id": "e3da2b1cc78f",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "source": "TechCrunch AI",
+      "score": 4.8,
+      "published": "2026-12-11T07:41:20+00:00",
+      "fetched_at": "2026-12-11T07:57:34.934047+00:00"
+    },
+    {
+      "id": "48cea37ec0ed",
+      "title": "Adobe Says It Will Barely Grow at All Next Year. Is the Real SaaSpocalypse Still to Come?",
+      "url": "https://www.saastr.com/adobe-says-it-will-barely-grow-at-all-next-year-is-the-real-saaspocalypse-still-to-come/",
+      "summary": "Adobe just reported, and the quarter itself was fine. Q4 revenue hit a record $6.87 billion, up 11% year over year, or 10% in constant currency. Both revenue and non-GAAP EPS came in above the high end of Adobe&#8217;s own targets. Then Adobe gave its 2027 outlook. The company expects ending ARR to grow only... Continue Reading",
+      "source": "SaaStr",
+      "score": 4.4,
+      "published": "2026-12-10T13:00:47+00:00",
+      "fetched_at": "2026-12-11T07:57:36.914808+00:00"
     }
   ],
   "history": [
-    "https://www.theverge.com/ai-artificial-intelligence/1015843/anthropic-claude-duet-ai-agent",
-    "https://www.theverge.com/ai-artificial-intelligence/1015715/walmart-ai-shopping-agents",
-    "https://www.theverge.com/news/1017012/discord-markdown-previews-organize-servers-channels",
-    "https://www.technologyreview.com/2026/10/22/1146103/the-foundations-of-scalable-ai/",
-    "https://www.theverge.com/tech/1016905/meta-earnings-fall-2026-muse-network",
     "https://www.forbes.com/sites/victordey/2026/10/23/inside-mastercards-agentic-ai-strategy-for-the-80t-b2b-payments-market/",
     "https://www.saastr.com/the-new-ask-your-developer-is-ask-your-agent/",
     "https://www.technologyreview.com/2026/10/22/1146109/designing-an-ai-serving-harness-built-to-last/",
@@ -371,7 +366,12 @@
     "https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment",
     "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
     "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
+    "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "https://www.computerworld.com/article/4259212/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter-2.html",
+    "https://www.oreilly.com/radar/podcast/generative-ai-in-the-real-world-neal-ford-and-mark-richards-on-architecture-as-code-with-genai/",
+    "https://www.forbes.com/sites/marcochiappetta/2026/12/10/synopsys-brings-agentic-ai-to-the-physics-of-chip-manufacturing/",
+    "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "https://www.saastr.com/adobe-says-it-will-barely-grow-at-all-next-year-is-the-real-saaspocalypse-still-to-come/"
   ],
-  "generated_at": "2026-12-10T06:07:51.991557+00:00"
+  "generated_at": "2026-12-11T07:57:41.131133+00:00"
 }

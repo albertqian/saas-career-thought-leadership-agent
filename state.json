@@ -1,76 +1,6 @@
 {
   "queue": [
     {
-      "id": "7fdb0571072d",
-      "title": "HubSpot Charges $10 a Meeting. Ours Cost $514. And 10K Took 1,600 Hours to Build: The Agents #020",
-      "url": "https://www.saastr.com/hubspot-charges-10-a-meeting-ours-cost-514-and-10k-took-1600-hours-to-build-the-agents-020/",
-      "summary": "The Agents is our weekly show on what actually happens when you run a real business on AI agents. We&#8217;re 3 humans, 21 agents and a dog, running SaaStr&#8217;s ~$20M business. Each week Amelia Lerutte (our Chief AI Officer) and I share what&#8217;s working, what isn&#8217;t, and what it costs. This week we priced our... Continue Reading",
-      "source": "SaaStr",
-      "score": 6.6,
-      "published": "2026-12-09T20:21:17+00:00",
-      "fetched_at": "2026-12-10T06:07:49.345708+00:00"
-    },
-    {
-      "id": "c45a641fbceb",
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-      "source": "TechCrunch AI",
-      "score": 6.0,
-      "published": "2026-12-09T15:25:26+00:00",
-      "fetched_at": "2026-12-10T06:07:47.761060+00:00"
-    },
-    {
-      "id": "4c73f55e1c48",
-      "title": "How Agents Churn Differently Than Humans: They Pick Before Anyone Shops, Leave Without Telling You, and Rarely Come Back",
-      "url": "https://www.saastr.com/how-agents-churn-differently-than-humans-they-pick-before-anyone-shops-leave-without-telling-you-and-rarely-come-back/",
-      "summary": "Six things we&#8217;ve learned running 20+ agents in production at SaaStr, and what B2B vendors should change about retention in 2027 For 20 years, B2B churn followed a predictable pattern. A champion left, a new VP brought in their own tools, a renewal came up, procurement ran a bake-off, and an AE and a CSM... Continue Reading",
-      "source": "SaaStr",
-      "score": 4.4,
-      "published": "2026-12-09T15:00:22+00:00",
-      "fetched_at": "2026-12-10T06:07:49.345745+00:00"
-    },
-    {
-      "id": "f038ccb7a21e",
-      "title": "Physical AI Needs Its Own Databricks, Says VC Behind $31 Million LatentWorlds Seed",
-      "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/",
-      "summary": "We're generating more and more petabytes of physical AI data to train foundation models for robots. LatentWorlds says it can make that much more efficient.",
-      "source": "Forbes Innovation",
-      "score": 4.0,
-      "published": "2026-12-09T18:29:21+00:00",
-      "fetched_at": "2026-12-10T06:07:50.034023+00:00"
-    },
-    {
-      "id": "fb9402ac21b8",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "source": "TechCrunch AI",
-      "score": 3.6,
-      "published": "2026-12-09T21:17:22+00:00",
-      "fetched_at": "2026-12-10T06:07:47.760881+00:00"
-    },
-    {
-      "id": "b88e36a4de53",
-      "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them \u2014 a messaging app \u2014 rather than requiring them to download a separate application just to run the AI assistant.",
-      "source": "TechCrunch AI",
-      "score": 3.6,
-      "published": "2026-12-09T17:50:19+00:00",
-      "fetched_at": "2026-12-10T06:07:47.760977+00:00"
-    },
-    {
-      "id": "9bb516bc3c05",
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-      "source": "TechCrunch AI",
-      "score": 3.6,
-      "published": "2026-12-09T16:30:00+00:00",
-      "fetched_at": "2026-12-10T06:07:47.761040+00:00"
-    },
-    {
       "id": "27dea912b4da",
       "title": "AI agents are breaking the software pricing model; Microsoft is adjusting its meter",
       "url": "https://www.computerworld.com/article/4259212/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter-2.html",
@@ -119,16 +49,79 @@
       "score": 4.4,
       "published": "2026-12-10T13:00:47+00:00",
       "fetched_at": "2026-12-11T07:57:36.914808+00:00"
+    },
+    {
+      "id": "5d9df8aab464",
+      "title": "Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections",
+      "url": "https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html",
+      "summary": "Microsoft is about to quietly turn Defender\u2019s real-time AI agent guardrails in Copilot Studio from blockers into bystanders, unless enterprises act.\n\n\n\nThe existing agent onboarding experience in Copilot Studio will retire on December 23, 2026, and blocking settings will not be carried over. After that date, agents without new blocking rules will run in audit mode, which tracks them, records their activity, and raises security alerts, but does not block anything.\n\n\n\nOrganizations must build and enable new blocking rules before the deadline to keep their agents protected.\n\n\n\nVisibility gap\n\n\n\nW",
+      "source": "Computerworld",
+      "score": 11.0,
+      "published": "2026-12-12T00:32:44+00:00",
+      "fetched_at": "2026-12-12T08:03:45.836424+00:00"
+    },
+    {
+      "id": "34d4d571a763",
+      "title": "Our AI Agents Closed Our Fiscal Year Books in One Day. It Used to Take Two Months. (And Yes, Humans Were Still in the Loop.)",
+      "url": "https://www.saastr.com/our-ai-agents-closed-our-fiscal-year-books-in-one-day-it-used-to-take-two-months-and-yes-humans-were-still-in-the-loop/",
+      "summary": "SaaStr closes its fiscal year in November. This year, for the first time, our agents did the close. They did the November month-end close and the full fiscal year close in one day. In past years the process took about two months, ran late every time, and still produced mistakes. Our outsourced part-time CFO/controller, who... Continue Reading",
+      "source": "SaaStr",
+      "score": 6.6,
+      "published": "2026-12-11T15:00:30+00:00",
+      "fetched_at": "2026-12-12T08:03:44.535779+00:00"
+    },
+    {
+      "id": "facb4fb4c5eb",
+      "title": "How To Keep Enterprise Software From Turning Into Shelfware",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/how-to-keep-enterprise-software-from-turning-into-shelfware/",
+      "summary": "Most of what determines a successful software rollout is within the organization\u2019s control.",
+      "source": "Forbes Innovation",
+      "score": 6.0,
+      "published": "2026-12-11T15:15:00+00:00",
+      "fetched_at": "2026-12-12T08:03:45.115349+00:00"
+    },
+    {
+      "id": "f1d32b7bbbf0",
+      "title": "AI CEOs spent 2026 selling us a future they\u2019re telling us to fear",
+      "url": "https://www.fastcompany.com/91656361/ai-ceos-spent-2026-selling-us-a-future-theyre-telling-us-to-fear?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "summary": "Something weird happened this week. An OpenAI model found a massive, gaping hole in a key piece of software that large parts of the internet rely on, then fixed it\u2014but not before offensive AI agents run by hackers skittered around the web trying to find and hack systems that hadn\u2019t yet been updated.\n\n\n\nThe vulnerability\u2014nicknamed NemesIIS\u2014was rated 9.8 on a 10-point scale designed to measure the severity of these issues. Normally, we\u2019d rush to report something like this.\n\n\n\nAnd yet my reaction was one of confusion: Was this actually a big deal, a paradigm shift, or was it just another Wednesda",
+      "source": "Fast Company Tech",
+      "score": 5.5,
+      "published": "2026-12-11T12:00:00+00:00",
+      "fetched_at": "2026-12-12T08:03:46.882048+00:00"
+    },
+    {
+      "id": "f005d4c5c421",
+      "title": "AI CEOs spent 2026 selling us a future they\u2019re telling us to fear",
+      "url": "https://www.fastcompany.com/91656361/ai-ceos-spent-2026-selling-us-a-future-theyre-telling-us-to-fear",
+      "summary": "Four years ago, we were promised revolutionary technology that would make our lives better. Now that it genuinely is changing the world, we\u2019re either over it or anxious about it.\n\nSomething weird happened this week. An OpenAI model found a massive, gaping hole in a key piece of software that large parts of the internet rely on, then fixed it\u2014but not before offensive AI agents run by hackers skittered around the web trying to find and hack systems that hadn\u2019t yet been updated.",
+      "source": "Fast Company",
+      "score": 5.0,
+      "published": "2026-12-11T12:00:00+00:00",
+      "fetched_at": "2026-12-12T08:03:46.995564+00:00"
+    },
+    {
+      "id": "aede9673deb0",
+      "title": "20VC x SaaStr: Jensen Under Oath, AI Labs vs. Encryption, and Cognition at $78B in Our Growth IC",
+      "url": "https://www.saastr.com/20vc-x-saastr-jensen-under-oath-ai-labs-vs-encryption-and-cognition-at-78b-in-our-growth-ic/",
+      "summary": "Plus why OpenAI&#8217;s revenue number got harder to read, why Salesforce dropped Agentforce ARR, and why a company tripling at $30M ARR can&#8217;t get a term sheet This week Harry Stebbings, Rory O&#8217;Driscoll and Jason Lemkin covered one of the busiest news weeks of the year. Jensen Huang testified under oath for the first time... Continue Reading",
+      "source": "SaaStr",
+      "score": 4.4,
+      "published": "2026-12-11T13:00:05+00:00",
+      "fetched_at": "2026-12-12T08:03:44.535821+00:00"
+    },
+    {
+      "id": "752b5aac0e8b",
+      "title": "AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That\u2019s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation\u2014whether to screen sperm, analyze eggs, aid&#8230;",
+      "source": "MIT Technology Review",
+      "score": 3.6,
+      "published": "2026-12-11T10:00:00+00:00",
+      "fetched_at": "2026-12-12T08:03:44.073048+00:00"
     }
   ],
   "history": [
-    "https://www.forbes.com/sites/victordey/2026/10/23/inside-mastercards-agentic-ai-strategy-for-the-80t-b2b-payments-market/",
-    "https://www.saastr.com/the-new-ask-your-developer-is-ask-your-agent/",
-    "https://www.technologyreview.com/2026/10/22/1146109/designing-an-ai-serving-harness-built-to-last/",
-    "https://www.technologyreview.com/2026/10/22/1146812/making-the-case-for-context-aware-ai/",
-    "https://www.saastr.com/20vc-x-saastr-20m-arr-and-unfundable-anthropics-16-8b-quarter-and-modal-at-15-75b/",
-    "https://techcrunch.com/2026/10/22/chinese-hackers-spied-on-thousands-of-companies-after-breaching-it-giant-connectwise/",
-    "https://www.oreilly.com/radar/the-agentic-software-factory-hierarchy-of-needs/",
     "https://www.cnbc.com/2026/10/22/southeasaisa-singapore-bain-temasek-google-.html",
     "https://www.forbes.com/sites/delltechnologies/2026/10/26/before-healthcare-can-trust-ai-agents-it-has-to-trust-its-data/",
     "https://www.fastcompany.com/91628634/how-the-public-sector-is-using-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
@@ -371,7 +364,14 @@
     "https://www.oreilly.com/radar/podcast/generative-ai-in-the-real-world-neal-ford-and-mark-richards-on-architecture-as-code-with-genai/",
     "https://www.forbes.com/sites/marcochiappetta/2026/12/10/synopsys-brings-agentic-ai-to-the-physics-of-chip-manufacturing/",
     "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "https://www.saastr.com/adobe-says-it-will-barely-grow-at-all-next-year-is-the-real-saaspocalypse-still-to-come/"
+    "https://www.saastr.com/adobe-says-it-will-barely-grow-at-all-next-year-is-the-real-saaspocalypse-still-to-come/",
+    "https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html",
+    "https://www.saastr.com/our-ai-agents-closed-our-fiscal-year-books-in-one-day-it-used-to-take-two-months-and-yes-humans-were-still-in-the-loop/",
+    "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/how-to-keep-enterprise-software-from-turning-into-shelfware/",
+    "https://www.fastcompany.com/91656361/ai-ceos-spent-2026-selling-us-a-future-theyre-telling-us-to-fear?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "https://www.fastcompany.com/91656361/ai-ceos-spent-2026-selling-us-a-future-theyre-telling-us-to-fear",
+    "https://www.saastr.com/20vc-x-saastr-jensen-under-oath-ai-labs-vs-encryption-and-cognition-at-78b-in-our-growth-ic/",
+    "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
   ],
-  "generated_at": "2026-12-11T07:57:41.131133+00:00"
+  "generated_at": "2026-12-12T08:03:46.995768+00:00"
 }

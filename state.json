@@ -71,26 +71,6 @@
       "fetched_at": "2026-12-15T12:29:34.747815+00:00"
     },
     {
-      "id": "aad1837ec090",
-      "title": "Jason\u2019s Takes on This Week\u2019s 20VC: Painless Model Swaps, Flat Renewals, and the 5% Who Build the Agents",
-      "url": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-painless-model-swaps-flat-renewals-and-the-5-who-build-the-agents/",
-      "summary": "The deeper cut: what I&#8217;m changing in how I operate, invest and advise founders after this week&#8217;s episode with Harry and Rory Thursday&#8217;s recap covered the debates. This post covers what I&#8217;ve seen running SaaStr on agents and sitting on boards that I didn&#8217;t get to go deep on during the pod. 1. I Swapped... Continue Reading",
-      "source": "SaaStr",
-      "score": 3.3,
-      "published": "2026-12-13T17:00:51+00:00",
-      "fetched_at": "2026-12-15T12:29:34.747874+00:00"
-    },
-    {
-      "id": "8dd83b3b7df7",
-      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-      "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
-      "source": "CNBC Tech",
-      "score": 3.3,
-      "published": "2026-12-13T14:50:37+00:00",
-      "fetched_at": "2026-12-15T12:29:34.150918+00:00"
-    },
-    {
       "id": "6c5f20264cfa",
       "title": "\u200bGenAI Outpaced Security Awareness Training, Here's What Works",
       "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/genai-outpaced-security-awareness-training-heres-what-works/",
@@ -373,5 +353,5 @@
     "https://www.businessinsider.com/google-gemini-meta-muse-openai-dots-instinct-ai-agents-compared-2026-12",
     "https://www.businessinsider.com/openai-engineer-recommends-5-steps-coding-ai-agents-workflow-2026-12"
   ],
-  "generated_at": "2026-12-15T12:29:37.741338+00:00"
+  "generated_at": "2026-12-15T22:53:57.404051+00:00"
 }

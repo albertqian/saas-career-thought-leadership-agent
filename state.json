@@ -1,16 +1,6 @@
 {
   "queue": [
     {
-      "id": "cd24a8143497",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "source": "TechCrunch AI",
-      "score": 6.0,
-      "published": "2026-12-14T20:41:52+00:00",
-      "fetched_at": "2026-12-15T12:29:33.501895+00:00"
-    },
-    {
       "id": "5eb46bf2dd96",
       "title": "Azure outage hits MongoDB, Snowflake, and others as cloud redundancy falls short",
       "url": "https://www.computerworld.com/article/4260343/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short-2.html",
@@ -99,12 +89,39 @@
       "score": 3.0,
       "published": "2026-12-15T11:05:01+00:00",
       "fetched_at": "2026-12-15T12:29:37.100809+00:00"
+    },
+    {
+      "id": "24bba287335d",
+      "title": "Fragments: December 15",
+      "url": "https://martinfowler.com/fragments/2026-12-15.html",
+      "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat \nevent, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven\u2019t heard enough Indian perspectives on the rise of agentic engineering. India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few of the open-space sessions, but here are some of my notes on what we discussed. The session was held under the Chatham House Rule, so I won\u2019t attribute any comments (but if you want to be attributed, le",
+      "source": "Martin Fowler",
+      "score": 9.9,
+      "published": "2026-12-15T14:29:00+00:00",
+      "fetched_at": "2026-12-15T23:36:31.139093+00:00"
+    },
+    {
+      "id": "e6347a1957e3",
+      "title": "SaaS May Be \u201cDead\u201d. But B2B Software Is On Fire.",
+      "url": "https://www.saastr.com/saas-may-be-dead-but-b2b-software-is-on-fire/",
+      "summary": "The public markets spent most of 2026 pricing B2B software for a funeral. The selloff was real. It was triggered by Anthropic&#8217;s launch of Claude Cowork on 12 January 2026 and the industry-specific plugins that followed. The S&#38;P Software &#38; Services Index lost roughly 25% of its value between that launch and late February 2026.... Continue Reading",
+      "source": "SaaStr",
+      "score": 8.8,
+      "published": "2026-12-15T15:00:14+00:00",
+      "fetched_at": "2026-12-15T23:36:26.874822+00:00"
+    },
+    {
+      "id": "5e9eb27de7df",
+      "title": "You say you have AI skills. How do you prove it?",
+      "url": "https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html",
+      "summary": "When Shishir Tewari showed Procore Technologies\u2019 senior leaders an AI-assisted system for building data pipelines, he brought more than examples of how quickly it could generate code. He showed the tests used to check its work, the points where it stopped for a human to take over, and where it failed.\n\n\n\nThe construction software company needed to develop metrics showing how customers used its products. Requests were arriving faster than engineers could deliver them. Tewari and his team developed a framework in which AI agents handled much of the development, while engineers retained responsib",
+      "source": "Computerworld",
+      "score": 8.0,
+      "published": "2026-12-15T13:08:33+00:00",
+      "fetched_at": "2026-12-15T23:36:30.119481+00:00"
     }
   ],
   "history": [
-    "https://www.forbes.com/sites/karlfreund/2026/10/26/cadence-ups-its-agentic-game-with-maestro-domain-specific-ai-model/",
-    "https://www.fastcompany.com/91629497/urban-acupuncture-in-the-age-of-ai",
-    "https://www.saastr.com/two-ai-agents-wiped-critical-data-at-saastr-both-times-a-copy-nobody-planned-is-what-saved-us-it-will-happen-to-you-too-plan-for-it/",
     "https://www.saastr.com/sumble-why-80-accurate-data-turns-into-33-accurate-data-by-the-time-your-agent-uses-it-and-how-nooks-found-700-accounts-it-didnt-know-about/",
     "https://www.fastcompany.com/91629388/ai-agents-have-no-rules-so-meta-wrote-its-own?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
     "https://www.forbes.com/councils/forbestechcouncil/2026/10/28/enterprise-ai-has-a-production-problem/",
@@ -351,7 +368,10 @@
     "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
     "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/genai-outpaced-security-awareness-training-heres-what-works/",
     "https://www.businessinsider.com/google-gemini-meta-muse-openai-dots-instinct-ai-agents-compared-2026-12",
-    "https://www.businessinsider.com/openai-engineer-recommends-5-steps-coding-ai-agents-workflow-2026-12"
+    "https://www.businessinsider.com/openai-engineer-recommends-5-steps-coding-ai-agents-workflow-2026-12",
+    "https://martinfowler.com/fragments/2026-12-15.html",
+    "https://www.saastr.com/saas-may-be-dead-but-b2b-software-is-on-fire/",
+    "https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html"
   ],
-  "generated_at": "2026-12-15T22:53:57.404051+00:00"
+  "generated_at": "2026-12-15T23:36:32.265657+00:00"
 }

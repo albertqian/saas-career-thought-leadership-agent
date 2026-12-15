@@ -1,139 +1,127 @@
 {
   "queue": [
     {
-      "id": "27dea912b4da",
-      "title": "AI agents are breaking the software pricing model; Microsoft is adjusting its meter",
-      "url": "https://www.computerworld.com/article/4259212/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter-2.html",
-      "summary": "Predictable per-seat software license is giving way to a more complicated scenario: Paying for AI agents according to how much work they actually do.\n\n\n\nMicrosoft is embracing this shift by tying Copilot Credit consumption to task complexity in Dynamics 365.\n\n\n\nUnder its current pricing structure, each action consumes a fixed number of credits, regardless of whether it involves a simple, single-step task or a complex, multi-step workflow. Beginning in January 2027, however, credit consumption by Dynamics 365 agents will vary, potentially significantly, depending on the work involved.\n\n\n\n\u201cThis ",
-      "source": "Computerworld",
-      "score": 7.0,
-      "published": "2026-12-10T14:55:50+00:00",
-      "fetched_at": "2026-12-11T07:57:39.388669+00:00"
-    },
-    {
-      "id": "e8fe5429ab84",
-      "title": "Generative AI in the Real World: Neal Ford and Mark Richards on Architecture as Code with GenAI",
-      "url": "https://www.oreilly.com/radar/podcast/generative-ai-in-the-real-world-neal-ford-and-mark-richards-on-architecture-as-code-with-genai/",
-      "summary": "This post was created with the assistance of AI, based on a transcript of the conversation. The original version of Twitter was written in Ruby on Rails, which helped the team ship quickly. But then the site got so popular so fast that it scaled beyond the capabilities of the system. As architect Neal Ford [&#8230;]",
-      "source": "O'Reilly Radar",
-      "score": 6.6,
-      "published": "2026-12-10T17:54:29+00:00",
-      "fetched_at": "2026-12-11T07:57:39.772941+00:00"
-    },
-    {
-      "id": "fa3530f0e5f4",
-      "title": "Synopsys Brings Agentic AI To The Physics Of Chip Manufacturing",
-      "url": "https://www.forbes.com/sites/marcochiappetta/2026/12/10/synopsys-brings-agentic-ai-to-the-physics-of-chip-manufacturing/",
-      "summary": "By integrating AI agents into advanced physics simulations to accelerate development cycles, Synopsys could reshape the economics of chip design and manufacturing.",
-      "source": "Forbes Innovation",
-      "score": 6.0,
-      "published": "2026-12-10T20:50:44+00:00",
-      "fetched_at": "2026-12-11T07:57:37.840464+00:00"
-    },
-    {
-      "id": "e3da2b1cc78f",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "id": "cd24a8143497",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
       "source": "TechCrunch AI",
-      "score": 4.8,
-      "published": "2026-12-11T07:41:20+00:00",
-      "fetched_at": "2026-12-11T07:57:34.934047+00:00"
-    },
-    {
-      "id": "48cea37ec0ed",
-      "title": "Adobe Says It Will Barely Grow at All Next Year. Is the Real SaaSpocalypse Still to Come?",
-      "url": "https://www.saastr.com/adobe-says-it-will-barely-grow-at-all-next-year-is-the-real-saaspocalypse-still-to-come/",
-      "summary": "Adobe just reported, and the quarter itself was fine. Q4 revenue hit a record $6.87 billion, up 11% year over year, or 10% in constant currency. Both revenue and non-GAAP EPS came in above the high end of Adobe&#8217;s own targets. Then Adobe gave its 2027 outlook. The company expects ending ARR to grow only... Continue Reading",
-      "source": "SaaStr",
-      "score": 4.4,
-      "published": "2026-12-10T13:00:47+00:00",
-      "fetched_at": "2026-12-11T07:57:36.914808+00:00"
-    },
-    {
-      "id": "5d9df8aab464",
-      "title": "Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections",
-      "url": "https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html",
-      "summary": "Microsoft is about to quietly turn Defender\u2019s real-time AI agent guardrails in Copilot Studio from blockers into bystanders, unless enterprises act.\n\n\n\nThe existing agent onboarding experience in Copilot Studio will retire on December 23, 2026, and blocking settings will not be carried over. After that date, agents without new blocking rules will run in audit mode, which tracks them, records their activity, and raises security alerts, but does not block anything.\n\n\n\nOrganizations must build and enable new blocking rules before the deadline to keep their agents protected.\n\n\n\nVisibility gap\n\n\n\nW",
-      "source": "Computerworld",
-      "score": 11.0,
-      "published": "2026-12-12T00:32:44+00:00",
-      "fetched_at": "2026-12-12T08:03:45.836424+00:00"
-    },
-    {
-      "id": "34d4d571a763",
-      "title": "Our AI Agents Closed Our Fiscal Year Books in One Day. It Used to Take Two Months. (And Yes, Humans Were Still in the Loop.)",
-      "url": "https://www.saastr.com/our-ai-agents-closed-our-fiscal-year-books-in-one-day-it-used-to-take-two-months-and-yes-humans-were-still-in-the-loop/",
-      "summary": "SaaStr closes its fiscal year in November. This year, for the first time, our agents did the close. They did the November month-end close and the full fiscal year close in one day. In past years the process took about two months, ran late every time, and still produced mistakes. Our outsourced part-time CFO/controller, who... Continue Reading",
-      "source": "SaaStr",
-      "score": 6.6,
-      "published": "2026-12-11T15:00:30+00:00",
-      "fetched_at": "2026-12-12T08:03:44.535779+00:00"
-    },
-    {
-      "id": "facb4fb4c5eb",
-      "title": "How To Keep Enterprise Software From Turning Into Shelfware",
-      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/how-to-keep-enterprise-software-from-turning-into-shelfware/",
-      "summary": "Most of what determines a successful software rollout is within the organization\u2019s control.",
-      "source": "Forbes Innovation",
       "score": 6.0,
-      "published": "2026-12-11T15:15:00+00:00",
-      "fetched_at": "2026-12-12T08:03:45.115349+00:00"
+      "published": "2026-12-14T20:41:52+00:00",
+      "fetched_at": "2026-12-15T12:29:33.501895+00:00"
     },
     {
-      "id": "f1d32b7bbbf0",
-      "title": "AI CEOs spent 2026 selling us a future they\u2019re telling us to fear",
-      "url": "https://www.fastcompany.com/91656361/ai-ceos-spent-2026-selling-us-a-future-theyre-telling-us-to-fear?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "summary": "Something weird happened this week. An OpenAI model found a massive, gaping hole in a key piece of software that large parts of the internet rely on, then fixed it\u2014but not before offensive AI agents run by hackers skittered around the web trying to find and hack systems that hadn\u2019t yet been updated.\n\n\n\nThe vulnerability\u2014nicknamed NemesIIS\u2014was rated 9.8 on a 10-point scale designed to measure the severity of these issues. Normally, we\u2019d rush to report something like this.\n\n\n\nAnd yet my reaction was one of confusion: Was this actually a big deal, a paradigm shift, or was it just another Wednesda",
-      "source": "Fast Company Tech",
-      "score": 5.5,
-      "published": "2026-12-11T12:00:00+00:00",
-      "fetched_at": "2026-12-12T08:03:46.882048+00:00"
+      "id": "5eb46bf2dd96",
+      "title": "Azure outage hits MongoDB, Snowflake, and others as cloud redundancy falls short",
+      "url": "https://www.computerworld.com/article/4260343/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short-2.html",
+      "summary": "Microsoft\u2019s latest Azure outage has exposed a critical weakness in cloud redundancy, as a software failure spanning multiple regions disrupted India\u2019s largest airline and major data platforms, raising questions about whether enterprises can rely on geographic separation to protect their operations.\n\n\n\nMicrosoft said it mitigated the outage that left Azure Storage unavailable in multiple regions for about 11 hours, after failures in the software that manages its storage servers knocked dependent virtual machines and databases offline, the company said in its incident report.\n\n\n\nOver a dozen Azu",
+      "source": "Computerworld",
+      "score": 6.0,
+      "published": "2026-12-14T11:28:18+00:00",
+      "fetched_at": "2026-12-15T12:29:36.401684+00:00"
     },
     {
-      "id": "f005d4c5c421",
-      "title": "AI CEOs spent 2026 selling us a future they\u2019re telling us to fear",
-      "url": "https://www.fastcompany.com/91656361/ai-ceos-spent-2026-selling-us-a-future-theyre-telling-us-to-fear",
-      "summary": "Four years ago, we were promised revolutionary technology that would make our lives better. Now that it genuinely is changing the world, we\u2019re either over it or anxious about it.\n\nSomething weird happened this week. An OpenAI model found a massive, gaping hole in a key piece of software that large parts of the internet rely on, then fixed it\u2014but not before offensive AI agents run by hackers skittered around the web trying to find and hack systems that hadn\u2019t yet been updated.",
-      "source": "Fast Company",
+      "id": "a2c717414328",
+      "title": "\u201cBurn AI, Burn\u201d: 2027 Will Be The Dark Year Of AI. Fate Or Not?",
+      "url": "https://www.forbes.com/sites/lutzfinger/2026/12/14/burn-ai-burn-2027-will-be-the-dark-year-of-ai-fate-or-not/",
+      "summary": "The dark year of AI is a default, not a destiny. Four reasons enterprise AI breaks at scale in 2027: missing ROI, frozen processes, average models, and the corporate no.",
+      "source": "Forbes Innovation",
       "score": 5.0,
-      "published": "2026-12-11T12:00:00+00:00",
-      "fetched_at": "2026-12-12T08:03:46.995564+00:00"
+      "published": "2026-12-14T23:42:44+00:00",
+      "fetched_at": "2026-12-15T12:29:35.257403+00:00"
     },
     {
-      "id": "aede9673deb0",
-      "title": "20VC x SaaStr: Jensen Under Oath, AI Labs vs. Encryption, and Cognition at $78B in Our Growth IC",
-      "url": "https://www.saastr.com/20vc-x-saastr-jensen-under-oath-ai-labs-vs-encryption-and-cognition-at-78b-in-our-growth-ic/",
-      "summary": "Plus why OpenAI&#8217;s revenue number got harder to read, why Salesforce dropped Agentforce ARR, and why a company tripling at $30M ARR can&#8217;t get a term sheet This week Harry Stebbings, Rory O&#8217;Driscoll and Jason Lemkin covered one of the busiest news weeks of the year. Jensen Huang testified under oath for the first time... Continue Reading",
+      "id": "05d1774192f4",
+      "title": "Rewarded User Acquisition Hits Billions In Revenue As App Stores Set The Rules",
+      "url": "https://www.forbes.com/sites/josipamajic/2026/12/15/rewarded-user-acquisition-hits-billions-in-revenue-as-app-stores-set-the-rules/",
+      "summary": "Rewarded user acquisition now has a $1 billion bootstrapped leader. A market map of the players, the capital and the open questions on measurement and platform risk.",
+      "source": "Forbes Innovation",
+      "score": 4.0,
+      "published": "2026-12-15T11:26:01+00:00",
+      "fetched_at": "2026-12-15T12:29:35.257058+00:00"
+    },
+    {
+      "id": "b6cef425d332",
+      "title": "How Abu Dhabi became a testing ground for AI-powered exoskeletons",
+      "url": "https://www.fastcompany.com/91657953/how-abu-dhabi-became-a-testing-ground-for-ai-powered-exoskeletons?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "summary": "While much of the activity in autonomous technologies has focused on adding intelligence to powerful machines such as cars or cranes, one branch of physical AI has focused on adding power to an already intelligent system: the human body.\n\n\n\nRobotic exoskeletons, once the stuff of science fiction, enhance muscular capabilities. They can help people regain capabilities that have been curtailed or compromised by chronic conditions or old age. They can help even the fittest athletes extend their stamina for prolonged hikes, climbs, or bicycle rides. And in workplaces that rely on physical labor, t",
+      "source": "Fast Company Tech",
+      "score": 3.3,
+      "published": "2026-12-15T11:03:00+00:00",
+      "fetched_at": "2026-12-15T12:29:37.456670+00:00"
+    },
+    {
+      "id": "0ebc02f824fc",
+      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+      "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+      "source": "CNBC Tech",
+      "score": 3.3,
+      "published": "2026-12-14T19:41:38+00:00",
+      "fetched_at": "2026-12-15T12:29:34.150727+00:00"
+    },
+    {
+      "id": "e8d58e4587e4",
+      "title": "Introducing SaaStr AI Connect: 20,000+ Matches and Intros a Week, 250,000+ SaaStr Execs, and Double Opt-In Only",
+      "url": "https://www.saastr.com/introducing-saastr-ai-connect-20000-matches-and-intros-a-week-250000-saastr-execs-and-double-opt-in-only/",
+      "summary": "For 14 years, the most common thing people ask me at SaaStr Annual is &#8220;who should I hire as my VP Sales?&#8221; or &#8220;who should I meet?&#8221; A lot of the Annual&#8217;s value comes from hallway conversations, dinners, and the matching emails we send before the event. SaaStr AI Connect does that every week. It... Continue Reading",
       "source": "SaaStr",
-      "score": 4.4,
-      "published": "2026-12-11T13:00:05+00:00",
-      "fetched_at": "2026-12-12T08:03:44.535821+00:00"
+      "score": 3.3,
+      "published": "2026-12-14T15:00:52+00:00",
+      "fetched_at": "2026-12-15T12:29:34.747815+00:00"
     },
     {
-      "id": "752b5aac0e8b",
-      "title": "AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That\u2019s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation\u2014whether to screen sperm, analyze eggs, aid&#8230;",
-      "source": "MIT Technology Review",
-      "score": 3.6,
-      "published": "2026-12-11T10:00:00+00:00",
-      "fetched_at": "2026-12-12T08:03:44.073048+00:00"
+      "id": "aad1837ec090",
+      "title": "Jason\u2019s Takes on This Week\u2019s 20VC: Painless Model Swaps, Flat Renewals, and the 5% Who Build the Agents",
+      "url": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-painless-model-swaps-flat-renewals-and-the-5-who-build-the-agents/",
+      "summary": "The deeper cut: what I&#8217;m changing in how I operate, invest and advise founders after this week&#8217;s episode with Harry and Rory Thursday&#8217;s recap covered the debates. This post covers what I&#8217;ve seen running SaaStr on agents and sitting on boards that I didn&#8217;t get to go deep on during the pod. 1. I Swapped... Continue Reading",
+      "source": "SaaStr",
+      "score": 3.3,
+      "published": "2026-12-13T17:00:51+00:00",
+      "fetched_at": "2026-12-15T12:29:34.747874+00:00"
+    },
+    {
+      "id": "8dd83b3b7df7",
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+      "source": "CNBC Tech",
+      "score": 3.3,
+      "published": "2026-12-13T14:50:37+00:00",
+      "fetched_at": "2026-12-15T12:29:34.150918+00:00"
+    },
+    {
+      "id": "6c5f20264cfa",
+      "title": "\u200bGenAI Outpaced Security Awareness Training, Here's What Works",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/genai-outpaced-security-awareness-training-heres-what-works/",
+      "summary": "In other words, many organizations are asking people to use AI without making sure they know how to use it safely.",
+      "source": "Forbes Innovation",
+      "score": 3.0,
+      "published": "2026-12-15T12:00:00+00:00",
+      "fetched_at": "2026-12-15T12:29:35.256915+00:00"
+    },
+    {
+      "id": "b2ac43a95f2c",
+      "title": "It's now a 4-horse race to be the AI agent for everyday people",
+      "url": "https://www.businessinsider.com/google-gemini-meta-muse-openai-dots-instinct-ai-agents-compared-2026-12",
+      "summary": "Google's Gemini joins Meta's Muse, OpenAI's Dots, and Instinct in the race to be your go-to AI agent. Here are the pros and cons of each.",
+      "source": "Business Insider",
+      "score": 3.0,
+      "published": "2026-12-15T11:39:27+00:00",
+      "fetched_at": "2026-12-15T12:29:37.100776+00:00"
+    },
+    {
+      "id": "f332f916db98",
+      "title": "OpenAI engineer shares his 5-step approach to building complex projects with AI agents",
+      "url": "https://www.businessinsider.com/openai-engineer-recommends-5-steps-coding-ai-agents-workflow-2026-12",
+      "summary": "OpenAI engineer Thariq Shihipar said that while AI agents can build projects in one go, he recommends doing it piece by piece and testing as you go.",
+      "source": "Business Insider",
+      "score": 3.0,
+      "published": "2026-12-15T11:05:01+00:00",
+      "fetched_at": "2026-12-15T12:29:37.100809+00:00"
     }
   ],
   "history": [
-    "https://www.cnbc.com/2026/10/22/southeasaisa-singapore-bain-temasek-google-.html",
-    "https://www.forbes.com/sites/delltechnologies/2026/10/26/before-healthcare-can-trust-ai-agents-it-has-to-trust-its-data/",
-    "https://www.fastcompany.com/91628634/how-the-public-sector-is-using-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://www.fastcompany.com/91628634/how-the-public-sector-is-using-ai",
-    "https://www.saastr.com/the-simplest-highest-roi-place-to-put-an-ai-agent-is-your-contact-me-form-614-meetings-1m-closed-and-71-of-a-months-deals/",
-    "https://www.saastr.com/your-top-job-for-2027-hire-1-2-execs-who-can-take-the-load-not-just-do-the-work/",
-    "https://www.saastr.com/half-your-crm-is-wrong-ai-prospecting-in-a-world-of-49-exec-turnover/",
-    "https://www.therundown.ai/articles/sap-s-philipp-herzig-on-ai-built-for-business-data",
-    "https://www.fastcompany.com/91629462/town-ceo-jean-denis-greze-on-why-most-people-still-dont-know-what-to-ask-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://techcrunch.com/2026/10/26/anthropics-ipo-filing-reveals-its-strategy-for-keeping-enterprise-customers-hooked/",
-    "https://techcrunch.com/2026/10/26/anthropic-officially-files-for-its-public-debut/",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/10/26/the-next-space-race-will-be-won-on-earth/",
     "https://www.forbes.com/sites/karlfreund/2026/10/26/cadence-ups-its-agentic-game-with-maestro-domain-specific-ai-model/",
     "https://www.fastcompany.com/91629497/urban-acupuncture-in-the-age-of-ai",
     "https://www.saastr.com/two-ai-agents-wiped-critical-data-at-saastr-both-times-a-copy-nobody-planned-is-what-saved-us-it-will-happen-to-you-too-plan-for-it/",
@@ -371,7 +359,19 @@
     "https://www.fastcompany.com/91656361/ai-ceos-spent-2026-selling-us-a-future-theyre-telling-us-to-fear?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
     "https://www.fastcompany.com/91656361/ai-ceos-spent-2026-selling-us-a-future-theyre-telling-us-to-fear",
     "https://www.saastr.com/20vc-x-saastr-jensen-under-oath-ai-labs-vs-encryption-and-cognition-at-78b-in-our-growth-ic/",
-    "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+    "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+    "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "https://www.computerworld.com/article/4260343/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short-2.html",
+    "https://www.forbes.com/sites/lutzfinger/2026/12/14/burn-ai-burn-2027-will-be-the-dark-year-of-ai-fate-or-not/",
+    "https://www.forbes.com/sites/josipamajic/2026/12/15/rewarded-user-acquisition-hits-billions-in-revenue-as-app-stores-set-the-rules/",
+    "https://www.fastcompany.com/91657953/how-abu-dhabi-became-a-testing-ground-for-ai-powered-exoskeletons?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+    "https://www.saastr.com/introducing-saastr-ai-connect-20000-matches-and-intros-a-week-250000-saastr-execs-and-double-opt-in-only/",
+    "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-painless-model-swaps-flat-renewals-and-the-5-who-build-the-agents/",
+    "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+    "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/genai-outpaced-security-awareness-training-heres-what-works/",
+    "https://www.businessinsider.com/google-gemini-meta-muse-openai-dots-instinct-ai-agents-compared-2026-12",
+    "https://www.businessinsider.com/openai-engineer-recommends-5-steps-coding-ai-agents-workflow-2026-12"
   ],
-  "generated_at": "2026-12-12T08:03:46.995768+00:00"
+  "generated_at": "2026-12-15T12:29:37.741338+00:00"
 }

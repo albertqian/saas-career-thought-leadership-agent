@@ -1,16 +1,6 @@
 {
   "queue": [
     {
-      "id": "5eb46bf2dd96",
-      "title": "Azure outage hits MongoDB, Snowflake, and others as cloud redundancy falls short",
-      "url": "https://www.computerworld.com/article/4260343/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short-2.html",
-      "summary": "Microsoft\u2019s latest Azure outage has exposed a critical weakness in cloud redundancy, as a software failure spanning multiple regions disrupted India\u2019s largest airline and major data platforms, raising questions about whether enterprises can rely on geographic separation to protect their operations.\n\n\n\nMicrosoft said it mitigated the outage that left Azure Storage unavailable in multiple regions for about 11 hours, after failures in the software that manages its storage servers knocked dependent virtual machines and databases offline, the company said in its incident report.\n\n\n\nOver a dozen Azu",
-      "source": "Computerworld",
-      "score": 6.0,
-      "published": "2026-12-14T11:28:18+00:00",
-      "fetched_at": "2026-12-15T12:29:36.401684+00:00"
-    },
-    {
       "id": "a2c717414328",
       "title": "\u201cBurn AI, Burn\u201d: 2027 Will Be The Dark Year Of AI. Fate Or Not?",
       "url": "https://www.forbes.com/sites/lutzfinger/2026/12/14/burn-ai-burn-2027-will-be-the-dark-year-of-ai-fate-or-not/",
@@ -39,26 +29,6 @@
       "score": 3.3,
       "published": "2026-12-15T11:03:00+00:00",
       "fetched_at": "2026-12-15T12:29:37.456670+00:00"
-    },
-    {
-      "id": "0ebc02f824fc",
-      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-      "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-      "source": "CNBC Tech",
-      "score": 3.3,
-      "published": "2026-12-14T19:41:38+00:00",
-      "fetched_at": "2026-12-15T12:29:34.150727+00:00"
-    },
-    {
-      "id": "e8d58e4587e4",
-      "title": "Introducing SaaStr AI Connect: 20,000+ Matches and Intros a Week, 250,000+ SaaStr Execs, and Double Opt-In Only",
-      "url": "https://www.saastr.com/introducing-saastr-ai-connect-20000-matches-and-intros-a-week-250000-saastr-execs-and-double-opt-in-only/",
-      "summary": "For 14 years, the most common thing people ask me at SaaStr Annual is &#8220;who should I hire as my VP Sales?&#8221; or &#8220;who should I meet?&#8221; A lot of the Annual&#8217;s value comes from hallway conversations, dinners, and the matching emails we send before the event. SaaStr AI Connect does that every week. It... Continue Reading",
-      "source": "SaaStr",
-      "score": 3.3,
-      "published": "2026-12-14T15:00:52+00:00",
-      "fetched_at": "2026-12-15T12:29:34.747815+00:00"
     },
     {
       "id": "6c5f20264cfa",
@@ -119,12 +89,39 @@
       "score": 8.0,
       "published": "2026-12-15T13:08:33+00:00",
       "fetched_at": "2026-12-15T23:36:30.119481+00:00"
+    },
+    {
+      "id": "abb150e49eb5",
+      "title": "Apple just gave everyone a way to block rogue AI agents. Here\u2019s how to use it",
+      "url": "https://www.fastcompany.com/91658182/apple-just-gave-users-a-firewall-against-agentic-ai-running-amok-heres-how-to-use-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "summary": "Agentic AI agents like Meta\u2019s Muse, Google\u2019s Gemini, and Anthropic\u2019s Claude Code are increasingly becoming everyday tools that live and run on our personal computers\u2014often operating in the background without our direct supervision. These AI agents can deliver significant productivity gains. Unfortunately, they can also run amok, posing risks to our data and privacy.\n\n\n\nApple is working to put a stop to that with new software protections designed to keep users safe from agentic AI overreach. Here\u2019s how to use them.\n\n\n\nWhen AI agents go bad\n\n\n\nMost of us are used to interacting with AI via chatb",
+      "source": "Fast Company Tech",
+      "score": 9.9,
+      "published": "2026-12-16T10:00:00+00:00",
+      "fetched_at": "2026-12-16T22:56:30.610031+00:00"
+    },
+    {
+      "id": "be430a58b203",
+      "title": "AI agents don\u2019t sleep\u2014neither should your control over them",
+      "url": "https://www.fastcompany.com/91658056/ai-agents-dont-sleep-neither-should-your-control-over-them",
+      "summary": "Four steps to regain control.\n\nEnterprises have spent decades perfecting security for human and device identities, but none of that was built for agentic artificial intelligence.",
+      "source": "Fast Company",
+      "score": 9.0,
+      "published": "2026-12-16T19:54:00+00:00",
+      "fetched_at": "2026-12-16T22:56:30.770585+00:00"
+    },
+    {
+      "id": "25b895ae3240",
+      "title": "Where To Begin With Agentic Supply Chain Orchestration",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/16/where-to-begin-with-agentic-supply-chain-orchestration/",
+      "summary": "Successful orchestration requires agreement across the business on what supply chain data means.",
+      "source": "Forbes Innovation",
+      "score": 7.0,
+      "published": "2026-12-16T15:00:00+00:00",
+      "fetched_at": "2026-12-16T22:56:24.021793+00:00"
     }
   ],
   "history": [
-    "https://www.saastr.com/sumble-why-80-accurate-data-turns-into-33-accurate-data-by-the-time-your-agent-uses-it-and-how-nooks-found-700-accounts-it-didnt-know-about/",
-    "https://www.fastcompany.com/91629388/ai-agents-have-no-rules-so-meta-wrote-its-own?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/10/28/enterprise-ai-has-a-production-problem/",
     "https://www.saastr.com/the-300-billion-software-debt-wall-the-big-b2b-defaults-unfortunately-havent-even-started-yet/",
     "https://techcrunch.com/2026/10/28/as-ai-agents-reshape-the-web-google-opens-gemini-and-search-to-more-apps/",
     "https://www.saastr.com/databricks-cro-ron-gabrisko-5-interesting-learnings-on-selling-at-a-200b-ai-company-flat-sdr-headcount-6-10-reply-rates-and-free-seats-that-unlocked-consumption/",
@@ -371,7 +368,10 @@
     "https://www.businessinsider.com/openai-engineer-recommends-5-steps-coding-ai-agents-workflow-2026-12",
     "https://martinfowler.com/fragments/2026-12-15.html",
     "https://www.saastr.com/saas-may-be-dead-but-b2b-software-is-on-fire/",
-    "https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html"
+    "https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html",
+    "https://www.fastcompany.com/91658182/apple-just-gave-users-a-firewall-against-agentic-ai-running-amok-heres-how-to-use-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "https://www.fastcompany.com/91658056/ai-agents-dont-sleep-neither-should-your-control-over-them",
+    "https://www.forbes.com/councils/forbestechcouncil/2026/12/16/where-to-begin-with-agentic-supply-chain-orchestration/"
   ],
-  "generated_at": "2026-12-15T23:36:32.265657+00:00"
+  "generated_at": "2026-12-16T22:56:30.771371+00:00"
 }

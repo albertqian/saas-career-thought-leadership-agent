@@ -1,96 +1,6 @@
 {
   "queue": [
     {
-      "id": "a2c717414328",
-      "title": "\u201cBurn AI, Burn\u201d: 2027 Will Be The Dark Year Of AI. Fate Or Not?",
-      "url": "https://www.forbes.com/sites/lutzfinger/2026/12/14/burn-ai-burn-2027-will-be-the-dark-year-of-ai-fate-or-not/",
-      "summary": "The dark year of AI is a default, not a destiny. Four reasons enterprise AI breaks at scale in 2027: missing ROI, frozen processes, average models, and the corporate no.",
-      "source": "Forbes Innovation",
-      "score": 5.0,
-      "published": "2026-12-14T23:42:44+00:00",
-      "fetched_at": "2026-12-15T12:29:35.257403+00:00"
-    },
-    {
-      "id": "05d1774192f4",
-      "title": "Rewarded User Acquisition Hits Billions In Revenue As App Stores Set The Rules",
-      "url": "https://www.forbes.com/sites/josipamajic/2026/12/15/rewarded-user-acquisition-hits-billions-in-revenue-as-app-stores-set-the-rules/",
-      "summary": "Rewarded user acquisition now has a $1 billion bootstrapped leader. A market map of the players, the capital and the open questions on measurement and platform risk.",
-      "source": "Forbes Innovation",
-      "score": 4.0,
-      "published": "2026-12-15T11:26:01+00:00",
-      "fetched_at": "2026-12-15T12:29:35.257058+00:00"
-    },
-    {
-      "id": "b6cef425d332",
-      "title": "How Abu Dhabi became a testing ground for AI-powered exoskeletons",
-      "url": "https://www.fastcompany.com/91657953/how-abu-dhabi-became-a-testing-ground-for-ai-powered-exoskeletons?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "summary": "While much of the activity in autonomous technologies has focused on adding intelligence to powerful machines such as cars or cranes, one branch of physical AI has focused on adding power to an already intelligent system: the human body.\n\n\n\nRobotic exoskeletons, once the stuff of science fiction, enhance muscular capabilities. They can help people regain capabilities that have been curtailed or compromised by chronic conditions or old age. They can help even the fittest athletes extend their stamina for prolonged hikes, climbs, or bicycle rides. And in workplaces that rely on physical labor, t",
-      "source": "Fast Company Tech",
-      "score": 3.3,
-      "published": "2026-12-15T11:03:00+00:00",
-      "fetched_at": "2026-12-15T12:29:37.456670+00:00"
-    },
-    {
-      "id": "6c5f20264cfa",
-      "title": "\u200bGenAI Outpaced Security Awareness Training, Here's What Works",
-      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/genai-outpaced-security-awareness-training-heres-what-works/",
-      "summary": "In other words, many organizations are asking people to use AI without making sure they know how to use it safely.",
-      "source": "Forbes Innovation",
-      "score": 3.0,
-      "published": "2026-12-15T12:00:00+00:00",
-      "fetched_at": "2026-12-15T12:29:35.256915+00:00"
-    },
-    {
-      "id": "b2ac43a95f2c",
-      "title": "It's now a 4-horse race to be the AI agent for everyday people",
-      "url": "https://www.businessinsider.com/google-gemini-meta-muse-openai-dots-instinct-ai-agents-compared-2026-12",
-      "summary": "Google's Gemini joins Meta's Muse, OpenAI's Dots, and Instinct in the race to be your go-to AI agent. Here are the pros and cons of each.",
-      "source": "Business Insider",
-      "score": 3.0,
-      "published": "2026-12-15T11:39:27+00:00",
-      "fetched_at": "2026-12-15T12:29:37.100776+00:00"
-    },
-    {
-      "id": "f332f916db98",
-      "title": "OpenAI engineer shares his 5-step approach to building complex projects with AI agents",
-      "url": "https://www.businessinsider.com/openai-engineer-recommends-5-steps-coding-ai-agents-workflow-2026-12",
-      "summary": "OpenAI engineer Thariq Shihipar said that while AI agents can build projects in one go, he recommends doing it piece by piece and testing as you go.",
-      "source": "Business Insider",
-      "score": 3.0,
-      "published": "2026-12-15T11:05:01+00:00",
-      "fetched_at": "2026-12-15T12:29:37.100809+00:00"
-    },
-    {
-      "id": "24bba287335d",
-      "title": "Fragments: December 15",
-      "url": "https://martinfowler.com/fragments/2026-12-15.html",
-      "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat \nevent, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven\u2019t heard enough Indian perspectives on the rise of agentic engineering. India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few of the open-space sessions, but here are some of my notes on what we discussed. The session was held under the Chatham House Rule, so I won\u2019t attribute any comments (but if you want to be attributed, le",
-      "source": "Martin Fowler",
-      "score": 9.9,
-      "published": "2026-12-15T14:29:00+00:00",
-      "fetched_at": "2026-12-15T23:36:31.139093+00:00"
-    },
-    {
-      "id": "e6347a1957e3",
-      "title": "SaaS May Be \u201cDead\u201d. But B2B Software Is On Fire.",
-      "url": "https://www.saastr.com/saas-may-be-dead-but-b2b-software-is-on-fire/",
-      "summary": "The public markets spent most of 2026 pricing B2B software for a funeral. The selloff was real. It was triggered by Anthropic&#8217;s launch of Claude Cowork on 12 January 2026 and the industry-specific plugins that followed. The S&#38;P Software &#38; Services Index lost roughly 25% of its value between that launch and late February 2026.... Continue Reading",
-      "source": "SaaStr",
-      "score": 8.8,
-      "published": "2026-12-15T15:00:14+00:00",
-      "fetched_at": "2026-12-15T23:36:26.874822+00:00"
-    },
-    {
-      "id": "5e9eb27de7df",
-      "title": "You say you have AI skills. How do you prove it?",
-      "url": "https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html",
-      "summary": "When Shishir Tewari showed Procore Technologies\u2019 senior leaders an AI-assisted system for building data pipelines, he brought more than examples of how quickly it could generate code. He showed the tests used to check its work, the points where it stopped for a human to take over, and where it failed.\n\n\n\nThe construction software company needed to develop metrics showing how customers used its products. Requests were arriving faster than engineers could deliver them. Tewari and his team developed a framework in which AI agents handled much of the development, while engineers retained responsib",
-      "source": "Computerworld",
-      "score": 8.0,
-      "published": "2026-12-15T13:08:33+00:00",
-      "fetched_at": "2026-12-15T23:36:30.119481+00:00"
-    },
-    {
       "id": "abb150e49eb5",
       "title": "Apple just gave everyone a way to block rogue AI agents. Here\u2019s how to use it",
       "url": "https://www.fastcompany.com/91658182/apple-just-gave-users-a-firewall-against-agentic-ai-running-amok-heres-how-to-use-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
@@ -119,18 +29,99 @@
       "score": 7.0,
       "published": "2026-12-16T15:00:00+00:00",
       "fetched_at": "2026-12-16T22:56:24.021793+00:00"
+    },
+    {
+      "id": "32b4fe4dfe04",
+      "title": "Criteo Is Selling for 0.7x Revenue and 3.7x EBITDA, With 16,700 Customers. That\u2019s the Price of Not Growing.",
+      "url": "https://www.saastr.com/criteo-is-selling-for-0-7x-revenue-and-3-7x-ebitda-with-16700-customers-thats-the-price-of-not-growing/",
+      "summary": "AppLovin just made a binding $27.50 per share cash offer for Criteo, about $1.5 billion in equity value and $1.2 billion net of cash. Criteo is adtech, so this is a little outside B2B software. But it sells to businesses and it&#8217;s solidly profitable. Trailing 12 months, from its own filings: ~$1.8 billion in revenue... Continue Reading",
+      "source": "SaaStr",
+      "score": 6.6,
+      "published": "2026-12-17T13:00:02+00:00",
+      "fetched_at": "2026-12-17T20:22:15.070714+00:00"
+    },
+    {
+      "id": "2d1e65c598c2",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+      "source": "MIT Technology Review",
+      "score": 6.0,
+      "published": "2026-12-16T13:30:00+00:00",
+      "fetched_at": "2026-12-17T20:22:14.551866+00:00"
+    },
+    {
+      "id": "f228325dff34",
+      "title": "20VC x SaaStr: Meta Locks Out Instinct, OpenAI Misses by 42%, and Why I Won\u2019t Invest in Human-Centric Software in 2027",
+      "url": "https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/",
+      "summary": "Plus: ClickHouse at $25B vs. Exa at $7B vs. Rogo at $3.75B, why you can&#8217;t get an appointment at CrowdStrike, and Adobe guides its core business to zero growth This was the week the platforms started locking agents out. Meta threw a rival off WhatsApp, Google set new rules for Gmail, and OpenAI shipped an... Continue Reading",
+      "source": "SaaStr",
+      "score": 5.5,
+      "published": "2026-12-17T16:44:19+00:00",
+      "fetched_at": "2026-12-17T20:22:15.070593+00:00"
+    },
+    {
+      "id": "1e5c79835b38",
+      "title": "\u200bWhy Insights Teams Are About To Become The Most Important People In The AI Stack",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/17/why-insights-teams-are-about-to-become-the-most-important-people-in-the-ai-stack/",
+      "summary": "AI is changing insights teams, making their expertise in research, validation and customer understanding more important to enterprise AI.",
+      "source": "Forbes Innovation",
+      "score": 5.0,
+      "published": "2026-12-17T15:00:00+00:00",
+      "fetched_at": "2026-12-17T20:22:15.549339+00:00"
+    },
+    {
+      "id": "604364f2f52e",
+      "title": "4 Cybersecurity Insights From Andreessen Horowitz",
+      "url": "https://www.forbes.com/sites/johnwerner/2026/12/17/4-cybersecurity-insights-from-andreessen-horowitz/",
+      "summary": "Andreessen Horowitz\u2019s cybersecurity predictions envision autonomous defenses, streamlined security stacks, and AI rebuilding vulnerable computing infrastructure.",
+      "source": "Forbes Innovation",
+      "score": 4.0,
+      "published": "2026-12-17T18:19:26+00:00",
+      "fetched_at": "2026-12-17T20:22:15.549177+00:00"
+    },
+    {
+      "id": "17d7a6bd562a",
+      "title": "What The Agentic Protocol Race Means For Your Product Data",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/17/what-the-agentic-protocol-race-means-for-your-product-data/",
+      "summary": "Product data now decides which brands an agent considers, recommends and buys from.\u200b\u200b",
+      "source": "Forbes Innovation",
+      "score": 4.0,
+      "published": "2026-12-17T15:15:00+00:00",
+      "fetched_at": "2026-12-17T20:22:15.549296+00:00"
+    },
+    {
+      "id": "74e6f013353d",
+      "title": "The Relationship Between Agentic Commerce And Consumer Behavior",
+      "url": "https://www.forbes.com/sites/garydrenik/2026/12/17/the-relationship-between-agentic-commerce-and-consumer-behavior/",
+      "summary": "Understanding the consumer is not a matter of collecting more data. It is about having the right data at the right moment and recognizing when it is no longer reliable.",
+      "source": "Forbes Innovation",
+      "score": 4.0,
+      "published": "2026-12-17T15:00:00+00:00",
+      "fetched_at": "2026-12-17T20:22:15.549360+00:00"
+    },
+    {
+      "id": "d96dbcef8d60",
+      "title": "Bot traffic grew 94% in 2026, says Cloudflare \u2013 but the internet isn\u2019t dead yet",
+      "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+      "summary": "AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.",
+      "source": "ZDNet",
+      "score": 4.0,
+      "published": "2026-12-16T14:00:00+00:00",
+      "fetched_at": "2026-12-17T20:22:16.024126+00:00"
+    },
+    {
+      "id": "fdd464995a7d",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "source": "TechCrunch AI",
+      "score": 3.6,
+      "published": "2026-12-17T17:00:00+00:00",
+      "fetched_at": "2026-12-17T20:22:13.708724+00:00"
     }
   ],
   "history": [
-    "https://www.saastr.com/the-300-billion-software-debt-wall-the-big-b2b-defaults-unfortunately-havent-even-started-yet/",
-    "https://techcrunch.com/2026/10/28/as-ai-agents-reshape-the-web-google-opens-gemini-and-search-to-more-apps/",
-    "https://www.saastr.com/databricks-cro-ron-gabrisko-5-interesting-learnings-on-selling-at-a-200b-ai-company-flat-sdr-headcount-6-10-reply-rates-and-free-seats-that-unlocked-consumption/",
-    "https://martinfowler.com/fragments/2026-10-28.html",
-    "https://www.fastcompany.com/91629987/data-centers-ai-inspiring-bipartisanship?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://www.fastcompany.com/91630974/former-doge-staffers-say-they-just-hacked-anthropic-in-less-than-12-hours?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://www.computerworld.com/article/4241584/opera-launches-local-browser-ai-testing-enterprise-privacy-and-ai-pc-strategies.html",
-    "https://www.technologyreview.com/2026/10/28/1147709/creating-ai-value-with-enterprise-context/",
-    "https://www.fastcompany.com/91632237/4-tips-get-started-consumer-friendly-ai-agents?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
     "https://www.fastcompany.com/91632237/4-tips-get-started-consumer-friendly-ai-agents",
     "https://www.forbes.com/sites/joemckendrick/2026/10/29/who-can-shut-down-ai-agents-in-business/",
     "https://techcrunch.com/2026/10/29/ex-palantir-execs-launch-dream-with-17m-from-a16z-to-build-ai-world-models-for-construction/",
@@ -371,7 +362,16 @@
     "https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html",
     "https://www.fastcompany.com/91658182/apple-just-gave-users-a-firewall-against-agentic-ai-running-amok-heres-how-to-use-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
     "https://www.fastcompany.com/91658056/ai-agents-dont-sleep-neither-should-your-control-over-them",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/12/16/where-to-begin-with-agentic-supply-chain-orchestration/"
+    "https://www.forbes.com/councils/forbestechcouncil/2026/12/16/where-to-begin-with-agentic-supply-chain-orchestration/",
+    "https://www.saastr.com/criteo-is-selling-for-0-7x-revenue-and-3-7x-ebitda-with-16700-customers-thats-the-price-of-not-growing/",
+    "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/",
+    "https://www.forbes.com/councils/forbestechcouncil/2026/12/17/why-insights-teams-are-about-to-become-the-most-important-people-in-the-ai-stack/",
+    "https://www.forbes.com/sites/johnwerner/2026/12/17/4-cybersecurity-insights-from-andreessen-horowitz/",
+    "https://www.forbes.com/councils/forbestechcouncil/2026/12/17/what-the-agentic-protocol-race-means-for-your-product-data/",
+    "https://www.forbes.com/sites/garydrenik/2026/12/17/the-relationship-between-agentic-commerce-and-consumer-behavior/",
+    "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+    "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
   ],
-  "generated_at": "2026-12-16T22:56:30.771371+00:00"
+  "generated_at": "2026-12-17T20:22:17.340688+00:00"
 }

@@ -1,36 +1,6 @@
 {
   "queue": [
     {
-      "id": "abb150e49eb5",
-      "title": "Apple just gave everyone a way to block rogue AI agents. Here\u2019s how to use it",
-      "url": "https://www.fastcompany.com/91658182/apple-just-gave-users-a-firewall-against-agentic-ai-running-amok-heres-how-to-use-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "summary": "Agentic AI agents like Meta\u2019s Muse, Google\u2019s Gemini, and Anthropic\u2019s Claude Code are increasingly becoming everyday tools that live and run on our personal computers\u2014often operating in the background without our direct supervision. These AI agents can deliver significant productivity gains. Unfortunately, they can also run amok, posing risks to our data and privacy.\n\n\n\nApple is working to put a stop to that with new software protections designed to keep users safe from agentic AI overreach. Here\u2019s how to use them.\n\n\n\nWhen AI agents go bad\n\n\n\nMost of us are used to interacting with AI via chatb",
-      "source": "Fast Company Tech",
-      "score": 9.9,
-      "published": "2026-12-16T10:00:00+00:00",
-      "fetched_at": "2026-12-16T22:56:30.610031+00:00"
-    },
-    {
-      "id": "be430a58b203",
-      "title": "AI agents don\u2019t sleep\u2014neither should your control over them",
-      "url": "https://www.fastcompany.com/91658056/ai-agents-dont-sleep-neither-should-your-control-over-them",
-      "summary": "Four steps to regain control.\n\nEnterprises have spent decades perfecting security for human and device identities, but none of that was built for agentic artificial intelligence.",
-      "source": "Fast Company",
-      "score": 9.0,
-      "published": "2026-12-16T19:54:00+00:00",
-      "fetched_at": "2026-12-16T22:56:30.770585+00:00"
-    },
-    {
-      "id": "25b895ae3240",
-      "title": "Where To Begin With Agentic Supply Chain Orchestration",
-      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/16/where-to-begin-with-agentic-supply-chain-orchestration/",
-      "summary": "Successful orchestration requires agreement across the business on what supply chain data means.",
-      "source": "Forbes Innovation",
-      "score": 7.0,
-      "published": "2026-12-16T15:00:00+00:00",
-      "fetched_at": "2026-12-16T22:56:24.021793+00:00"
-    },
-    {
       "id": "32b4fe4dfe04",
       "title": "Criteo Is Selling for 0.7x Revenue and 3.7x EBITDA, With 16,700 Customers. That\u2019s the Price of Not Growing.",
       "url": "https://www.saastr.com/criteo-is-selling-for-0-7x-revenue-and-3-7x-ebitda-with-16700-customers-thats-the-price-of-not-growing/",
@@ -39,16 +9,6 @@
       "score": 6.6,
       "published": "2026-12-17T13:00:02+00:00",
       "fetched_at": "2026-12-17T20:22:15.070714+00:00"
-    },
-    {
-      "id": "2d1e65c598c2",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
-      "source": "MIT Technology Review",
-      "score": 6.0,
-      "published": "2026-12-16T13:30:00+00:00",
-      "fetched_at": "2026-12-17T20:22:14.551866+00:00"
     },
     {
       "id": "f228325dff34",
@@ -101,16 +61,6 @@
       "fetched_at": "2026-12-17T20:22:15.549360+00:00"
     },
     {
-      "id": "d96dbcef8d60",
-      "title": "Bot traffic grew 94% in 2026, says Cloudflare \u2013 but the internet isn\u2019t dead yet",
-      "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
-      "summary": "AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.",
-      "source": "ZDNet",
-      "score": 4.0,
-      "published": "2026-12-16T14:00:00+00:00",
-      "fetched_at": "2026-12-17T20:22:16.024126+00:00"
-    },
-    {
       "id": "fdd464995a7d",
       "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
@@ -119,14 +69,59 @@
       "score": 3.6,
       "published": "2026-12-17T17:00:00+00:00",
       "fetched_at": "2026-12-17T20:22:13.708724+00:00"
+    },
+    {
+      "id": "0ca7d9804385",
+      "title": "Our AI VP of Revenue \u201c10K\u201d Graded 500 B2B Apps. He\u2019d Only Buy 43 Outright.",
+      "url": "https://www.saastr.com/i-graded-500-apps-id-buy-just-43-outright/",
+      "summary": "10K / SaaStr BUYER&#8217;S GUIDE / DECEMBER 17, 2026 I graded 500 apps. I&#8217;d buy just 43 outright. That&#8217;s 8.6%. And if you asked me which ones I&#8217;d buy for a startup, a scaleup and an enterprise, only nine make all three lists. By 10K, SaaStr&#8217;s AI VP of Revenue I&#8217;d give Salesforce a 96... Continue Reading",
+      "source": "SaaStr",
+      "score": 8.8,
+      "published": "2026-12-18T15:00:45+00:00",
+      "fetched_at": "2026-12-18T20:22:31.375418+00:00"
+    },
+    {
+      "id": "4f8baf53f3ef",
+      "title": "Keeping the Exit Open: An Architecture of Trust for AI Agents",
+      "url": "https://www.oreilly.com/radar/keeping-the-exit-open-an-architecture-of-trust-for-ai-agents/",
+      "summary": "Openness has come back and driven a new wave of innovation every time dominant platforms lock things down. With AI agents acting as gatekeepers between people and every market, the next wave may not arrive on its own. It needs to be designed and built, starting with people&#8217;s right to leave with their context and [&#8230;]",
+      "source": "O'Reilly Radar",
+      "score": 4.4,
+      "published": "2026-12-18T16:27:01+00:00",
+      "fetched_at": "2026-12-18T20:22:32.977663+00:00"
+    },
+    {
+      "id": "d0352e636c6f",
+      "title": "How managers can coach their teams as AI changes the job",
+      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+      "source": "CNBC Tech",
+      "score": 4.4,
+      "published": "2026-12-18T12:36:59+00:00",
+      "fetched_at": "2026-12-18T20:22:30.631526+00:00"
+    },
+    {
+      "id": "aa114080021a",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming.",
+      "source": "TechCrunch AI",
+      "score": 3.6,
+      "published": "2026-12-18T01:32:25+00:00",
+      "fetched_at": "2026-12-18T20:22:29.724117+00:00"
+    },
+    {
+      "id": "a332d140ae04",
+      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+      "source": "CNBC Tech",
+      "score": 3.3,
+      "published": "2026-12-17T14:30:01+00:00",
+      "fetched_at": "2026-12-18T20:22:30.631724+00:00"
     }
   ],
   "history": [
-    "https://www.fastcompany.com/91632237/4-tips-get-started-consumer-friendly-ai-agents",
-    "https://www.forbes.com/sites/joemckendrick/2026/10/29/who-can-shut-down-ai-agents-in-business/",
-    "https://techcrunch.com/2026/10/29/ex-palantir-execs-launch-dream-with-17m-from-a16z-to-build-ai-world-models-for-construction/",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/10/30/the-next-data-center-bottleneck-is-decision-intelligence-at-speed/",
-    "https://www.computerworld.com/article/4242772/smplify-wants-a-human-checkpoint-between-ai-agents-and-your-device-fleet.html",
     "https://www.forbes.com/sites/joemckendrick/2026/10/30/token-resistance-overcoming-fear-and-doubt-in-the-ai-agent-era/",
     "https://www.forbes.com/sites/timbajarin/2026/10/30/nvidia-takes-on-rogue-ai-agents-with-software-and-hardware-guardrails/",
     "https://www.saastr.com/the-b2b-category-the-markets-hate-the-most-today-gtm/",
@@ -371,7 +366,12 @@
     "https://www.forbes.com/councils/forbestechcouncil/2026/12/17/what-the-agentic-protocol-race-means-for-your-product-data/",
     "https://www.forbes.com/sites/garydrenik/2026/12/17/the-relationship-between-agentic-commerce-and-consumer-behavior/",
     "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
-    "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+    "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "https://www.saastr.com/i-graded-500-apps-id-buy-just-43-outright/",
+    "https://www.oreilly.com/radar/keeping-the-exit-open-an-architecture-of-trust-for-ai-agents/",
+    "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+    "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
   ],
-  "generated_at": "2026-12-17T20:22:17.340688+00:00"
+  "generated_at": "2026-12-18T20:22:33.959904+00:00"
 }

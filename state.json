@@ -1,139 +1,127 @@
 {
   "queue": [
     {
-      "id": "32b4fe4dfe04",
-      "title": "Criteo Is Selling for 0.7x Revenue and 3.7x EBITDA, With 16,700 Customers. That\u2019s the Price of Not Growing.",
-      "url": "https://www.saastr.com/criteo-is-selling-for-0-7x-revenue-and-3-7x-ebitda-with-16700-customers-thats-the-price-of-not-growing/",
-      "summary": "AppLovin just made a binding $27.50 per share cash offer for Criteo, about $1.5 billion in equity value and $1.2 billion net of cash. Criteo is adtech, so this is a little outside B2B software. But it sells to businesses and it&#8217;s solidly profitable. Trailing 12 months, from its own filings: ~$1.8 billion in revenue... Continue Reading",
-      "source": "SaaStr",
-      "score": 6.6,
-      "published": "2026-12-17T13:00:02+00:00",
-      "fetched_at": "2026-12-17T20:22:15.070714+00:00"
+      "id": "f86378d382fc",
+      "title": "Enterprise AI needs to learn how to wait",
+      "url": "https://www.fastcompany.com/91657886/enterprise-ai-needs-to-learn-how-to-wait?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "summary": "Imagine this situation: On a Friday afternoon, an AI agent asks a carrier to pick up a pallet of industrial components bound for Lyon, and the carrier replies that it will confirm the pickup on Monday. However, over the weekend, the customer asks for the parts to go to Lille instead, and someone goes ahead and updates the order. Then, on Monday morning, the carrier confirms the truck to Lyon.\n\n\n\nMy impression is that this is a better test of enterprise AI than what most demos can prove. In a demo, the carrier would have replied immediately, which is, in most cases, highly unrealistic. We call ",
+      "source": "Fast Company Tech",
+      "score": 8.8,
+      "published": "2026-12-21T09:00:00+00:00",
+      "fetched_at": "2026-12-21T22:52:09.490450+00:00"
     },
     {
-      "id": "f228325dff34",
-      "title": "20VC x SaaStr: Meta Locks Out Instinct, OpenAI Misses by 42%, and Why I Won\u2019t Invest in Human-Centric Software in 2027",
-      "url": "https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/",
-      "summary": "Plus: ClickHouse at $25B vs. Exa at $7B vs. Rogo at $3.75B, why you can&#8217;t get an appointment at CrowdStrike, and Adobe guides its core business to zero growth This was the week the platforms started locking agents out. Meta threw a rival off WhatsApp, Google set new rules for Gmail, and OpenAI shipped an... Continue Reading",
-      "source": "SaaStr",
-      "score": 5.5,
-      "published": "2026-12-17T16:44:19+00:00",
-      "fetched_at": "2026-12-17T20:22:15.070593+00:00"
+      "id": "536853e275e9",
+      "title": "OpenAI\u2019s AI agents were told to optimize chips \u2014 they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "summary": "OpenAI\u2019s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "source": "TechCrunch AI",
+      "score": 7.2,
+      "published": "2026-12-21T16:42:11+00:00",
+      "fetched_at": "2026-12-21T22:52:03.124969+00:00"
     },
     {
-      "id": "1e5c79835b38",
-      "title": "\u200bWhy Insights Teams Are About To Become The Most Important People In The AI Stack",
-      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/17/why-insights-teams-are-about-to-become-the-most-important-people-in-the-ai-stack/",
-      "summary": "AI is changing insights teams, making their expertise in research, validation and customer understanding more important to enterprise AI.",
+      "id": "242699c14347",
+      "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "source": "TechCrunch AI",
+      "score": 7.2,
+      "published": "2026-12-21T14:52:36+00:00",
+      "fetched_at": "2026-12-21T22:52:03.124986+00:00"
+    },
+    {
+      "id": "ed760ffd8baa",
+      "title": "How Continual AI Learning Can Unlock Business Insights Faster Than Ever",
+      "url": "https://www.forbes.com/video/cfe335fb-8b63-4548-a08e-16b5ce5af4dc/",
+      "summary": "Once an AI model hits production, it stops learning. So how do you make it smart enough to actually run your business? In this episode of Scaling AI, Fivetran President and Co-Founder Tristan Handy breaks down how companies are bridging AI\u2019s learning gap through continual learning and unified data layers\u2014turning tools like ChatGPT and Claude into trusted, governed \u201cagentic analytics\u201d engines that eliminate data-team bottlenecks and unlock business insights faster than ever before.",
       "source": "Forbes Innovation",
       "score": 5.0,
-      "published": "2026-12-17T15:00:00+00:00",
-      "fetched_at": "2026-12-17T20:22:15.549339+00:00"
+      "published": "2026-12-21T20:22:17+00:00",
+      "fetched_at": "2026-12-21T22:52:06.207196+00:00"
     },
     {
-      "id": "604364f2f52e",
-      "title": "4 Cybersecurity Insights From Andreessen Horowitz",
-      "url": "https://www.forbes.com/sites/johnwerner/2026/12/17/4-cybersecurity-insights-from-andreessen-horowitz/",
-      "summary": "Andreessen Horowitz\u2019s cybersecurity predictions envision autonomous defenses, streamlined security stacks, and AI rebuilding vulnerable computing infrastructure.",
-      "source": "Forbes Innovation",
-      "score": 4.0,
-      "published": "2026-12-17T18:19:26+00:00",
-      "fetched_at": "2026-12-17T20:22:15.549177+00:00"
+      "id": "95d293485361",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [&#8230;]",
+      "source": "The Verge",
+      "score": 5.0,
+      "published": "2026-12-21T14:00:00+00:00",
+      "fetched_at": "2026-12-21T22:52:06.515663+00:00"
     },
     {
-      "id": "17d7a6bd562a",
-      "title": "What The Agentic Protocol Race Means For Your Product Data",
-      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/17/what-the-agentic-protocol-race-means-for-your-product-data/",
-      "summary": "Product data now decides which brands an agent considers, recommends and buys from.\u200b\u200b",
-      "source": "Forbes Innovation",
-      "score": 4.0,
-      "published": "2026-12-17T15:15:00+00:00",
-      "fetched_at": "2026-12-17T20:22:15.549296+00:00"
-    },
-    {
-      "id": "74e6f013353d",
-      "title": "The Relationship Between Agentic Commerce And Consumer Behavior",
-      "url": "https://www.forbes.com/sites/garydrenik/2026/12/17/the-relationship-between-agentic-commerce-and-consumer-behavior/",
-      "summary": "Understanding the consumer is not a matter of collecting more data. It is about having the right data at the right moment and recognizing when it is no longer reliable.",
-      "source": "Forbes Innovation",
-      "score": 4.0,
-      "published": "2026-12-17T15:00:00+00:00",
-      "fetched_at": "2026-12-17T20:22:15.549360+00:00"
-    },
-    {
-      "id": "fdd464995a7d",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "id": "1afeb26de7cd",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "source": "TechCrunch AI",
-      "score": 3.6,
-      "published": "2026-12-17T17:00:00+00:00",
-      "fetched_at": "2026-12-17T20:22:13.708724+00:00"
+      "score": 4.8,
+      "published": "2026-12-21T17:00:00+00:00",
+      "fetched_at": "2026-12-21T22:52:03.124946+00:00"
     },
     {
-      "id": "0ca7d9804385",
-      "title": "Our AI VP of Revenue \u201c10K\u201d Graded 500 B2B Apps. He\u2019d Only Buy 43 Outright.",
-      "url": "https://www.saastr.com/i-graded-500-apps-id-buy-just-43-outright/",
-      "summary": "10K / SaaStr BUYER&#8217;S GUIDE / DECEMBER 17, 2026 I graded 500 apps. I&#8217;d buy just 43 outright. That&#8217;s 8.6%. And if you asked me which ones I&#8217;d buy for a startup, a scaleup and an enterprise, only nine make all three lists. By 10K, SaaStr&#8217;s AI VP of Revenue I&#8217;d give Salesforce a 96... Continue Reading",
+      "id": "656cdff34808",
+      "title": "The Smartest AI Money Isn\u2019t Going To AI: Where Experts Say Real ROI Awaits",
+      "url": "https://www.forbes.com/sites/zs/2026/12/21/the-smartest-ai-money-isnt-going-to-ai-where-experts-say-real-roi-awaits/",
+      "summary": "Top enterprise tech and business leaders advise that the best AI investments prioritize data quality, context, and human oversight over massive automation projects.",
+      "source": "Forbes Innovation",
+      "score": 4.0,
+      "published": "2026-12-21T20:46:00+00:00",
+      "fetched_at": "2026-12-21T22:52:06.207143+00:00"
+    },
+    {
+      "id": "c05e8e10d65d",
+      "title": "Apple\u2019s rivals are rushing agents in before Siri gets smarter",
+      "url": "https://www.computerworld.com/article/4263751/apples-rivals-are-rushing-agents-in-before-siri-gets-smarter.html",
+      "summary": "You can\u2019t have missed a wave of\u00a0agentic AI tools jumping onto Apple\u2019s platforms\u00a0in the last couple of weeks. Why is it happening? \n\n\n\nTwo reasons, really. The first is that Apple is successfully defining the on-device AI ecosystem, and AI services want to stake space on its platforms. The second is that all those firms know that Apple\u00a0will introduce\u00a0its own agentic AI products in the coming months.\n\n\n\nApple\u2019s agents are recruiting\n\n\n\nA couple of recent Apple recruitment ads point in this direction. The first (spotted\u00a0and subsequently\u00a0removed\u00a0in November), sought a senior engineering manager fo",
+      "source": "Computerworld",
+      "score": 4.0,
+      "published": "2026-12-21T11:35:00+00:00",
+      "fetched_at": "2026-12-21T22:52:07.835138+00:00"
+    },
+    {
+      "id": "4edbdf9b0d85",
+      "title": "Your Biggest 2027 Competitor May Be Your Customer\u2019s Own Agent",
+      "url": "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/",
+      "summary": "About six months ago we bought an AI agent from a well-funded vendor. It was a good product. We deployed it, it did real work, and for a while it was one of the core agents in our stack. Today we use it maybe 10% as much as we did six months ago. A few... Continue Reading",
       "source": "SaaStr",
-      "score": 8.8,
-      "published": "2026-12-18T15:00:45+00:00",
-      "fetched_at": "2026-12-18T20:22:31.375418+00:00"
-    },
-    {
-      "id": "4f8baf53f3ef",
-      "title": "Keeping the Exit Open: An Architecture of Trust for AI Agents",
-      "url": "https://www.oreilly.com/radar/keeping-the-exit-open-an-architecture-of-trust-for-ai-agents/",
-      "summary": "Openness has come back and driven a new wave of innovation every time dominant platforms lock things down. With AI agents acting as gatekeepers between people and every market, the next wave may not arrive on its own. It needs to be designed and built, starting with people&#8217;s right to leave with their context and [&#8230;]",
-      "source": "O'Reilly Radar",
-      "score": 4.4,
-      "published": "2026-12-18T16:27:01+00:00",
-      "fetched_at": "2026-12-18T20:22:32.977663+00:00"
-    },
-    {
-      "id": "d0352e636c6f",
-      "title": "How managers can coach their teams as AI changes the job",
-      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-      "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-      "source": "CNBC Tech",
-      "score": 4.4,
-      "published": "2026-12-18T12:36:59+00:00",
-      "fetched_at": "2026-12-18T20:22:30.631526+00:00"
-    },
-    {
-      "id": "aa114080021a",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming.",
-      "source": "TechCrunch AI",
-      "score": 3.6,
-      "published": "2026-12-18T01:32:25+00:00",
-      "fetched_at": "2026-12-18T20:22:29.724117+00:00"
-    },
-    {
-      "id": "a332d140ae04",
-      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-      "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-      "source": "CNBC Tech",
       "score": 3.3,
-      "published": "2026-12-17T14:30:01+00:00",
-      "fetched_at": "2026-12-18T20:22:30.631724+00:00"
+      "published": "2026-12-20T15:00:10+00:00",
+      "fetched_at": "2026-12-21T22:52:05.120779+00:00"
+    },
+    {
+      "id": "de4456dec1f0",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]",
+      "source": "The Verge",
+      "score": 3.0,
+      "published": "2026-12-21T21:42:20+00:00",
+      "fetched_at": "2026-12-21T22:52:06.515479+00:00"
+    },
+    {
+      "id": "f76578c28b01",
+      "title": "Amazon\u2019s deal with AI agent Instinct is a power move against Meta\u2019s Muse",
+      "url": "https://fortune.com/2026/12/21/amazons-deal-with-ai-agent-instinct-is-a-power-move-against-metas-muse/",
+      "summary": "The e-commerce giant shows it is willing to work with outside agents, but on its terms.",
+      "source": "Fortune",
+      "score": 3.0,
+      "published": "2026-12-21T20:50:57+00:00",
+      "fetched_at": "2026-12-21T22:52:09.222038+00:00"
+    },
+    {
+      "id": "dd36147f17d9",
+      "title": "The market looks to make it four in a row \u2014 plus, Amazon lets an outside AI agent in",
+      "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "source": "CNBC Economy",
+      "score": 3.0,
+      "published": "2026-12-21T20:03:45+00:00",
+      "fetched_at": "2026-12-21T22:52:03.851022+00:00"
     }
   ],
   "history": [
-    "https://www.forbes.com/sites/joemckendrick/2026/10/30/token-resistance-overcoming-fear-and-doubt-in-the-ai-agent-era/",
-    "https://www.forbes.com/sites/timbajarin/2026/10/30/nvidia-takes-on-rogue-ai-agents-with-software-and-hardware-guardrails/",
-    "https://www.saastr.com/the-b2b-category-the-markets-hate-the-most-today-gtm/",
-    "https://techcrunch.com/2026/10/29/deepgram-acquires-pipecat-maker-daily-to-bolster-its-voice-ai-infrastructure/",
-    "https://www.saastr.com/20vc-x-saastr-anthropics-s-1-shows-16-3b-in-first-half-revenue-microsoft-offers-buyouts-to-27-of-its-staff-and-chinese-open-weight-models-may-be-done-in-the-us/",
-    "https://www.technologyreview.com/2026/11/02/1147660/raising-the-quality-of-insights-in-agentic-analytics/",
-    "https://www.technologyreview.com/2026/11/02/1147889/the-download-agentic-web-arrives-eliminating-traffic-deaths/",
-    "https://www.technologyreview.com/2026/11/02/1147846/the-agentic-web-is-here/",
-    "https://www.saastr.com/our-core-vendor-was-down-for-24-hours-our-ai-agent-replaced-them-before-they-came-back-up/",
-    "https://www.saastr.com/why-you-dont-want-humans-doing-outbound-anymore/",
-    "https://www.fastcompany.com/91634037/how-ai-could-find-regulation-free-haven-end-world?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "https://www.fastcompany.com/91633050/he-got-a-religious-exemption-from-using-ai-at-work-maybe-you-can-too?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
     "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-anthropics-s-1-microsofts-27-buyout-and-my-100-day-rule/",
     "https://techcrunch.com/2026/11/02/omen-ai-adds-liquid-know-how-in-16-million-aquatic-labs-acquisition/",
     "https://www.technologyreview.com/2026/11/02/1147702/stop-counting-tokens-start-counting-what-ships/",
@@ -371,7 +359,19 @@
     "https://www.oreilly.com/radar/keeping-the-exit-open-an-architecture-of-trust-for-ai-agents/",
     "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
     "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+    "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+    "https://www.fastcompany.com/91657886/enterprise-ai-needs-to-learn-how-to-wait?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "https://www.forbes.com/video/cfe335fb-8b63-4548-a08e-16b5ce5af4dc/",
+    "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "https://www.forbes.com/sites/zs/2026/12/21/the-smartest-ai-money-isnt-going-to-ai-where-experts-say-real-roi-awaits/",
+    "https://www.computerworld.com/article/4263751/apples-rivals-are-rushing-agents-in-before-siri-gets-smarter.html",
+    "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/",
+    "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "https://fortune.com/2026/12/21/amazons-deal-with-ai-agent-instinct-is-a-power-move-against-metas-muse/",
+    "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html"
   ],
-  "generated_at": "2026-12-18T20:22:33.959904+00:00"
+  "generated_at": "2026-12-21T22:52:09.619687+00:00"
 }

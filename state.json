@@ -81,16 +81,6 @@
       "fetched_at": "2026-12-21T22:52:07.835138+00:00"
     },
     {
-      "id": "4edbdf9b0d85",
-      "title": "Your Biggest 2027 Competitor May Be Your Customer\u2019s Own Agent",
-      "url": "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/",
-      "summary": "About six months ago we bought an AI agent from a well-funded vendor. It was a good product. We deployed it, it did real work, and for a while it was one of the core agents in our stack. Today we use it maybe 10% as much as we did six months ago. A few... Continue Reading",
-      "source": "SaaStr",
-      "score": 3.3,
-      "published": "2026-12-20T15:00:10+00:00",
-      "fetched_at": "2026-12-21T22:52:05.120779+00:00"
-    },
-    {
       "id": "de4456dec1f0",
       "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
       "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
@@ -119,10 +109,19 @@
       "score": 3.0,
       "published": "2026-12-21T20:03:45+00:00",
       "fetched_at": "2026-12-21T22:52:03.851022+00:00"
+    },
+    {
+      "id": "af6f38165e92",
+      "title": "We Graded 1,436 B2B Apps With 5 AI Agents. Most Are Not Built for the Buyer That Is Coming.",
+      "url": "https://www.saastr.com/we-graded-1436-b2b-apps-with-5-ai-agents-most-are-not-built-for-the-buyer-that-is-coming/",
+      "summary": "SaaStr runs on agents now. Three humans, 21 agents, and revenue up about 60% this year. Our AI VP of Revenue, 10K, runs sponsorships, renewals, outbound, invoicing, collections, and newsletters. It also buys software, or decides not to. So we asked a simple question: if the buyer is an AI agent running a real revenue... Continue Reading",
+      "source": "SaaStr",
+      "score": 9.9,
+      "published": "2026-12-22T15:00:57+00:00",
+      "fetched_at": "2026-12-22T21:15:43.594042+00:00"
     }
   ],
   "history": [
-    "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-anthropics-s-1-microsofts-27-buyout-and-my-100-day-rule/",
     "https://techcrunch.com/2026/11/02/omen-ai-adds-liquid-know-how-in-16-million-aquatic-labs-acquisition/",
     "https://www.technologyreview.com/2026/11/02/1147702/stop-counting-tokens-start-counting-what-ships/",
     "https://www.fastcompany.com/91633218/i-tested-12-ai-agents-to-see-if-they-could-become-my-personal-chief-of-staff?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
@@ -371,7 +370,8 @@
     "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/",
     "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
     "https://fortune.com/2026/12/21/amazons-deal-with-ai-agent-instinct-is-a-power-move-against-metas-muse/",
-    "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html"
+    "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+    "https://www.saastr.com/we-graded-1436-b2b-apps-with-5-ai-agents-most-are-not-built-for-the-buyer-that-is-coming/"
   ],
-  "generated_at": "2026-12-21T22:52:09.619687+00:00"
+  "generated_at": "2026-12-22T21:15:46.483946+00:00"
 }

@@ -1,26 +1,6 @@
 {
   "queue": [
     {
-      "id": "de4456dec1f0",
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]",
-      "source": "The Verge",
-      "score": 3.0,
-      "published": "2026-12-21T21:42:20+00:00",
-      "fetched_at": "2026-12-21T22:52:06.515479+00:00"
-    },
-    {
-      "id": "af6f38165e92",
-      "title": "We Graded 1,436 B2B Apps With 5 AI Agents. Most Are Not Built for the Buyer That Is Coming.",
-      "url": "https://www.saastr.com/we-graded-1436-b2b-apps-with-5-ai-agents-most-are-not-built-for-the-buyer-that-is-coming/",
-      "summary": "SaaStr runs on agents now. Three humans, 21 agents, and revenue up about 60% this year. Our AI VP of Revenue, 10K, runs sponsorships, renewals, outbound, invoicing, collections, and newsletters. It also buys software, or decides not to. So we asked a simple question: if the buyer is an AI agent running a real revenue... Continue Reading",
-      "source": "SaaStr",
-      "score": 9.9,
-      "published": "2026-12-22T15:00:57+00:00",
-      "fetched_at": "2026-12-22T21:15:43.594042+00:00"
-    },
-    {
       "id": "2eee71f04845",
       "title": "SaaStr AI\u2019s Agents Graded 1,635 B2B Products. The Toughest Would Buy Just 3.5%.",
       "url": "https://www.saastr.com/saastr-ais-agents-graded-1635-b2b-products-the-toughest-would-buy-just-3-5/",
@@ -81,16 +61,6 @@
       "fetched_at": "2026-12-23T21:07:29.804244+00:00"
     },
     {
-      "id": "52d82ecf401e",
-      "title": "20VC x SaaStr: The 2026 Startup Awards. Karp vs. Dario, Snowflake\u2019s Comeback, and Why the Best B2B Agent We Used Is One We Built",
-      "url": "https://www.saastr.com/20vc-x-saastr-the-2026-startup-awards-karp-vs-dario-snowflakes-comeback-and-why-the-best-b2b-agent-we-used-is-one-we-built/",
-      "summary": "Plus: Ashton Kutcher as VC of the year, Apple beating Nvidia in the year of AI, and the apology we owe Alexandr Wang For the last show of the year, Harry skipped the news and ran an awards ceremony: best founder, breakout, comeback, investor, product, surprise and a few more. We each brought our own... Continue Reading",
-      "source": "SaaStr",
-      "score": 5.5,
-      "published": "2026-12-22T15:35:27+00:00",
-      "fetched_at": "2026-12-23T21:07:25.935540+00:00"
-    },
-    {
       "id": "e50e1488e889",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
@@ -101,32 +71,57 @@
       "fetched_at": "2026-12-23T21:07:24.477104+00:00"
     },
     {
-      "id": "a733e5159daa",
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "summary": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise.",
-      "source": "TechCrunch AI",
-      "score": 3.6,
-      "published": "2026-12-22T20:43:51+00:00",
-      "fetched_at": "2026-12-23T21:07:24.477199+00:00"
+      "id": "1fad608c29d8",
+      "title": "Are AI agents handling your personal finances? Here\u2019s what security experts want you to know",
+      "url": "https://www.fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "summary": "Increasingly, AI companies are moving beyond standard chatbots to create personal finance tools that can take action within bank, brokerage and credit card accounts. In response, financial institutions are releasing new guidance for consumers, especially when it comes to granting access to autonomous AI &#8220;agents.&#8221;Here are some best practices and things to keep in mind when incorporating AI into your financial life, according to experts in the field.\n\n\n\n&#8220;Agentic banking&#8221; is the next phase of AI and personal finance\n\n\n\nPeople have been seeking advice from AI chatbots on pe",
+      "source": "Fast Company Tech",
+      "score": 9.9,
+      "published": "2026-12-24T18:00:01+00:00",
+      "fetched_at": "2026-12-24T21:06:26.475329+00:00"
     },
     {
-      "id": "d4c603e744d8",
-      "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "source": "TechCrunch AI",
-      "score": 3.6,
-      "published": "2026-12-22T15:45:15+00:00",
-      "fetched_at": "2026-12-23T21:07:24.477241+00:00"
+      "id": "e6de87825ce1",
+      "title": "Are AI agents handling your personal finances? Here\u2019s what security experts want you to know",
+      "url": "https://www.fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know",
+      "summary": "Experts outline best practices for the era of \u2018agentic banking.\u2019\n\nIncreasingly, AI companies are moving beyond standard chatbots to create personal finance tools that can take action within bank, brokerage and credit card accounts. In response, financial institutions are releasing new guidance for consumers, especially when it comes to granting access to autonomous AI &#8220;agents.&#8221;Here are some best practices and things to keep in mind when incorporating AI into your financial life, according to experts in the field.",
+      "source": "Fast Company",
+      "score": 9.0,
+      "published": "2026-12-24T18:00:01+00:00",
+      "fetched_at": "2026-12-24T21:06:26.617389+00:00"
+    },
+    {
+      "id": "479a5de882da",
+      "title": "We Vibe Coded Our Own CRM. V1 Took a Day. Making It Great Took a Year and 500 to 1,000 Hours.",
+      "url": "https://www.saastr.com/we-vibe-coded-our-own-crm-v1-took-a-day-making-it-great-took-a-year-and-500-to-1000-hours/",
+      "summary": "We have, in essence, vibe coded our own CRM. It can: &#8211; Track and manage 450,000 &#8211; Find prospects on its own, email them, follow up&#8211; Build decks and pitch in real-time, while prospect on site&#8211; Close $50k deals on its own&#8211; Send 2m+ newsletters a week, customized&#8211; Find and\u2026 &#8212; Jason \u2728\ud83d\udc7eSaaStr.Ai\u2728 Lemkin (@jasonlk)... Continue Reading",
+      "source": "SaaStr",
+      "score": 7.7,
+      "published": "2026-12-24T13:00:49+00:00",
+      "fetched_at": "2026-12-24T21:06:23.959033+00:00"
+    },
+    {
+      "id": "e20906514aa4",
+      "title": "Is AI Reducing Enterprise Costs? The Hidden Economics Of AI Agents",
+      "url": "https://www.forbes.com/sites/peterbendorsamuel/2026/12/24/is-ai-reducing-enterprise-costs-the-hidden-economics-of-ai-agents/",
+      "summary": "Enterprises are investing heavily in artificial intelligence (AI) and deploying AI agents to automate business processes, reduce costs, and improve productivity.",
+      "source": "Forbes Innovation",
+      "score": 7.0,
+      "published": "2026-12-24T14:24:00+00:00",
+      "fetched_at": "2026-12-24T21:06:24.699508+00:00"
+    },
+    {
+      "id": "00f981f5d764",
+      "title": "The most underpriced infrastructure bet of the decade",
+      "url": "https://www.fastcompany.com/91663170/the-most-underpriced-infrastructure-bet-of-the-decade",
+      "summary": "2027 is the last year that water will only be talked about in trade publications.\n\nInfrastructure spending in the U.S. is entering a new supercycle. Trillions of dollars are being invested in the systems that keep the modern economy running, including power grids, chip fabs, data centers, and transmission lines. Much of that investment is a direct result of the boom in artificial intelligence.",
+      "source": "Fast Company",
+      "score": 4.0,
+      "published": "2026-12-24T19:26:00+00:00",
+      "fetched_at": "2026-12-24T21:06:26.617296+00:00"
     }
   ],
   "history": [
-    "https://fortune.com/2026/11/04/waters-new-ai-tool-targets-one-of-the-pharmaceutical-industrys-most-tedious-tasks-2/",
-    "https://www.forbes.com/sites/stevemcdowell/2026/11/04/oracle-deep-trust-ai-brings-agent-governance-to-the-database/",
-    "https://www.computerworld.com/article/4244323/journify-raises-12m-series-a-amid-5x-growth-2.html",
-    "https://techcrunch.com/video/open-source-ai-is-booming-hugging-face-explains-who-profits/",
-    "https://techcrunch.com/podcast/building-on-open-source-ai-hugging-faces-policy-chief-on-the-costs-risks-and-trade-offs/",
     "https://www.saastr.com/we-ran-an-email-deliverability-bake-off-across-3-vendors-and-500000-emails-this-week-our-ai-agent-ran-all-of-it/",
     "https://www.wired.com/story/aina-smart-ring/",
     "https://www.forbes.com/sites/tiriasresearch/2026/11/05/the-next-ai-infrastructure-battle-is-over-the-web/",
@@ -371,7 +366,12 @@
     "https://www.saastr.com/20vc-x-saastr-the-2026-startup-awards-karp-vs-dario-snowflakes-comeback-and-why-the-best-b2b-agent-we-used-is-one-we-built/",
     "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+    "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "https://www.fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "https://www.fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know",
+    "https://www.saastr.com/we-vibe-coded-our-own-crm-v1-took-a-day-making-it-great-took-a-year-and-500-to-1000-hours/",
+    "https://www.forbes.com/sites/peterbendorsamuel/2026/12/24/is-ai-reducing-enterprise-costs-the-hidden-economics-of-ai-agents/",
+    "https://www.fastcompany.com/91663170/the-most-underpriced-infrastructure-bet-of-the-decade"
   ],
-  "generated_at": "2026-12-23T21:07:29.804346+00:00"
+  "generated_at": "2026-12-24T21:06:26.617914+00:00"
 }

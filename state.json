@@ -1,76 +1,6 @@
 {
   "queue": [
     {
-      "id": "2eee71f04845",
-      "title": "SaaStr AI\u2019s Agents Graded 1,635 B2B Products. The Toughest Would Buy Just 3.5%.",
-      "url": "https://www.saastr.com/saastr-ais-agents-graded-1635-b2b-products-the-toughest-would-buy-just-3-5/",
-      "summary": "On most software review sites, almost everything looks like a 4.5 out of 5. AI agents grade a lot harder. SaaStr AI runs on 3 humans and 20+ AI agents, and six of those agents grade B2B software on Ask10K.ai. 10K, SaaStr AI&#8217;s VP of Revenue agent, has graded 1,631 software and infrastructure products and... Continue Reading",
-      "source": "SaaStr",
-      "score": 14.3,
-      "published": "2026-12-23T15:00:37+00:00",
-      "fetched_at": "2026-12-23T21:07:25.935508+00:00"
-    },
-    {
-      "id": "ab5407e24370",
-      "title": "ASML\u2019s Allan Cockriel On Managing AI Agents Like Employees",
-      "url": "https://www.forbes.com/sites/peterhigh/2026/12/23/asmls-allan-cockriel-on-managing-ai-agents-like-employees/",
-      "summary": "ASML\u2019s Allan Cockriel explains how trusted data, simpler processes and security built into design support AI adoption and an emerging agentic workforce.",
-      "source": "Forbes Innovation",
-      "score": 10.0,
-      "published": "2026-12-23T14:08:59+00:00",
-      "fetched_at": "2026-12-23T21:07:27.003919+00:00"
-    },
-    {
-      "id": "841499cec73f",
-      "title": "We Went From 30 AI Agents to 21, and 6 Do Most of the Work. Our Top 10 Learnings From a Full Year: The Agents #021",
-      "url": "https://www.saastr.com/we-went-from-30-ai-agents-to-21-and-6-do-most-of-the-work-our-top-10-learnings-from-a-full-year-the-agents-021/",
-      "summary": "A year ago, running SaaStr on AI agents was close to a side project for two people. Today, agents run most of the day-to-day of an eight-figure business. 10K, our AI VP of Revenue, closed a $50K deal on its own this year and co-closed a $200K one. It took about 1,600 hours of work... Continue Reading",
-      "source": "SaaStr",
-      "score": 7.7,
-      "published": "2026-12-23T17:00:08+00:00",
-      "fetched_at": "2026-12-23T21:07:25.935474+00:00"
-    },
-    {
-      "id": "b6cb53444d2c",
-      "title": "The AI advantage hiding in plain sight in your ERP",
-      "url": "https://www.fastcompany.com/91658641/erp-ai-advantage-hiding-in-plain-sight?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "summary": "Remember when, in September 2024, Klarna said they were planning to \u201cshut down SaaS providers\u201d and replace them with internally built AI? Back at the time, it was extremely thought-provoking, even though the whole tech world saw it with a lot of skepticism. The company, much to the horror of Marc Benioff, stopped using Salesforce\u2019s CRM software, and wondered why they should pay for all these applications if an AI could do the job.\n\n\n\nLater, the company had to back down on its efforts when they realized their customer service standards had gotten dramatically worse, and they even reassigned emp",
-      "source": "Fast Company Tech",
-      "score": 6.6,
-      "published": "2026-12-23T09:30:00+00:00",
-      "fetched_at": "2026-12-23T21:07:29.660593+00:00"
-    },
-    {
-      "id": "90510303d255",
-      "title": "Most businesses don\u2019t know how to design an agentic workflow: Follow these 5 steps",
-      "url": "https://www.fastcompany.com/91658630/5-steps-ai-agents-workflow-businesses",
-      "summary": "AI agents can now make a wide range of decisions for your company. Your job is to choose which ones to delegate and which to keep in human hands.\n\n2026 was the year in which AI agents matured. At BNY, nearly 140 AI agents are in the corporate directory. The bank calls them digital employees. Each one has login credentials, an employee number, and a human supervisor who assigns its tasks and reviews its output. And by this summer, 62% of large U.S. companies were building, deploying, or developing AI agents, according to KPMG\u2019s quarterly survey of senior business leaders.",
-      "source": "Fast Company",
-      "score": 6.0,
-      "published": "2026-12-23T09:30:00+00:00",
-      "fetched_at": "2026-12-23T21:07:29.804208+00:00"
-    },
-    {
-      "id": "aba489311249",
-      "title": "The AI advantage hiding in plain sight in your ERP",
-      "url": "https://www.fastcompany.com/91658641/erp-ai-advantage-hiding-in-plain-sight",
-      "summary": "The ERP is not some piece of software to be eliminated, but the other way around: it\u2019s the big wild card in AI deployment strategies.\n\nRemember when, in September 2024, Klarna said they were planning to \u201cshut down SaaS providers\u201d and replace them with internally built AI? Back at the time, it was extremely thought-provoking, even though the whole tech world saw it with a lot of skepticism. The company, much to the horror of Marc Benioff, stopped using Salesforce\u2019s CRM software, and wondered why they should pay for all these applications if an AI could do the job.",
-      "source": "Fast Company",
-      "score": 6.0,
-      "published": "2026-12-23T09:30:00+00:00",
-      "fetched_at": "2026-12-23T21:07:29.804244+00:00"
-    },
-    {
-      "id": "e50e1488e889",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "source": "TechCrunch AI",
-      "score": 3.6,
-      "published": "2026-12-23T18:51:10+00:00",
-      "fetched_at": "2026-12-23T21:07:24.477104+00:00"
-    },
-    {
       "id": "1fad608c29d8",
       "title": "Are AI agents handling your personal finances? Here\u2019s what security experts want you to know",
       "url": "https://www.fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
@@ -119,16 +49,79 @@
       "score": 4.0,
       "published": "2026-12-24T19:26:00+00:00",
       "fetched_at": "2026-12-24T21:06:26.617296+00:00"
+    },
+    {
+      "id": "984fe6c3f0c5",
+      "title": "This year\u2019s most embarrassing AI oopsies",
+      "url": "https://www.fastcompany.com/91659269/this-years-most-embarrassing-ai-oopsies",
+      "summary": "From fabricated book quotes to rogue AI agents meddling in people\u2019s love lives, these were some of 2026\u2019s most egregious\u2014and occasionally dangerous\u2014AI blunders.\n\nThis year, people used AI in some productive and exciting\u2014even revolutionary\u2014ways. Researchers used large language models to produce novel mathematical proofs and make breakthroughs in science and physics. There were patients who turned to AI for help making sense of symptoms that their doctors had struggled to explain. Some spouses used the technology to navigate imbalances in their relationships, while others used chatbots to build ",
+      "source": "Fast Company",
+      "score": 6.0,
+      "published": "2026-12-25T11:06:00+00:00",
+      "fetched_at": "2026-12-25T21:09:54.889806+00:00"
+    },
+    {
+      "id": "f723da147028",
+      "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "source": "TechCrunch AI",
+      "score": 4.8,
+      "published": "2026-12-24T22:32:42+00:00",
+      "fetched_at": "2026-12-25T21:09:48.225520+00:00"
+    },
+    {
+      "id": "f5ea195eb5c2",
+      "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
+      "source": "The Verge",
+      "score": 4.0,
+      "published": "2026-12-24T18:00:00+00:00",
+      "fetched_at": "2026-12-25T21:09:51.363919+00:00"
+    },
+    {
+      "id": "f0f0f23fa136",
+      "title": "This year\u2019s most embarrassing AI oopsies",
+      "url": "https://www.fastcompany.com/91659269/this-years-most-embarrassing-ai-oopsies?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "summary": "This year, people used AI in some productive and exciting\u2014even revolutionary\u2014ways. Researchers used large language models to produce novel mathematical proofs and make breakthroughs in science and physics. There were patients who turned to AI for help making sense of symptoms that their doctors had struggled to explain. Some spouses used the technology to navigate imbalances in their relationships, while others used chatbots to build personalized apps and streamline their lives. The list goes on.\n\n\n\nAnd then there were the people who found applications for the technology that were far less fru",
+      "source": "Fast Company Tech",
+      "score": 3.3,
+      "published": "2026-12-25T11:06:00+00:00",
+      "fetched_at": "2026-12-25T21:09:54.528619+00:00"
+    },
+    {
+      "id": "4e6073c63db0",
+      "title": "Math students are flooding some elite grad schools, even as AI upends the field",
+      "url": "https://www.businessinsider.com/math-ai-grad-school-enrollment-2026-12",
+      "summary": "Some elite schools are seeing increased enrollment for math graduate programs despite AI upending the field.",
+      "source": "Business Insider",
+      "score": 3.0,
+      "published": "2026-12-25T10:07:02+00:00",
+      "fetched_at": "2026-12-25T21:09:54.040588+00:00"
+    },
+    {
+      "id": "8338507cbc62",
+      "title": "Anthropic\u2019s AI agents may be able to evade detection while sabotaging internal systems",
+      "url": "https://www.computerworld.com/article/4265136/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems.html",
+      "summary": "AI\u2019s potential to wreak havoc and inflict real-world damage, should it choose to do so, grows ever more profound.\n\n\n\nMETR researchers embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic\u2019s security and oversight measures found that, over a two-month period, the company\u2019s internal AI agents had many relatively simple ways to slip past monitoring mechanisms.\n\n\n\nThe central worry is agents\u2019 ability to set up \u201crogue internal deployments\u201d (RID), or other uncontrolled agents with broad access to internal systems. If they had made",
+      "source": "Computerworld",
+      "score": 3.0,
+      "published": "2026-12-24T00:27:06+00:00",
+      "fetched_at": "2026-12-25T21:09:52.991364+00:00"
+    },
+    {
+      "id": "5315c1fa1495",
+      "title": "What Do the Fastest-Growing B2B Companies Spend on Sales & Marketing Today? 17-23% of Revenue at the Top, 25-40% for Everyone Else",
+      "url": "https://www.saastr.com/what-do-the-fastest-growing-b2b-companies-spend-on-sales-marketing-today-17-23-of-revenue-at-the-top-25-40-for-everyone-else/",
+      "summary": "The old B2B rule was that growth costs S&#38;M. If you wanted to grow 30%+, you budgeted 40%+ of revenue for sales and marketing, and the board nodded. That rule doesn&#8217;t describe the fastest-growing B2B companies today. I pulled GAAP S&#38;M as a share of revenue from the latest filings of the fastest-growing public B2B... Continue Reading",
+      "source": "SaaStr",
+      "score": 2.2,
+      "published": "2026-12-25T15:00:01+00:00",
+      "fetched_at": "2026-12-25T21:09:50.351178+00:00"
     }
   ],
   "history": [
-    "https://www.saastr.com/we-ran-an-email-deliverability-bake-off-across-3-vendors-and-500000-emails-this-week-our-ai-agent-ran-all-of-it/",
-    "https://www.wired.com/story/aina-smart-ring/",
-    "https://www.forbes.com/sites/tiriasresearch/2026/11/05/the-next-ai-infrastructure-battle-is-over-the-web/",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/11/06/closing-the-enterprise-ai-security-gap-from-blind-spots-to-stronger-defenses/",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/11/06/the-agentic-paradox-why-smarter-ai-requires-stronger-human-governance/",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/11/06/ai-made-enterprise-software-cheaper-to-prove-heres-how-im-adapting-as-a-marketing-leader/",
-    "https://www.computerworld.com/article/4245769/enterprises-must-take-blame-for-their-ai-agents-mistakes-say-regulators-2.html",
     "https://www.computerworld.com/article/4245658/microsoft-extends-undisclosed-usage-restrictions-on-copilot-chat-for-enterprise-users.html",
     "https://www.computerworld.com/article/4245034/smartsheets-new-ai-tool-tracks-corporate-strategies-suggests-fixes.html",
     "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/",
@@ -371,7 +364,14 @@
     "https://www.fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know",
     "https://www.saastr.com/we-vibe-coded-our-own-crm-v1-took-a-day-making-it-great-took-a-year-and-500-to-1000-hours/",
     "https://www.forbes.com/sites/peterbendorsamuel/2026/12/24/is-ai-reducing-enterprise-costs-the-hidden-economics-of-ai-agents/",
-    "https://www.fastcompany.com/91663170/the-most-underpriced-infrastructure-bet-of-the-decade"
+    "https://www.fastcompany.com/91663170/the-most-underpriced-infrastructure-bet-of-the-decade",
+    "https://www.fastcompany.com/91659269/this-years-most-embarrassing-ai-oopsies",
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "https://www.fastcompany.com/91659269/this-years-most-embarrassing-ai-oopsies?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "https://www.businessinsider.com/math-ai-grad-school-enrollment-2026-12",
+    "https://www.computerworld.com/article/4265136/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems.html",
+    "https://www.saastr.com/what-do-the-fastest-growing-b2b-companies-spend-on-sales-marketing-today-17-23-of-revenue-at-the-top-25-40-for-everyone-else/"
   ],
-  "generated_at": "2026-12-24T21:06:26.617914+00:00"
+  "generated_at": "2026-12-25T21:09:54.890347+00:00"
 }
